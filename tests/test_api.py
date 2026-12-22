@@ -144,7 +144,7 @@ def test_predict_and_history(client, sample_leaf):
 
     dashboard = client.get("/api/dashboard").json()
     assert dashboard["total_predictions"] >= 1
-    assert dashboard["supported_classes"] == 38
+    assert dashboard["total_classes"] == 38
 
 
 def test_compare(client, sample_leaf):
@@ -160,8 +160,14 @@ def test_compare(client, sample_leaf):
     )
     assert res.status_code == 200, res.text
     body = res.json()
-    assert body["comparison"]["same_class"] is True
-    assert len(body["comparison"]["notes"]) >= 1
+    comparison = body["comparison"]
+    assert len(comparison["notes"]) >= 1
+    if body["image_a"]["status"] == "uncertain" or body["image_b"]["status"] == "uncertain":
+        # Two identical uncertain images stay uncertain instead of forcing a class.
+        assert comparison["same_class"] is False
+        assert any("uncertain" in note.lower() for note in comparison["notes"])
+    else:
+        assert comparison["same_class"] is True
 
 
 def test_model_performance(client):
