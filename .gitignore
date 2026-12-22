@@ -1,0 +1,101 @@
+# ---------------------------------------------------------------------------
+# Secrets and credentials - NEVER commit any of these
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+serviceAccountKey*.json
+firebase-adminsdk*.json
+google-services.json
+kaggle.json
+.netrc
+*.token
+
+# ---------------------------------------------------------------------------
+# Freebuff / chat attachments (local only)
+# ---------------------------------------------------------------------------
+.freebuff/
+.cloud-attachments/
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+build/
+dist/
+
+# ---------------------------------------------------------------------------
+# Jupyter
+# ---------------------------------------------------------------------------
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# ---------------------------------------------------------------------------
+# Dataset - images are downloaded separately and must not be committed
+# (public PlantVillage images are CC BY-SA 3.0; keep them out of the repo)
+# ---------------------------------------------------------------------------
+dataset/raw/
+dataset/train/
+dataset/validation/
+dataset/test/
+dataset/*.zip
+dataset/processed/
+dataset/manifests/
+!dataset/raw/.gitkeep
+!dataset/train/.gitkeep
+!dataset/validation/.gitkeep
+!dataset/test/.gitkeep
+
+# ---------------------------------------------------------------------------
+# Training artifacts
+# ---------------------------------------------------------------------------
+*.weights.h5
+checkpoints/
+logs/
+runs/
+tensorboard/
+*.log
+
+# ---------------------------------------------------------------------------
+# Backend runtime storage (SQLite DB, uploaded images, generated reports)
+# ---------------------------------------------------------------------------
+backend/storage/*
+!backend/storage/.gitkeep
+backend/static/reports/
+
+# ---------------------------------------------------------------------------
+# Frontend
+# ---------------------------------------------------------------------------
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/*.local
+
+# ---------------------------------------------------------------------------
+# IDE and OS
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

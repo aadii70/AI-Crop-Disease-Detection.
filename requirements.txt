@@ -1,0 +1,21 @@
+# Core runtime
+tensorflow>=2.18,<3.0
+numpy>=1.26
+pandas>=2.2
+opencv-python-headless>=4.9
+Pillow>=10.0
+scikit-learn>=1.4
+
+# Backend API
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+python-dotenv>=1.0
+
+# Reports and plots
+matplotlib>=3.8
+seaborn>=0.13
+reportlab>=4.0
+
+# Optional: Firebase Authentication (only needed if you configure Firebase)
+firebase-admin>=6.5
