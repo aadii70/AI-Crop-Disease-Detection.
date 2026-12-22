@@ -1,0 +1,256 @@
+{
+  "classes": {
+    "Grape___Black_rot": {
+      "crop": "Grape",
+      "disease": "Black rot",
+      "is_healthy": false,
+      "disease_type": "Fungal leaf and fruit disease",
+      "severity": "Moderate to high",
+      "description": "Grape black rot is a fungal disease with small tan leaf spots and berries that shrivel into hard black mummies.",
+      "symptoms": ["Small tan spots on leaves with dark borders", "Black dots inside the leaf spots", "Berries turn brown and shrivel into black mummies", "Mummies stay on the bunch"],
+      "causes": "The fungus Guignardia bidwellii. It survives in mummified berries and spreads in warm, wet weather.",
+      "prevention": ["Remove and destroy mummified berries and infected canes", "Prune vines to open the canopy", "Keep the vineyard floor clean of fallen fruit"],
+      "organic_treatment": ["Apply copper-based sprays from bud break to early season", "Remove infected leaves and fruit promptly", "Use good canopy management for airflow"],
+      "chemical_treatment": ["Fungicides with active ingredients such as myclobutanil or mancozeb may be used", "Follow the product label and local extension advice"],
+      "fertilizer": "Use a balanced vineyard fertilizer based on a soil test. Avoid excess nitrogen.",
+      "i18n": {
+        "hi": {
+          "crop": "अंगूर",
+          "disease": "ब्लैक रॉट (काला सड़न)",
+          "description": "यह फंगल रोग पत्तियों पर हल्के भूरे धब्बे और फलों को सिकुड़कर कठोर काले ममी जैसे दानों में बदल देता है।",
+          "symptoms": ["पत्तियों पर गहरे किनारे वाले हल्के भूरे धब्बे", "दाने भूरे होकर सिकुड़ जाते हैं और काले हो जाते हैं"]
+        },
+        "mr": {
+          "crop": "द्राक्ष",
+          "disease": "ब्लॅक रॉट (काळे सडणे)",
+          "description": "हा बुरशीजन्य रोग पानांवर फिकट तपकिरी ठिपके आणि द्राक्षे आकुंचित होऊन कठीण काळ्या ममीमध्ये बदलतो.",
+          "symptoms": ["पानांवर गडद कडा असलेले फिकट तपकिरी ठिपके", "द्राक्षे तपकिरी होऊन आकुंचित होतात आणि काळी होतात"]
+        }
+      }
+    },
+    "Grape___Esca_(Black_Measles)": {
+      "crop": "Grape",
+      "disease": "Esca (Black measles)",
+      "is_healthy": false,
+      "disease_type": "Fungal wood and leaf disease",
+      "severity": "High",
+      "description": "Esca is a fungal disease of the wood that shows as yellow and brown stripes between leaf veins, giving a tiger-stripe look. Berries can shrivel and the vine can decline.",
+      "symptoms": ["Yellow and brown stripes between veins on leaves", "Leaf edges dry and the leaf looks scorched", "Dark streaks in the wood when a vine is cut", "Berries shrink and dark spots appear on the skin"],
+      "causes": "A group of wood-decay fungi. They enter through pruning wounds and spread slowly in the wood, mainly in older vines.",
+      "prevention": ["Make clean pruning cuts and protect wounds", "Remove and burn dead or badly affected vines", "Avoid heavy pruning stress and water stress"],
+      "organic_treatment": ["No reliable organic cure exists for infected wood", "Remove badly affected vines and replant with clean stock", "Keep vines strong with balanced water and nutrition"],
+      "chemical_treatment": ["No chemical cure exists for the wood infection", "Pruning wound protectants may help prevent new infections; ask a local extension officer"],
+      "fertilizer": "Use a balanced fertilizer based on a soil test. Keep vines vigorous but not over-fed.",
+      "i18n": {
+        "hi": {
+          "crop": "अंगूर",
+          "disease": "एस्का (ब्लैक मीजल्स)",
+          "description": "यह लकड़ी का फंगल रोग पत्तियों की नसों के बीच पीली और भूरी धारियाँ बनाता है जो बाघ की धारियों जैसी दिखती हैं। फल सिकुड़ सकते हैं।",
+          "symptoms": ["पत्तियों की नसों के बीच पीली और भूरी धारियाँ", "पत्ती का किनारा सूखा और जला हुआ जैसा", "फल सिकुड़ते हैं और छिलके पर गहरे धब्बे"]
+        },
+        "mr": {
+          "crop": "द्राक्ष",
+          "disease": "एस्का (ब्लॅक मीजल्स)",
+          "description": "हा लाकडाचा बुरशीजन्य रोग पानांच्या शिरांमध्ये पिवळ्या आणि तपकिरी रेषा तयार करतो ज्या वाघाच्या पट्ट्यांसारख्या दिसतात. द्राक्षे आकुंचित होऊ शकतात.",
+          "symptoms": ["पानांच्या शिरांमध्ये पिवळ्या आणि तपकिरी रेषा", "पानाची कडा सुकलेली आणि करपलेली", "द्राक्षे आकुंचित होतात आणि सालीवर गडद डाग"]
+        }
+      }
+    },
+    "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+      "crop": "Grape",
+      "disease": "Leaf blight (Isariopsis leaf spot)",
+      "is_healthy": false,
+      "disease_type": "Fungal leaf disease",
+      "severity": "Moderate",
+      "description": "Grape leaf blight is a fungal disease with brown spots that have dark borders and a grey centre. Heavy infection makes leaves dry and fall early.",
+      "symptoms": ["Brown spots with dark borders and a grey centre", "Spots join into large dead patches", "Leaves dry and fall early"],
+      "causes": "The fungus Pseudocercospora vitis (Isariopsis clavispora). It survives in fallen leaves and spreads in warm, humid weather.",
+      "prevention": ["Remove fallen leaves and bury or compost them away from the vineyard", "Prune for open airflow", "Avoid overhead watering"],
+      "organic_treatment": ["Apply copper-based sprays", "Remove and destroy heavily infected leaves", "Use canopy management for airflow"],
+      "chemical_treatment": ["Fungicides with active ingredients such as mancozeb or copper compounds may be used", "Follow the product label and local extension advice"],
+      "fertilizer": "Use a balanced vineyard fertilizer based on a soil test.",
+      "i18n": {
+        "hi": {
+          "crop": "अंगूर",
+          "disease": "लीफ ब्लाइट (इसारियोप्सिस पत्ती धब्बा)",
+          "description": "यह फंगल रोग गहरे किनारे और धूसर केंद्र वाले भूरे धब्बे बनाता है। अधिक संक्रमण में पत्तियाँ सूखकर गिरती हैं।",
+          "symptoms": ["गहरे किनारे और धूसर केंद्र वाले भूरे धब्बे", "पत्तियाँ सूखकर समय से पहले गिरना"]
+        },
+        "mr": {
+          "crop": "द्राक्ष",
+          "disease": "लीफ ब्लाइट (इसारिओप्सिस पान ठिपके)",
+          "description": "हा बुरशीजन्य रोग गडद कडा आणि करड्या मध्यभागासह तपकिरी ठिपके तयार करतो. जास्त प्रादुर्भावात पाने सुकून गळतात.",
+          "symptoms": ["गडद कडा आणि करड्या मध्यभागाचे तपकिरी ठिपके", "पाने सुकून वेळेआधी गळतात"]
+        }
+      }
+    },
+    "Grape___healthy": {
+      "crop": "Grape",
+      "disease": "Healthy",
+      "is_healthy": true,
+      "disease_type": "Healthy",
+      "severity": "None",
+      "description": "The leaf shows no visible disease symptoms and looks like a healthy grape leaf.",
+      "symptoms": ["No visible spots or blight on the leaf", "Even green colour and intact leaf edge"],
+      "causes": "None. The plant is healthy.",
+      "prevention": ["Keep routine pruning and vineyard sanitation", "Water at the base and avoid wetting leaves", "Check leaves regularly for early spots"],
+      "organic_treatment": ["No treatment is needed for a healthy leaf"],
+      "chemical_treatment": ["No chemical treatment is needed"],
+      "fertilizer": "Use a balanced vineyard fertilizer based on a soil test.",
+      "i18n": {
+        "hi": {
+          "crop": "अंगूर",
+          "disease": "स्वस्थ",
+          "description": "पत्ती पर रोग के कोई दृश्य लक्षण नहीं हैं और यह स्वस्थ अंगूर की पत्ती जैसी दिखती है।",
+          "symptoms": ["पत्ती पर कोई धब्बा या झुलसा नहीं", "एक समान हरा रंग"]
+        },
+        "mr": {
+          "crop": "द्राक्ष",
+          "disease": "निरोगी",
+          "description": "पानावर रोगाची कोणतीही दृश्य लक्षणे नाहीत आणि ते निरोगी द्राक्षाच्या पानासारखे दिसते.",
+          "symptoms": ["पानावर कोणतेही ठिपके किंवा करपा नाही", "एकसारखा हिरवा रंग"]
+        }
+      }
+    },
+    "Orange___Haunglongbing_(Citrus_greening)": {
+      "crop": "Orange",
+      "disease": "Citrus greening (Huanglongbing)",
+      "is_healthy": false,
+      "disease_type": "Bacterial disease",
+      "severity": "Very high",
+      "description": "Citrus greening is a serious bacterial disease that blocks the tree's food channels. Leaves show yellow blotchy mottle and fruit stays small, green and bitter.",
+      "symptoms": ["Yellow blotchy mottle on leaves on one side of the midrib", "Leaves look yellow while the veins stay green", "Small, lopsided fruit that stays green at the bottom", "Thin canopy and twig dieback"],
+      "causes": "The bacterium Candidatus Liberibacter asiaticus. It is spread by the Asian citrus psyllid insect and cannot be cured once a tree is infected.",
+      "prevention": ["Use certified disease-free nursery plants", "Control the citrus psyllid insect", "Remove and destroy infected trees to protect nearby orchards"],
+      "organic_treatment": ["There is no cure for an infected tree", "Remove infected trees and control psyllids with neem-based or horticultural oil sprays", "Keep trees healthy with good nutrition and water"],
+      "chemical_treatment": ["No pesticide can cure the infection", "Systemic insecticides for psyllid control may be used as part of an area-wide program; follow local extension advice and label"],
+      "fertilizer": "Use balanced citrus fertilizer with zinc, manganese and iron. Good nutrition helps trees stay productive longer.",
+      "i18n": {
+        "hi": {
+          "crop": "संतरा",
+          "disease": "सिट्रस ग्रीनिंग (हुआंगलोंगबिंग)",
+          "description": "यह एक गंभीर जीवाणु रोग है जो पेड़ की भोजन नलिकाओं को रोकता है। पत्तियों पर पीले धब्बेदार निशान दिखते हैं और फल छोटे, हरे और कड़वे रह जाते हैं।",
+          "symptoms": ["पत्तियों पर पीले अनियमित धब्बेदार निशान", "फल छोटे, टेढ़े और नीचे से हरे रहते हैं"]
+        },
+        "mr": {
+          "crop": "संत्री",
+          "disease": "सिट्रस ग्रीनिंग (हुआंगलॉन्गबिंग)",
+          "description": "हा एक गंभीर जीवाणूजन्य रोग झाडाच्या अन्नवाहिन्या अडवतो. पानांवर पिवळे डाग दिसतात आणि फळे लहान, हिरवी व कडू राहतात.",
+          "symptoms": ["पानांवर पिवळे अनियमित डाग", "फळे लहान, वाकडी आणि खालून हिरवी राहतात"]
+        }
+      }
+    },
+    "Peach___Bacterial_spot": {
+      "crop": "Peach",
+      "disease": "Bacterial spot",
+      "is_healthy": false,
+      "disease_type": "Bacterial leaf and fruit disease",
+      "severity": "Moderate to high",
+      "description": "Bacterial spot causes small, dark, angular spots on peach leaves and sunken dark spots on fruit. Leaves turn yellow and drop in heavy infections.",
+      "symptoms": ["Small dark angular spots on leaves", "Spots fall out and leave shot-holes", "Yellow leaves with early leaf drop", "Dark sunken spots on fruit"],
+      "causes": "Bacteria of the genus Xanthomonas. They spread by rain splash and wind in warm, wet weather.",
+      "prevention": ["Use disease-free nursery stock and resistant varieties", "Avoid overhead watering and working in wet orchards", "Remove infected leaves and prunings"],
+      "organic_treatment": ["Apply copper-based bactericides in early season", "Remove and destroy infected leaves", "Keep trees ventilated with proper pruning"],
+      "chemical_treatment": ["Copper-based sprays or products with active ingredients such as oxytetracycline may be used where registered", "Follow the product label and local extension advice"],
+      "fertilizer": "Use a balanced fertilizer based on a soil test. Avoid excess nitrogen.",
+      "i18n": {
+        "hi": {
+          "crop": "आड़ू",
+          "disease": "बैक्टीरियल स्पॉट (जीवाणु धब्बा रोग)",
+          "description": "यह जीवाणु रोग पत्तियों पर छोटे गहरे कोणीय धब्बे और फलों पर धँसे गहरे धब्बे बनाता है। अधिक संक्रमण में पत्तियाँ पीली होकर गिरती हैं।",
+          "symptoms": ["पत्तियों पर छोटे गहरे कोणीय धब्बे", "धब्बे गिरकर पत्तियों में छेद बन जाते हैं", "फलों पर धँसे गहरे धब्बे"]
+        },
+        "mr": {
+          "crop": "आरू",
+          "disease": "बॅक्टेरियल स्पॉट (जीवाणू ठिपका रोग)",
+          "description": "हा जीवाणूजन्य रोग पानांवर लहान गडद कोनीय ठिपके आणि फळांवर खोल गडद डाग तयार करतो. जास्त प्रादुर्भावात पाने पिवळी होऊन गळतात.",
+          "symptoms": ["पानांवर लहान गडद कोनीय ठिपके", "ठिपके गळून पानांना भोके पडतात", "फळांवर खोल गडद डाग"]
+        }
+      }
+    },
+    "Peach___healthy": {
+      "crop": "Peach",
+      "disease": "Healthy",
+      "is_healthy": true,
+      "disease_type": "Healthy",
+      "severity": "None",
+      "description": "The leaf shows no visible disease symptoms and looks like a healthy peach leaf.",
+      "symptoms": ["No visible spots or blight on the leaf", "Even green colour and intact leaf edge"],
+      "causes": "None. The plant is healthy.",
+      "prevention": ["Keep routine pruning and orchard sanitation", "Water at the base and avoid wetting leaves", "Check leaves regularly for early spots"],
+      "organic_treatment": ["No treatment is needed for a healthy leaf"],
+      "chemical_treatment": ["No chemical treatment is needed"],
+      "fertilizer": "Use a balanced fertilizer based on a soil test.",
+      "i18n": {
+        "hi": {
+          "crop": "आड़ू",
+          "disease": "स्वस्थ",
+          "description": "पत्ती पर रोग के कोई दृश्य लक्षण नहीं हैं और यह स्वस्थ आड़ू की पत्ती जैसी दिखती है।",
+          "symptoms": ["पत्ती पर कोई धब्बा या झुलसा नहीं", "एक समान हरा रंग"]
+        },
+        "mr": {
+          "crop": "आरू",
+          "disease": "निरोगी",
+          "description": "पानावर रोगाची कोणतीही दृश्य लक्षणे नाहीत आणि ते निरोगी आरूच्या पानासारखे दिसते.",
+          "symptoms": ["पानावर कोणतेही ठिपके किंवा करपा नाही", "एकसारखा हिरवा रंग"]
+        }
+      }
+    },
+    "Pepper,_bell___Bacterial_spot": {
+      "crop": "Pepper (bell)",
+      "disease": "Bacterial spot",
+      "is_healthy": false,
+      "disease_type": "Bacterial leaf and fruit disease",
+      "severity": "Moderate to high",
+      "description": "Bacterial spot causes small, dark, water-soaked spots on pepper leaves and rough scabby spots on the fruit. Leaves turn yellow and drop in wet weather.",
+      "symptoms": ["Small dark water-soaked spots on leaves", "Spots turn brown with a yellow halo", "Leaves yellow and fall early", "Rough raised scabby spots on fruit"],
+      "causes": "Bacteria of the genus Xanthomonas. They survive in seed and crop residue and spread by rain splash.",
+      "prevention": ["Use clean, certified seed and disease-free transplants", "Rotate with a non-host crop for two to three years", "Avoid overhead watering and working in wet fields"],
+      "organic_treatment": ["Apply copper-based bactericides at the first sign of spots", "Remove and destroy infected plants and residue", "Use drip irrigation to keep leaves dry"],
+      "chemical_treatment": ["Copper-based sprays may be used where registered", "Follow the product label and local extension advice"],
+      "fertilizer": "Use a balanced fertilizer based on a soil test. Avoid excess nitrogen.",
+      "i18n": {
+        "hi": {
+          "crop": "शिमला मिर्च",
+          "disease": "बैक्टीरियल स्पॉट (जीवाणु धब्बा रोग)",
+          "description": "यह जीवाणु रोग पत्तियों पर छोटे गहरे धब्बे और फलों पर खुरदुरे धब्बे बनाता है। अधिक संक्रमण में पत्तियाँ पीली होकर गिरती हैं।",
+          "symptoms": ["पत्तियों पर छोटे गहरे धब्बे जिनके चारों ओर पीला घेरा", "फलों पर खुरदुरे उभरे धब्बे"]
+        },
+        "mr": {
+          "crop": "ढोबळी मिरची",
+          "disease": "बॅक्टेरियल स्पॉट (जीवाणू ठिपका रोग)",
+          "description": "हा जीवाणूजन्य रोग पानांवर लहान गडद ठिपके आणि फळांवर खरबरीत डाग तयार करतो. जास्त प्रादुर्भावात पाने पिवळी होऊन गळतात.",
+          "symptoms": ["पानांवर लहान गडद ठिपके आणि त्याभोवती पिवळी कडा", "फळांवर खरबरीत उठलेले डाग"]
+        }
+      }
+    },
+    "Pepper,_bell___healthy": {
+      "crop": "Pepper (bell)",
+      "disease": "Healthy",
+      "is_healthy": true,
+      "disease_type": "Healthy",
+      "severity": "None",
+      "description": "The leaf shows no visible disease symptoms and looks like a healthy bell pepper leaf.",
+      "symptoms": ["No visible spots or blight on the leaf", "Even green colour and intact leaf edge"],
+      "causes": "None. The plant is healthy.",
+      "prevention": ["Rotate crops and use clean seed", "Water at the base and avoid wetting leaves", "Check leaves regularly for early spots"],
+      "organic_treatment": ["No treatment is needed for a healthy leaf"],
+      "chemical_treatment": ["No chemical treatment is needed"],
+      "fertilizer": "Use a balanced fertilizer based on a soil test.",
+      "i18n": {
+        "hi": {
+          "crop": "शिमला मिर्च",
+          "disease": "स्वस्थ",
+          "description": "पत्ती पर रोग के कोई दृश्य लक्षण नहीं हैं और यह स्वस्थ शिमला मिर्च की पत्ती जैसी दिखती है।",
+          "symptoms": ["पत्ती पर कोई धब्बा या झुलसा नहीं", "एक समान हरा रंग"]
+        },
+        "mr": {
+          "crop": "ढोबळी मिरची",
+          "disease": "निरोगी",
+          "description": "पानावर रोगाची कोणतीही दृश्य लक्षणे नाहीत आणि ते निरोगी ढोबळी मिरचीच्या पानासारखे दिसते.",
+          "symptoms": ["पानावर कोणतेही ठिपके किंवा करपा नाही", "एकसारखा हिरवा रंग"]
+        }
+      }
+    }
+  }
+}

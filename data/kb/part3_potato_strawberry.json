@@ -1,0 +1,228 @@
+{
+  "classes": {
+    "Potato___Early_blight": {
+      "crop": "Potato",
+      "disease": "Early blight",
+      "is_healthy": false,
+      "disease_type": "Fungal leaf disease",
+      "severity": "Moderate",
+      "description": "Early blight is a fungal disease with dark brown spots that have target-like rings. It usually starts on older, lower leaves and can reduce yield.",
+      "symptoms": ["Dark brown spots with concentric target rings on older leaves", "Yellow area around the spots", "Spots join and the leaf dries", "Lower leaves affected first"],
+      "causes": "The fungus Alternaria solani. It survives in crop residue and soil and spreads in warm, humid weather with wet and dry spells.",
+      "prevention": ["Rotate with a non-host crop for two to three years", "Remove and destroy crop residue after harvest", "Keep plants well fed and avoid water stress"],
+      "organic_treatment": ["Apply copper-based or neem-based sprays at the first sign of spots", "Remove and destroy infected lower leaves", "Use drip irrigation to keep the foliage dry"],
+      "chemical_treatment": ["Fungicides with active ingredients such as mancozeb or chlorothalonil may be used", "Follow the product label and local extension advice"],
+      "fertilizer": "Use a balanced fertilizer based on a soil test with enough potassium. Healthy plants resist blight better.",
+      "i18n": {
+        "hi": {
+          "crop": "आलू",
+          "disease": "अर्ली ब्लाइट (अगेती झुलसा)",
+          "description": "यह फंगल रोग पुरानी, निचली पत्तियों पर गहरे भूरे धब्बे बनाता है जिनमें गोल छल्ले दिखते हैं। इससे उपज घट सकती है।",
+          "symptoms": ["पुरानी पत्तियों पर गोल छल्लों वाले गहरे भूरे धब्बे", "धब्बों के चारों ओर पीला रंग", "निचली पत्तियाँ पहले प्रभावित होती हैं"]
+        },
+        "mr": {
+          "crop": "बटाटा",
+          "disease": "अर्ली ब्लाइट (लवकर करपा)",
+          "description": "हा बुरशीजन्य रोग जुन्या, खालच्या पानांवर गडद तपकिरी ठिपके तयार करतो ज्यात गोल वलये दिसतात. यामुळे उत्पादन कमी होऊ शकते.",
+          "symptoms": ["जुन्या पानांवर गोल वलयांचे गडद तपकिरी ठिपके", "ठिपक्यांभोवती पिवळा रंग", "खालची पाने आधी प्रभावित होतात"]
+        }
+      }
+    },
+    "Potato___Late_blight": {
+      "crop": "Potato",
+      "disease": "Late blight",
+      "is_healthy": false,
+      "disease_type": "Oomycete leaf disease",
+      "severity": "High",
+      "description": "Late blight is a fast-spreading disease with large, dark, water-soaked patches on leaves. It can destroy a field in cool, wet weather and also rots tubers.",
+      "symptoms": ["Large dark brown to black water-soaked patches on leaves", "Patches spread fast in wet weather", "White fuzzy growth on the underside of patches in humid conditions", "Whole leaves and stems turn black and die"],
+      "causes": "The oomycete Phytophthora infestans. It spreads fast by wind and rain in cool, wet weather.",
+      "prevention": ["Plant certified disease-free seed tubers", "Avoid overhead watering and keep foliage dry", "Remove and destroy infected plants at once"],
+      "organic_treatment": ["Apply copper-based sprays at the first sign of patches", "Remove and destroy infected plants away from the field", "Improve airflow and avoid dense planting"],
+      "chemical_treatment": ["Fungicides with active ingredients such as mancozeb, chlorothalonil or metalaxyl may be used", "Follow the product label and local extension advice"],
+      "fertilizer": "Use a balanced fertilizer based on a soil test. Avoid excess nitrogen, which makes soft growth that is more prone to blight.",
+      "i18n": {
+        "hi": {
+          "crop": "आलू",
+          "disease": "लेट ब्लाइट (पछेती झुलसा)",
+          "description": "यह तेजी से फैलने वाला रोग पत्तियों पर बड़े, गहरे, पानी जैसे धब्बे बनाता है। ठंडे और गीले मौसम में यह खेत को नष्ट कर सकता है और कंद को भी सड़ाता है।",
+          "symptoms": ["पत्तियों पर बड़े गहरे भूरे-काले धब्बे", "गीले मौसम में धब्बे तेजी से फैलते हैं", "पूरी पत्तियाँ और तने काले होकर मर जाते हैं"]
+        },
+        "mr": {
+          "crop": "बटाटा",
+          "disease": "लेट ब्लाइट (उशीरा करपा)",
+          "description": "हा वेगाने पसरणारा रोग पानांवर मोठे, गडद, पाणीसारखे डाग तयार करतो. थंड आणि ओल्या हवामानात हा शेत नष्ट करू शकतो आणि कंदही सडतो.",
+          "symptoms": ["पानांवर मोठे गडद तपकिरी-काळे डाग", "ओल्या हवामानात डाग वेगाने पसरतात", "पाने आणि देठ काळे होऊन मरतात"]
+        }
+      }
+    },
+    "Potato___healthy": {
+      "crop": "Potato",
+      "disease": "Healthy",
+      "is_healthy": true,
+      "disease_type": "Healthy",
+      "severity": "None",
+      "description": "The leaf shows no visible disease symptoms and looks like a healthy potato leaf.",
+      "symptoms": ["No visible spots or blight on the leaf", "Even green colour and intact leaf edge"],
+      "causes": "None. The plant is healthy.",
+      "prevention": ["Rotate crops and use certified seed", "Water at the base and avoid wetting leaves", "Check leaves regularly for early spots"],
+      "organic_treatment": ["No treatment is needed for a healthy leaf"],
+      "chemical_treatment": ["No chemical treatment is needed"],
+      "fertilizer": "Use a balanced fertilizer based on a soil test.",
+      "i18n": {
+        "hi": {
+          "crop": "आलू",
+          "disease": "स्वस्थ",
+          "description": "पत्ती पर रोग के कोई दृश्य लक्षण नहीं हैं और यह स्वस्थ आलू की पत्ती जैसी दिखती है।",
+          "symptoms": ["पत्ती पर कोई धब्बा या झुलसा नहीं", "एक समान हरा रंग"]
+        },
+        "mr": {
+          "crop": "बटाटा",
+          "disease": "निरोगी",
+          "description": "पानावर रोगाची कोणतीही दृश्य लक्षणे नाहीत आणि ते निरोगी बटाट्याच्या पानासारखे दिसते.",
+          "symptoms": ["पानावर कोणतेही ठिपके किंवा करपा नाही", "एकसारखा हिरवा रंग"]
+        }
+      }
+    },
+    "Raspberry___healthy": {
+      "crop": "Raspberry",
+      "disease": "Healthy",
+      "is_healthy": true,
+      "disease_type": "Healthy",
+      "severity": "None",
+      "description": "The leaf shows no visible disease symptoms and looks like a healthy raspberry leaf.",
+      "symptoms": ["No visible spots or blight on the leaf", "Even green colour and intact leaf edge"],
+      "causes": "None. The plant is healthy.",
+      "prevention": ["Prune old canes and keep the patch clean", "Water at the base and mulch the root zone", "Check leaves regularly for early spots"],
+      "organic_treatment": ["No treatment is needed for a healthy leaf"],
+      "chemical_treatment": ["No chemical treatment is needed"],
+      "fertilizer": "Use a balanced fertilizer based on a soil test. Avoid excess nitrogen.",
+      "i18n": {
+        "hi": {
+          "crop": "रास्पबेरी",
+          "disease": "स्वस्थ",
+          "description": "पत्ती पर रोग के कोई दृश्य लक्षण नहीं हैं और यह स्वस्थ रास्पबेरी की पत्ती जैसी दिखती है।",
+          "symptoms": ["पत्ती पर कोई धब्बा या झुलसा नहीं", "एक समान हरा रंग"]
+        },
+        "mr": {
+          "crop": "रास्पबेरी",
+          "disease": "निरोगी",
+          "description": "पानावर रोगाची कोणतीही दृश्य लक्षणे नाहीत आणि ते निरोगी रास्पबेरीच्या पानासारखे दिसते.",
+          "symptoms": ["पानावर कोणतेही ठिपके किंवा करपा नाही", "एकसारखा हिरवा रंग"]
+        }
+      }
+    },
+    "Soybean___healthy": {
+      "crop": "Soybean",
+      "disease": "Healthy",
+      "is_healthy": true,
+      "disease_type": "Healthy",
+      "severity": "None",
+      "description": "The leaf shows no visible disease symptoms and looks like a healthy soybean leaf.",
+      "symptoms": ["No visible spots or blight on the leaf", "Even green colour and intact leaf edge"],
+      "causes": "None. The plant is healthy.",
+      "prevention": ["Rotate crops and use clean seed", "Keep the field weed-free and well drained", "Check leaves regularly for early spots"],
+      "organic_treatment": ["No treatment is needed for a healthy leaf"],
+      "chemical_treatment": ["No chemical treatment is needed"],
+      "fertilizer": "Use a balanced fertilizer based on a soil test. Soybean fixes its own nitrogen with root bacteria.",
+      "i18n": {
+        "hi": {
+          "crop": "सोयाबीन",
+          "disease": "स्वस्थ",
+          "description": "पत्ती पर रोग के कोई दृश्य लक्षण नहीं हैं और यह स्वस्थ सोयाबीन की पत्ती जैसी दिखती है।",
+          "symptoms": ["पत्ती पर कोई धब्बा या झुलसा नहीं", "एक समान हरा रंग"]
+        },
+        "mr": {
+          "crop": "सोयाबीन",
+          "disease": "निरोगी",
+          "description": "पानावर रोगाची कोणतीही दृश्य लक्षणे नाहीत आणि ते निरोगी सोयाबीनच्या पानासारखे दिसते.",
+          "symptoms": ["पानावर कोणतेही ठिपके किंवा करपा नाही", "एकसारखा हिरवा रंग"]
+        }
+      }
+    },
+    "Squash___Powdery_mildew": {
+      "crop": "Squash",
+      "disease": "Powdery mildew",
+      "is_healthy": false,
+      "disease_type": "Fungal leaf disease",
+      "severity": "Moderate",
+      "description": "Powdery mildew covers squash leaves with white, dusty fungal growth. It spreads in warm, dry weather and reduces the green leaf area.",
+      "symptoms": ["White to grey powdery patches on the top of leaves", "Patches spread and cover the whole leaf", "Leaves turn yellow and dry", "Older leaves affected first"],
+      "causes": "Powdery mildew fungi such as Podosphaera xanthii. They spread by wind in warm weather with high humidity.",
+      "prevention": ["Grow resistant varieties where possible", "Space plants for good airflow", "Avoid excess nitrogen and keep leaves dry"],
+      "organic_treatment": ["Apply potassium bicarbonate, sulfur or neem oil sprays", "Remove and destroy badly infected leaves", "Use milk-based sprays on early infections"],
+      "chemical_treatment": ["Fungicides with active ingredients such as myclobutanil or azoxystrobin may be used", "Follow the product label and local extension advice"],
+      "fertilizer": "Use a balanced fertilizer based on a soil test. Avoid excess nitrogen.",
+      "i18n": {
+        "hi": {
+          "crop": "स्क्वैश (कद्दू वर्ग)",
+          "disease": "पाउडरी मिल्ड्यू (चूर्णिल आसिता)",
+          "description": "यह फंगल रोग स्क्वैश की पत्तियों को सफेद पाउडर जैसी परत से ढक देता है। यह गर्म, शुष्क मौसम में फैलता है।",
+          "symptoms": ["पत्तियों के ऊपर सफेद-धूसर पाउडर जैसे धब्बे", "पत्तियाँ पीली होकर सूखने लगती हैं"]
+        },
+        "mr": {
+          "crop": "भोपळा वर्ग",
+          "disease": "भुरी (पावडर मिल्ड्यू)",
+          "description": "हा बुरशीजन्य रोग भोपळा वर्गाच्या पानांवर पांढऱ्या पावडरसारखा थर तयार करतो. उबदार, कोरड्या हवामानात पसरतो.",
+          "symptoms": ["पानांच्या वर पांढरे-करडे पावडरसारखे ठिपके", "पाने पिवळी होऊन सुकू लागतात"]
+        }
+      }
+    },
+    "Strawberry___Leaf_scorch": {
+      "crop": "Strawberry",
+      "disease": "Leaf scorch",
+      "is_healthy": false,
+      "disease_type": "Fungal leaf disease",
+      "severity": "Moderate",
+      "description": "Strawberry leaf scorch is a fungal disease with small purple spots on the leaves. The spots join and the leaf edge looks burnt, so the leaf dries out.",
+      "symptoms": ["Small purple to dark red spots on leaves", "Spots join into large dark patches", "Leaf edges look scorched and dry", "Old leaves affected first"],
+      "causes": "The fungus Diplocarpon earlianum. It survives in old leaves and spreads by rain splash in warm, wet weather.",
+      "prevention": ["Remove old and infected leaves after harvest", "Space plants for airflow and avoid overhead watering", "Rotate the strawberry bed with other crops"],
+      "organic_treatment": ["Remove and destroy infected leaves", "Apply copper-based sprays in early season", "Keep the bed clean and well ventilated"],
+      "chemical_treatment": ["Fungicides with active ingredients such as captan or myclobutanil may be used", "Follow the product label and local extension advice"],
+      "fertilizer": "Use a balanced fertilizer based on a soil test. Avoid excess nitrogen.",
+      "i18n": {
+        "hi": {
+          "crop": "स्ट्रॉबेरी",
+          "disease": "लीफ स्कॉर्च (पत्ती झुलसा)",
+          "description": "यह फंगल रोग पत्तियों पर छोटे बैंगनी धब्बे बनाता है। धब्बे मिलकर पत्ती के किनारे को जले जैसा बना देते हैं।",
+          "symptoms": ["पत्तियों पर छोटे बैंगनी-गहरे लाल धब्बे", "पत्ती का किनारा जला हुआ और सूखा"]
+        },
+        "mr": {
+          "crop": "स्ट्रॉबेरी",
+          "disease": "लीफ स्कॉर्च (पान करपा)",
+          "description": "हा बुरशीजन्य रोग पानांवर लहान जांभळे ठिपके तयार करतो. ठिपके एकत्र होऊन पानाची कडा जळल्यासारखी दिसते.",
+          "symptoms": ["पानांवर लहान जांभळे-गडद लाल ठिपके", "पानाची कडा जळलेली आणि सुकलेली"]
+        }
+      }
+    },
+    "Strawberry___healthy": {
+      "crop": "Strawberry",
+      "disease": "Healthy",
+      "is_healthy": true,
+      "disease_type": "Healthy",
+      "severity": "None",
+      "description": "The leaf shows no visible disease symptoms and looks like a healthy strawberry leaf.",
+      "symptoms": ["No visible spots or blight on the leaf", "Even green colour and intact leaf edge"],
+      "causes": "None. The plant is healthy.",
+      "prevention": ["Remove old leaves after harvest", "Water at the base and keep the bed clean", "Check leaves regularly for early spots"],
+      "organic_treatment": ["No treatment is needed for a healthy leaf"],
+      "chemical_treatment": ["No chemical treatment is needed"],
+      "fertilizer": "Use a balanced fertilizer based on a soil test.",
+      "i18n": {
+        "hi": {
+          "crop": "स्ट्रॉबेरी",
+          "disease": "स्वस्थ",
+          "description": "पत्ती पर रोग के कोई दृश्य लक्षण नहीं हैं और यह स्वस्थ स्ट्रॉबेरी की पत्ती जैसी दिखती है।",
+          "symptoms": ["पत्ती पर कोई धब्बा या झुलसा नहीं", "एक समान हरा रंग"]
+        },
+        "mr": {
+          "crop": "स्ट्रॉबेरी",
+          "disease": "निरोगी",
+          "description": "पानावर रोगाची कोणतीही दृश्य लक्षणे नाहीत आणि ते निरोगी स्ट्रॉबेरीच्या पानासारखे दिसते.",
+          "symptoms": ["पानावर कोणतेही ठिपके किंवा करपा नाही", "एकसारखा हिरवा रंग"]
+        }
+      }
+    }
+  }
+}

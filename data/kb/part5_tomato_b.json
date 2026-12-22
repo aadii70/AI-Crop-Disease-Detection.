@@ -1,0 +1,144 @@
+{
+  "classes": {
+    "Tomato___Spider_mites Two-spotted_spider_mite": {
+      "crop": "Tomato",
+      "disease": "Spider mites (two-spotted spider mite)",
+      "is_healthy": false,
+      "disease_type": "Pest (mite) damage",
+      "severity": "Moderate",
+      "description": "Two-spotted spider mites are tiny pests that suck sap from the underside of tomato leaves. Leaves get fine yellow speckles, then dry and turn bronze. Fine webbing may cover the leaf.",
+      "symptoms": ["Fine yellow or white speckles on leaves", "Leaves turn yellow, bronze or dry", "Fine webbing on the underside of leaves", "Mites look like tiny moving dots on the leaf"],
+      "causes": "The two-spotted spider mite (Tetranychus urticae). It multiplies fast in hot, dry weather.",
+      "prevention": ["Keep plants watered to avoid drought stress", "Check the underside of leaves often in hot, dry weather", "Remove weeds that host mites"],
+      "organic_treatment": ["Spray neem oil or insecticidal soap on the underside of leaves", "Use a strong water jet to wash mites off leaves", "Release or conserve natural predators such as predatory mites", "Repeat sprays because mites multiply fast"],
+      "chemical_treatment": ["Acaricides with active ingredients such as abamectin or bifenazate may be used where registered", "Follow the product label and local extension advice"],
+      "fertilizer": "Use a balanced fertilizer based on a soil test. Avoid excess nitrogen, which favours mites.",
+      "i18n": {
+        "hi": {
+          "crop": "टमाटर",
+          "disease": "मकड़ी माइट (दो-धब्बेदार माइट)",
+          "description": "यह छोटा कीट पत्तियों के नीचे से रस चूसता है। पत्तियों पर बारीक पीले धब्बे बनते हैं, फिर वे सूखकर भूरी हो जाती हैं और उन पर जाला दिख सकता है।",
+          "symptoms": ["पत्तियों पर बारीक पीले-सफेद धब्बे", "पत्तियाँ पीली, भूरी या सूखी हो जाती हैं", "पत्ती के नीचे बारीक जाला"]
+        },
+        "mr": {
+          "crop": "टोमॅटो",
+          "disease": "कोळी माइट (दोन ठिपक्यांची माइट)",
+          "description": "ही लहान कीटक पानांच्या खालून रस शोषतो. पानांवर बारीक पिवळे ठिपके येतात, नंतर पाने सुकून तांबूस होतात आणि त्यावर जाळे दिसू शकते.",
+          "symptoms": ["पानांवर बारीक पिवळे-पांढरे ठिपके", "पाने पिवळी, तांबूस किंवा सुकलेली होतात", "पानाच्या खाली बारीक जाळे"]
+        }
+      }
+    },
+    "Tomato___Target_Spot": {
+      "crop": "Tomato",
+      "disease": "Target spot",
+      "is_healthy": false,
+      "disease_type": "Fungal leaf and fruit disease",
+      "severity": "Moderate",
+      "description": "Target spot causes small brown spots with a light centre and rings that look like a target. It affects leaves, stems and fruit in warm, humid weather.",
+      "symptoms": ["Small brown spots with a light centre and target-like rings", "Spots join and leaves dry out", "Dark sunken spots on fruit", "Lower leaves affected first"],
+      "causes": "The fungus Corynespora cassiicola. It survives in crop residue and spreads in warm, humid weather by wind and rain.",
+      "prevention": ["Remove crop residue after harvest", "Rotate with a non-host crop", "Stake plants and prune for airflow"],
+      "organic_treatment": ["Remove and destroy infected leaves", "Apply copper-based or neem-based sprays", "Keep foliage dry with drip irrigation"],
+      "chemical_treatment": ["Fungicides with active ingredients such as azoxystrobin or chlorothalonil may be used", "Follow the product label and local extension advice"],
+      "fertilizer": "Use a balanced fertilizer based on a soil test with enough potassium.",
+      "i18n": {
+        "hi": {
+          "crop": "टमाटर",
+          "disease": "टारगेट स्पॉट (लक्ष्य धब्बा रोग)",
+          "description": "यह फंगल रोग हल्के केंद्र और छल्लों वाले छोटे भूरे धब्बे बनाता है जो निशाने जैसे दिखते हैं। गर्म और नम मौसम में यह पत्तियों, तनों और फलों को प्रभावित करता है।",
+          "symptoms": ["हल्के केंद्र और छल्लों वाले छोटे भूरे धब्बे", "फलों पर गहरे धँसे धब्बे"]
+        },
+        "mr": {
+          "crop": "टोमॅटो",
+          "disease": "टार्गेट स्पॉट (लक्ष्य ठिपका रोग)",
+          "description": "हा बुरशीजन्य रोग फिकट मध्यभाग आणि वलयांचे लहान तपकिरी ठिपके तयार करतो जे लक्ष्यासारखे दिसतात. उबदार आणि दमट हवामानात पाने, देठ आणि फळांवर परिणाम होतो.",
+          "symptoms": ["फिकट मध्यभाग आणि वलयांचे लहान तपकिरी ठिपके", "फळांवर गडद खोल डाग"]
+        }
+      }
+    },
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+      "crop": "Tomato",
+      "disease": "Tomato yellow leaf curl virus",
+      "is_healthy": false,
+      "disease_type": "Viral disease",
+      "severity": "High",
+      "description": "Tomato yellow leaf curl virus makes leaves small, yellow at the edges and curled upward. Plants stay stunted and produce few fruit. Whiteflies spread the virus.",
+      "symptoms": ["Yellow leaf edges and upward curling leaves", "Small, thick leaves and stunted plants", "Bushes look bunchy at the top", "Few flowers and very little fruit"],
+      "causes": "Tomato yellow leaf curl virus. It is spread by the whitefly insect and cannot be cured once a plant is infected.",
+      "prevention": ["Use resistant varieties and clean transplants", "Control whiteflies and remove weeds that host them", "Use yellow sticky traps and insect netting in nurseries"],
+      "organic_treatment": ["Remove and destroy infected plants at once", "Spray neem oil or insecticidal soap to control whiteflies", "Use yellow sticky traps and conserve natural enemies"],
+      "chemical_treatment": ["No chemical can cure the virus", "Insecticides for whitefly control may be used to protect healthy plants; follow the product label and local extension advice"],
+      "fertilizer": "Use a balanced fertilizer based on a soil test. Good nutrition helps healthy plants, but it does not cure the virus.",
+      "i18n": {
+        "hi": {
+          "crop": "टमाटर",
+          "disease": "टमाटर पीला पत्ती मुड़ने का वायरस (TYLCV)",
+          "description": "यह वायरस पत्तियों को छोटा, किनारों से पीला और ऊपर की ओर मुड़ा हुआ बनाता है। पौधे छोटे रह जाते हैं और फल कम लगते हैं। सफेद मक्खी इस वायरस को फैलाती है।",
+          "symptoms": ["पत्तियों के किनारे पीले और पत्तियाँ ऊपर मुड़ी हुई", "पौधे छोटे और झाड़ी जैसे", "फूल और फल बहुत कम"]
+        },
+        "mr": {
+          "crop": "टोमॅटो",
+          "disease": "टोमॅटो पिवळ्या पानांचा वळणा व्हायरस (TYLCV)",
+          "description": "हा विषाणू पाने लहान, कडेने पिवळी आणि वर वळलेली करतो. झाडे खुजी राहतात आणि फळे कमी येतात. पांढरी माशी हा विषाणू पसरवते.",
+          "symptoms": ["पानांच्या कडा पिवळ्या आणि पाने वर वळलेली", "झाडे लहान आणि बुशासारखी", "फुले आणि फळे फार कमी"]
+        }
+      }
+    },
+    "Tomato___Tomato_mosaic_virus": {
+      "crop": "Tomato",
+      "disease": "Tomato mosaic virus",
+      "is_healthy": false,
+      "disease_type": "Viral disease",
+      "severity": "Moderate to high",
+      "description": "Tomato mosaic virus gives leaves a light and dark green mottled pattern. Leaves can curl and narrow, and fruit can show yellow blotches. It spreads by contact and infected seed.",
+      "symptoms": ["Light and dark green mottled pattern on leaves", "Leaves curl and look narrow or fern-like", "Yellow blotches on fruit", "Stunted growth"],
+      "causes": "Tomato mosaic virus. It spreads by handling, tools and infected seed, and survives in plant debris.",
+      "prevention": ["Use certified virus-free seed", "Wash hands and tools before touching plants", "Remove and destroy infected plants and avoid smoking or tobacco near plants"],
+      "organic_treatment": ["Remove and destroy infected plants at once", "Disinfect tools with soap or a diluted bleach solution", "There is no cure for the virus"],
+      "chemical_treatment": ["No chemical can cure the virus", "Control aphids and other sap-sucking insects that can help spread it; follow the product label and local extension advice"],
+      "fertilizer": "Use a balanced fertilizer based on a soil test. Good nutrition supports healthy growth but does not cure the virus.",
+      "i18n": {
+        "hi": {
+          "crop": "टमाटर",
+          "disease": "टमाटर मोज़ेक वायरस",
+          "description": "यह वायरस पत्तियों पर हल्के और गहरे हरे रंग का मोज़ेक पैटर्न बनाता है। पत्तियाँ मुड़ सकती हैं और फलों पर पीले धब्बे आ सकते हैं। यह छूने और संक्रमित बीज से फैलता है।",
+          "symptoms": ["पत्तियों पर हल्के और गहरे हरे रंग का मोज़ेक पैटर्न", "पत्तियाँ मुड़कर पतली दिखती हैं", "फलों पर पीले धब्बे"]
+        },
+        "mr": {
+          "crop": "टोमॅटो",
+          "disease": "टोमॅटो मोझेक व्हायरस",
+          "description": "हा विषाणू पानांवर फिकट आणि गडद हिरव्या रंगाचा मोझेक नमुना तयार करतो. पाने वळू शकतात आणि फळांवर पिवळे डाग येऊ शकतात. हात लावल्याने आणि बाधित बियाण्याने पसरतो.",
+          "symptoms": ["पानांवर फिकट आणि गडद हिरव्या रंगाचा मोझेक नमुना", "पाने वळून पातळ दिसतात", "फळांवर पिवळे डाग"]
+        }
+      }
+    },
+    "Tomato___healthy": {
+      "crop": "Tomato",
+      "disease": "Healthy",
+      "is_healthy": true,
+      "disease_type": "Healthy",
+      "severity": "None",
+      "description": "The leaf shows no visible disease symptoms and looks like a healthy tomato leaf.",
+      "symptoms": ["No visible spots, mottling or blight on the leaf", "Even green colour and intact leaf edge"],
+      "causes": "None. The plant is healthy.",
+      "prevention": ["Rotate crops and use clean seed or transplants", "Water at the base and avoid wetting leaves", "Check leaves regularly for early spots"],
+      "organic_treatment": ["No treatment is needed for a healthy leaf"],
+      "chemical_treatment": ["No chemical treatment is needed"],
+      "fertilizer": "Use a balanced fertilizer based on a soil test with enough calcium to prevent blossom end rot.",
+      "i18n": {
+        "hi": {
+          "crop": "टमाटर",
+          "disease": "स्वस्थ",
+          "description": "पत्ती पर रोग के कोई दृश्य लक्षण नहीं हैं और यह स्वस्थ टमाटर की पत्ती जैसी दिखती है।",
+          "symptoms": ["पत्ती पर कोई धब्बा, धारी या झुलसा नहीं", "एक समान हरा रंग"]
+        },
+        "mr": {
+          "crop": "टोमॅटो",
+          "disease": "निरोगी",
+          "description": "पानावर रोगाची कोणतीही दृश्य लक्षणे नाहीत आणि ते निरोगी टोमॅटोच्या पानासारखे दिसते.",
+          "symptoms": ["पानावर कोणतेही ठिपके, रेषा किंवा करपा नाही", "एकसारखा हिरवा रंग"]
+        }
+      }
+    }
+  }
+}

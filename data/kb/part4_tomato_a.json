@@ -1,0 +1,144 @@
+{
+  "classes": {
+    "Tomato___Bacterial_spot": {
+      "crop": "Tomato",
+      "disease": "Bacterial spot",
+      "is_healthy": false,
+      "disease_type": "Bacterial leaf and fruit disease",
+      "severity": "Moderate to high",
+      "description": "Bacterial spot causes small, dark, greasy-looking spots on tomato leaves and raised scabby spots on green fruit. Leaves turn yellow and drop in wet weather.",
+      "symptoms": ["Small dark greasy spots on leaves", "Spots with a yellow halo", "Leaves yellow and drop early", "Small raised scabby spots on fruit"],
+      "causes": "Bacteria of the genus Xanthomonas. They survive in seed and crop residue and spread by rain splash and handling in wet weather.",
+      "prevention": ["Use certified disease-free seed and transplants", "Rotate with a non-host crop for two to three years", "Avoid overhead watering and working in wet fields"],
+      "organic_treatment": ["Apply copper-based bactericides at the first sign of spots", "Remove and destroy infected plants and residue", "Use drip irrigation and mulch to keep leaves dry"],
+      "chemical_treatment": ["Copper-based sprays may be used where registered", "Follow the product label and local extension advice"],
+      "fertilizer": "Use a balanced fertilizer based on a soil test with enough calcium to prevent fruit disorders.",
+      "i18n": {
+        "hi": {
+          "crop": "टमाटर",
+          "disease": "बैक्टीरियल स्पॉट (जीवाणु धब्बा रोग)",
+          "description": "यह जीवाणु रोग टमाटर की पत्तियों पर छोटे गहरे चिकने धब्बे और हरे फलों पर उभरे खुरदुरे धब्बे बनाता है। गीले मौसम में पत्तियाँ पीली होकर गिरती हैं।",
+          "symptoms": ["पत्तियों पर छोटे गहरे चिकने धब्बे", "धब्बों के चारों ओर पीला घेरा", "फलों पर छोटे उभरे खुरदुरे धब्बे"]
+        },
+        "mr": {
+          "crop": "टोमॅटो",
+          "disease": "बॅक्टेरियल स्पॉट (जीवाणू ठिपका रोग)",
+          "description": "हा जीवाणूजन्य रोग टोमॅटोच्या पानांवर लहान गडद चिकट ठिपके आणि हिरव्या फळांवर उठलेले खरबरीत डाग तयार करतो. ओल्या हवामानात पाने पिवळी होऊन गळतात.",
+          "symptoms": ["पानांवर लहान गडद चिकट ठिपके", "ठिपक्यांभोवती पिवळी कडा", "फळांवर लहान उठलेले खरबरीत डाग"]
+        }
+      }
+    },
+    "Tomato___Early_blight": {
+      "crop": "Tomato",
+      "disease": "Early blight",
+      "is_healthy": false,
+      "disease_type": "Fungal leaf disease",
+      "severity": "Moderate",
+      "description": "Early blight is a fungal disease with dark brown spots that have target-like rings. It starts on older, lower leaves and can reduce fruit size.",
+      "symptoms": ["Dark brown spots with concentric target rings on older leaves", "Yellow area around the spots", "Spots join and the leaf dries", "Stems can show dark sunken spots"],
+      "causes": "The fungus Alternaria solani. It survives in crop residue and soil and spreads in warm, humid weather.",
+      "prevention": ["Rotate with a non-host crop for two to three years", "Remove and destroy crop residue after harvest", "Stake plants and keep them well fed"],
+      "organic_treatment": ["Apply copper-based or neem-based sprays at the first sign of spots", "Remove and destroy infected lower leaves", "Use drip irrigation or a soaker hose to keep the foliage dry"],
+      "chemical_treatment": ["Fungicides with active ingredients such as mancozeb or chlorothalonil may be used", "Follow the product label and local extension advice"],
+      "fertilizer": "Use a balanced fertilizer based on a soil test with enough potassium and calcium.",
+      "i18n": {
+        "hi": {
+          "crop": "टमाटर",
+          "disease": "अर्ली ब्लाइट (अगेती झुलसा)",
+          "description": "यह फंगल रोग पुरानी, निचली पत्तियों पर गोल छल्लों वाले गहरे भूरे धब्बे बनाता है। इससे फल का आकार घट सकता है।",
+          "symptoms": ["पुरानी पत्तियों पर गोल छल्लों वाले गहरे भूरे धब्बे", "धब्बों के चारों ओर पीला रंग", "निचली पत्तियाँ पहले प्रभावित होती हैं"]
+        },
+        "mr": {
+          "crop": "टोमॅटो",
+          "disease": "अर्ली ब्लाइट (लवकर करपा)",
+          "description": "हा बुरशीजन्य रोग जुन्या, खालच्या पानांवर गोल वलयांचे गडद तपकिरी ठिपके तयार करतो. यामुळे फळाचा आकार कमी होऊ शकतो.",
+          "symptoms": ["जुन्या पानांवर गोल वलयांचे गडद तपकिरी ठिपके", "ठिपक्यांभोवती पिवळा रंग", "खालची पाने आधी प्रभावित होतात"]
+        }
+      }
+    },
+    "Tomato___Late_blight": {
+      "crop": "Tomato",
+      "disease": "Late blight",
+      "is_healthy": false,
+      "disease_type": "Oomycete leaf disease",
+      "severity": "High",
+      "description": "Late blight is a fast-spreading disease with large, dark, greasy patches on leaves and stems. It can destroy a crop in cool, wet weather.",
+      "symptoms": ["Large dark brown to black greasy patches on leaves", "White fuzzy growth on the underside in humid weather", "Stems and fruit show dark greasy patches", "Plants die quickly in wet weather"],
+      "causes": "The oomycete Phytophthora infestans. It spreads fast by wind and rain in cool, wet weather.",
+      "prevention": ["Use certified disease-free transplants", "Avoid overhead watering and keep foliage dry", "Remove and destroy infected plants at once"],
+      "organic_treatment": ["Apply copper-based sprays at the first sign of patches", "Remove and destroy infected plants away from the field", "Improve airflow and avoid dense planting"],
+      "chemical_treatment": ["Fungicides with active ingredients such as mancozeb, chlorothalonil or metalaxyl may be used", "Follow the product label and local extension advice"],
+      "fertilizer": "Use a balanced fertilizer based on a soil test. Avoid excess nitrogen.",
+      "i18n": {
+        "hi": {
+          "crop": "टमाटर",
+          "disease": "लेट ब्लाइट (पछेती झुलसा)",
+          "description": "यह तेजी से फैलने वाला रोग पत्तियों और तनों पर बड़े, गहरे, चिकने धब्बे बनाता है। ठंडे और गीले मौसम में यह फसल को नष्ट कर सकता है।",
+          "symptoms": ["पत्तियों पर बड़े गहरे भूरे-काले चिकने धब्बे", "नम मौसम में नीचे की ओर सफेद फफूंद", "तने और फलों पर गहरे धब्बे"]
+        },
+        "mr": {
+          "crop": "टोमॅटो",
+          "disease": "लेट ब्लाइट (उशीरा करपा)",
+          "description": "हा वेगाने पसरणारा रोग पाने आणि देठांवर मोठे, गडद, चिकट डाग तयार करतो. थंड आणि ओल्या हवामानात हा पीक नष्ट करू शकतो.",
+          "symptoms": ["पानांवर मोठे गडद तपकिरी-काळे चिकट डाग", "दमट हवामानात खाली पांढरी बुरशी", "देठ आणि फळांवर गडद डाग"]
+        }
+      }
+    },
+    "Tomato___Leaf_Mold": {
+      "crop": "Tomato",
+      "disease": "Leaf mold",
+      "is_healthy": false,
+      "disease_type": "Fungal leaf disease",
+      "severity": "Moderate",
+      "description": "Leaf mold is a fungal disease that mostly affects tomato plants in humid greenhouses. Pale yellow spots on the top of the leaf carry olive-green mould underneath.",
+      "symptoms": ["Pale yellow patches on the upper leaf surface", "Olive-green to brown velvety mould on the underside", "Leaves curl and drop early", "Spreads in very humid, shaded conditions"],
+      "causes": "The fungus Passalora fulva (Cladosporium fulvum). It spreads in high humidity and poor airflow, often in greenhouses.",
+      "prevention": ["Improve ventilation and reduce humidity", "Space and prune plants for airflow", "Avoid overhead watering and wetting leaves in the evening"],
+      "organic_treatment": ["Remove and destroy infected leaves", "Apply copper-based sprays", "Improve airflow and keep leaves dry"],
+      "chemical_treatment": ["Fungicides with active ingredients such as chlorothalonil or mancozeb may be used", "Follow the product label and local extension advice"],
+      "fertilizer": "Use a balanced fertilizer based on a soil test. Avoid excess nitrogen.",
+      "i18n": {
+        "hi": {
+          "crop": "टमाटर",
+          "disease": "लीफ मोल्ड (पत्ती फफूंद)",
+          "description": "यह फंगल रोग मुख्यतः नम ग्रीनहाउस में टमाटर को प्रभावित करता है। पत्ती के ऊपर हल्के पीले धब्बे और नीचे जैतून-हरे रंग की मखमली फफूंद बनती है।",
+          "symptoms": ["पत्ती के ऊपर हल्के पीले धब्बे", "पत्ती के नीचे जैतून-हरे रंग की मखमली फफूंद"]
+        },
+        "mr": {
+          "crop": "टोमॅटो",
+          "disease": "लीफ मोल्ड (पान बुरशी)",
+          "description": "हा बुरशीजन्य रोग मुख्यतः दमट ग्रीनहाऊसमधील टोमॅटोवर परिणाम करतो. पानाच्या वर फिकट पिवळे ठिपके आणि खाली हिरवट-जैतुन रंगाची मखमली बुरशी तयार होते.",
+          "symptoms": ["पानाच्या वर फिकट पिवळे ठिपके", "पानाच्या खाली हिरवट-जैतुन रंगाची मखमली बुरशी"]
+        }
+      }
+    },
+    "Tomato___Septoria_leaf_spot": {
+      "crop": "Tomato",
+      "disease": "Septoria leaf spot",
+      "is_healthy": false,
+      "disease_type": "Fungal leaf disease",
+      "severity": "Moderate",
+      "description": "Septoria leaf spot causes many small, round spots with grey centres and dark edges. Lower leaves turn yellow and drop, which reduces yield.",
+      "symptoms": ["Many small round spots with grey centres and dark edges", "Tiny black dots in the centre of the spots", "Lower leaves turn yellow and drop", "Stems and calyx can also show spots"],
+      "causes": "The fungus Septoria lycopersici. It survives in crop residue and on volunteer plants and spreads by rain splash.",
+      "prevention": ["Remove crop residue and weed hosts after harvest", "Rotate with a non-host crop for two to three years", "Mulch and use drip irrigation to stop rain splash"],
+      "organic_treatment": ["Remove and destroy infected lower leaves", "Apply copper-based or neem-based sprays", "Keep foliage dry with drip irrigation"],
+      "chemical_treatment": ["Fungicides with active ingredients such as chlorothalonil or mancozeb may be used", "Follow the product label and local extension advice"],
+      "fertilizer": "Use a balanced fertilizer based on a soil test with enough potassium.",
+      "i18n": {
+        "hi": {
+          "crop": "टमाटर",
+          "disease": "सेप्टोरिया लीफ स्पॉट (पत्ती धब्बा रोग)",
+          "description": "यह फंगल रोग पत्तियों पर धूसर केंद्र और गहरे किनारे वाले कई छोटे गोल धब्बे बनाता है। निचली पत्तियाँ पीली होकर गिरती हैं।",
+          "symptoms": ["धूसर केंद्र और गहरे किनारे वाले छोटे गोल धब्बे", "निचली पत्तियाँ पीली होकर गिरना"]
+        },
+        "mr": {
+          "crop": "टोमॅटो",
+          "disease": "सेप्टोरिया लीफ स्पॉट (पान ठिपके)",
+          "description": "हा बुरशीजन्य रोग पानांवर करड्या मध्यभाग आणि गडद कडा असलेले अनेक लहान गोल ठिपके तयार करतो. खालची पाने पिवळी होऊन गळतात.",
+          "symptoms": ["करड्या मध्यभाग आणि गडद कडा असलेले लहान गोल ठिपके", "खालची पाने पिवळी होऊन गळतात"]
+        }
+      }
+    }
+  }
+}

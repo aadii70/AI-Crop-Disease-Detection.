@@ -1,0 +1,312 @@
+{
+  "classes": {
+    "Apple___Apple_scab": {
+      "crop": "Apple",
+      "disease": "Apple scab",
+      "is_healthy": false,
+      "disease_type": "Fungal leaf disease",
+      "severity": "Moderate",
+      "description": "Apple scab is a fungal disease that forms olive-green to black velvety spots on leaves and fruit. Heavy infection causes leaf drop and reduced fruit quality.",
+      "symptoms": ["Olive-green to black velvety spots on leaves", "Spots with a pale, feathery edge that later turn brown", "Leaves curl and drop early", "Dark scabby patches on fruit"],
+      "causes": "The fungus Venturia inaequalis. It survives in fallen leaves and spreads by wind and rain in cool, wet spring weather.",
+      "prevention": ["Rake and remove fallen leaves in autumn", "Prune branches to open the canopy for airflow", "Choose scab-resistant apple varieties where possible"],
+      "organic_treatment": ["Apply sulfur or copper-based sprays in early spring", "Use neem oil or potassium bicarbonate sprays at the first sign of spots", "Remove and destroy heavily infected leaves"],
+      "chemical_treatment": ["Fungicides with active ingredients such as captan, myclobutanil or dodine may be used", "Follow the product label and local extension advice"],
+      "fertilizer": "Use a balanced orchard fertilizer based on a soil test. Avoid excess nitrogen, because soft new growth is more prone to scab.",
+      "i18n": {
+        "hi": {
+          "crop": "सेब",
+          "disease": "सेब का स्कैब (पपड़ी रोग)",
+          "description": "यह एक फंगल रोग है जो पत्तियों और फलों पर जैतून-हरे से काले मखमली धब्बे बनाता है। अधिक संक्रमण से पत्तियाँ गिरती हैं और फल की गुणवत्ता घटती है।",
+          "symptoms": ["पत्तियों पर जैतून-हरे से काले मखमली धब्बे", "पत्तियाँ मुड़कर जल्दी गिरने लगती हैं", "फलों पर गहरे रंग के खुरदुरे धब्बे"]
+        },
+        "mr": {
+          "crop": "सफरचंद",
+          "disease": "सफरचंदावरील स्कॅब (कुट्टी रोग)",
+          "description": "हा बुरशीजन्य रोग पाने आणि फळांवर हिरवट-काळे मखमली ठिपके तयार करतो. जास्त प्रादुर्भाव झाल्यास पाने गळतात आणि फळाची गुणवत्ता कमी होते.",
+          "symptoms": ["पानांवर हिरवट-काळे मखमली ठिपके", "पाने वळून लवकर गळतात", "फळांवर काळे खरबरीत डाग"]
+        }
+      }
+    },
+    "Apple___Black_rot": {
+      "crop": "Apple",
+      "disease": "Black rot",
+      "is_healthy": false,
+      "disease_type": "Fungal fruit and leaf disease",
+      "severity": "Moderate to high",
+      "description": "Black rot is a fungal disease that causes purple-brown leaf spots, cankers on branches and soft, black, rotting fruit with pale concentric rings.",
+      "symptoms": ["Small purple spots on leaves that grow into brown necrotic patches", "Sunken cankers on branches", "Fruit rots into a black mummy with concentric rings", "Rotting fruit stays attached to the tree"],
+      "causes": "The fungus Botryosphaeria obtusa. It survives in mummified fruit, dead wood and cankers, and spreads in warm, humid weather.",
+      "prevention": ["Remove mummified fruit and dead wood from the tree and ground", "Prune for open airflow", "Avoid wounding fruit and branches during orchard work"],
+      "organic_treatment": ["Remove all infected fruit and wood and destroy them away from the orchard", "Apply copper-based sprays during the dormant season", "Keep trees healthy with good sanitation and balanced watering"],
+      "chemical_treatment": ["Fungicides with active ingredients such as captan or thiophanate-methyl may be used", "Follow the product label and local extension advice"],
+      "fertilizer": "Apply a balanced fertilizer based on a soil test. Keep nitrogen moderate and avoid water stress.",
+      "i18n": {
+        "hi": {
+          "crop": "सेब",
+          "disease": "ब्लैक रॉट (काला सड़न)",
+          "description": "यह फंगल रोग पत्तियों पर बैंगनी-भूरे धब्बे, टहनियों पर कैंकर और फलों में नरम काली सड़न पैदा करता है।",
+          "symptoms": ["पत्तियों पर बैंगनी धब्बे जो भूरे हो जाते हैं", "फल काला होकर सड़ता है और पेड़ पर लटका रहता है", "टहनियों पर गड्ढे जैसे घाव"]
+        },
+        "mr": {
+          "crop": "सफरचंद",
+          "disease": "ब्लॅक रॉट (काळे सडणे)",
+          "description": "हा बुरशीजन्य रोग पानांवर जांभळे-तपकिरी ठिपके, फांद्यांवर कॅन्कर आणि फळांमध्ये मऊ काळे सडणे निर्माण करतो.",
+          "symptoms": ["पानांवर जांभळे ठिपके जे तपकिरी होतात", "फळ काळे होऊन सडते आणि झाडाला चिकटून राहते", "फांद्यांवर खोल जखमा"]
+        }
+      }
+    },
+    "Apple___Cedar_apple_rust": {
+      "crop": "Apple",
+      "disease": "Cedar apple rust",
+      "is_healthy": false,
+      "disease_type": "Fungal leaf disease",
+      "severity": "Moderate",
+      "description": "Cedar apple rust is a fungal disease with bright yellow-orange spots on apple leaves. It needs a nearby cedar or juniper tree to complete its life cycle.",
+      "symptoms": ["Bright yellow-orange spots on the upper leaf surface", "Tiny black dots inside the spots", "Spore tubes under the leaf", "Premature leaf drop in heavy infections"],
+      "causes": "The fungus Gymnosporangium juniperi-virginianae. It alternates between apple trees and nearby cedar or juniper trees.",
+      "prevention": ["Remove cedar and juniper trees near the orchard where possible", "Grow rust-tolerant apple varieties", "Prune to improve airflow and reduce leaf wetness"],
+      "organic_treatment": ["Apply sulfur or copper-based sprays in spring when leaves emerge", "Remove infected leaves and destroy them", "Keep the orchard free of alternate host plants"],
+      "chemical_treatment": ["Fungicides with active ingredients such as myclobutanil or mancozeb may be used", "Follow the product label and local extension advice"],
+      "fertilizer": "Apply a balanced fertilizer based on a soil test. Avoid excess nitrogen.",
+      "i18n": {
+        "hi": {
+          "crop": "सेब",
+          "disease": "सीडर एप्पल रस्ट (जंग रोग)",
+          "description": "यह फंगल रोग सेब की पत्तियों पर चमकीले पीले-नारंगी धब्बे बनाता है। इसके लिए पास में देवदार या जूनिपर का पेड़ आवश्यक है।",
+          "symptoms": ["पत्तियों पर चमकीले पीले-नारंगी धब्बे", "धब्बों के बीच छोटे काले बिंदु", "पत्तियाँ समय से पहले गिरना"]
+        },
+        "mr": {
+          "crop": "सफरचंद",
+          "disease": "सीडर ऍपल रस्ट (तांबेरा रोग)",
+          "description": "हा बुरशीजन्य रोग सफरचंदाच्या पानांवर चमकदार पिवळे-नारिंगी ठिपके तयार करतो. यासाठी जवळ देवदार किंवा जुनिपरचे झाड लागते.",
+          "symptoms": ["पानांवर चमकदार पिवळे-नारिंगी ठिपके", "ठिपक्यांमध्ये लहान काळे बिंदू", "पाने वेळेआधी गळतात"]
+        }
+      }
+    },
+    "Apple___healthy": {
+      "crop": "Apple",
+      "disease": "Healthy",
+      "is_healthy": true,
+      "disease_type": "Healthy",
+      "severity": "None",
+      "description": "The leaf shows no visible disease symptoms and looks like a healthy apple leaf.",
+      "symptoms": ["No visible spots, rust or blight on the leaf", "Even green colour and intact leaf edge"],
+      "causes": "None. The plant is healthy.",
+      "prevention": ["Keep routine orchard sanitation and pruning", "Water at the base and avoid wetting leaves for long periods", "Check leaves regularly for early spots"],
+      "organic_treatment": ["No treatment is needed for a healthy leaf", "Continue good crop care and balanced nutrition"],
+      "chemical_treatment": ["No chemical treatment is needed"],
+      "fertilizer": "Use a balanced orchard fertilizer based on a soil test. Avoid excess nitrogen.",
+      "i18n": {
+        "hi": {
+          "crop": "सेब",
+          "disease": "स्वस्थ",
+          "description": "पत्ती पर रोग के कोई दृश्य लक्षण नहीं हैं और यह स्वस्थ सेब की पत्ती जैसी दिखती है।",
+          "symptoms": ["पत्ती पर कोई धब्बा, जंग या झुलसा नहीं", "एक समान हरा रंग और सही किनारा"]
+        },
+        "mr": {
+          "crop": "सफरचंद",
+          "disease": "निरोगी",
+          "description": "पानावर रोगाची कोणतीही दृश्य लक्षणे नाहीत आणि ते निरोगी सफरचंदाच्या पानासारखे दिसते.",
+          "symptoms": ["पानावर कोणतेही ठिपके, तांबेरा किंवा करपा नाही", "एकसारखा हिरवा रंग आणि निरोगी कडा"]
+        }
+      }
+    },
+    "Blueberry___healthy": {
+      "crop": "Blueberry",
+      "disease": "Healthy",
+      "is_healthy": true,
+      "disease_type": "Healthy",
+      "severity": "None",
+      "description": "The leaf shows no visible disease symptoms and looks like a healthy blueberry leaf.",
+      "symptoms": ["No visible spots or blight on the leaf", "Even green colour and intact leaf edge"],
+      "causes": "None. The plant is healthy.",
+      "prevention": ["Keep soil acidic and well drained as blueberry plants need", "Water at the base and mulch the root zone", "Check leaves regularly for early spots"],
+      "organic_treatment": ["No treatment is needed for a healthy leaf"],
+      "chemical_treatment": ["No chemical treatment is needed"],
+      "fertilizer": "Use a fertilizer for acid-loving plants based on a soil test. Avoid over-fertilizing.",
+      "i18n": {
+        "hi": {
+          "crop": "ब्लूबेरी",
+          "disease": "स्वस्थ",
+          "description": "पत्ती पर रोग के कोई दृश्य लक्षण नहीं हैं और यह स्वस्थ ब्लूबेरी की पत्ती जैसी दिखती है।",
+          "symptoms": ["पत्ती पर कोई धब्बा या झुलसा नहीं", "एक समान हरा रंग"]
+        },
+        "mr": {
+          "crop": "ब्लूबेरी",
+          "disease": "निरोगी",
+          "description": "पानावर रोगाची कोणतीही दृश्य लक्षणे नाहीत आणि ते निरोगी ब्लूबेरीच्या पानासारखे दिसते.",
+          "symptoms": ["पानावर कोणतेही ठिपके किंवा करपा नाही", "एकसारखा हिरवा रंग"]
+        }
+      }
+    },
+    "Cherry_(including_sour)___Powdery_mildew": {
+      "crop": "Cherry",
+      "disease": "Powdery mildew",
+      "is_healthy": false,
+      "disease_type": "Fungal leaf disease",
+      "severity": "Moderate",
+      "description": "Powdery mildew is a fungal disease that covers leaves with a white to grey powder. It spreads in warm, dry weather with high humidity.",
+      "symptoms": ["White to light grey powdery patches on leaves", "Leaves curl, yellow and fall early", "Powder on young shoots and fruit"],
+      "causes": "Powdery mildew fungi such as Podosphaera species. They spread by wind in warm days with cool, humid nights.",
+      "prevention": ["Prune to open the canopy and improve airflow", "Avoid excess nitrogen fertilizer", "Remove and destroy infected shoots"],
+      "organic_treatment": ["Apply sulfur or potassium bicarbonate sprays", "Use neem oil or milk-based sprays on early infections", "Improve airflow around the tree"],
+      "chemical_treatment": ["Fungicides with active ingredients such as myclobutanil or sulfur may be used", "Follow the product label and local extension advice"],
+      "fertilizer": "Use a balanced fertilizer based on a soil test. Avoid excess nitrogen, which favours mildew.",
+      "i18n": {
+        "hi": {
+          "crop": "चेरी",
+          "disease": "पाउडरी मिल्ड्यू (चूर्णिल आसिता)",
+          "description": "यह फंगल रोग पत्तियों को सफेद-धूसर पाउडर से ढक देता है। यह गर्म, शुष्क मौसम और अधिक नमी में फैलता है।",
+          "symptoms": ["पत्तियों पर सफेद-हल्के भूरे रंग का पाउडर", "पत्तियाँ मुड़कर पीली होती हैं और समय से पहले गिरती हैं"]
+        },
+        "mr": {
+          "crop": "चेरी",
+          "disease": "भुरी (पावडर मिल्ड्यू)",
+          "description": "हा बुरशीजन्य रोग पानांवर पांढऱ्या-राखाडी रंगाची भुरी पसरतो. उबदार, कोरड्या हवामानात आणि जास्त आर्द्रतेत पसरतो.",
+          "symptoms": ["पानांवर पांढरी-करडी भुरी", "पाने वळून पिवळी होतात आणि वेळेआधी गळतात"]
+        }
+      }
+    },
+    "Cherry_(including_sour)___healthy": {
+      "crop": "Cherry",
+      "disease": "Healthy",
+      "is_healthy": true,
+      "disease_type": "Healthy",
+      "severity": "None",
+      "description": "The leaf shows no visible disease symptoms and looks like a healthy cherry leaf.",
+      "symptoms": ["No visible spots, powder or blight on the leaf", "Even green colour and intact leaf edge"],
+      "causes": "None. The plant is healthy.",
+      "prevention": ["Keep routine pruning and orchard sanitation", "Water at the base and avoid wetting leaves", "Check leaves regularly for early spots"],
+      "organic_treatment": ["No treatment is needed for a healthy leaf"],
+      "chemical_treatment": ["No chemical treatment is needed"],
+      "fertilizer": "Use a balanced fertilizer based on a soil test.",
+      "i18n": {
+        "hi": {
+          "crop": "चेरी",
+          "disease": "स्वस्थ",
+          "description": "पत्ती पर रोग के कोई दृश्य लक्षण नहीं हैं और यह स्वस्थ चेरी की पत्ती जैसी दिखती है।",
+          "symptoms": ["पत्ती पर कोई धब्बा या पाउडर नहीं", "एक समान हरा रंग"]
+        },
+        "mr": {
+          "crop": "चेरी",
+          "disease": "निरोगी",
+          "description": "पानावर रोगाची कोणतीही दृश्य लक्षणे नाहीत आणि ते निरोगी चेरीच्या पानासारखे दिसते.",
+          "symptoms": ["पानावर कोणतेही ठिपके किंवा भुरी नाही", "एकसारखा हिरवा रंग"]
+        }
+      }
+    },
+    "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+      "crop": "Corn (maize)",
+      "disease": "Gray leaf spot (Cercospora leaf spot)",
+      "is_healthy": false,
+      "disease_type": "Fungal leaf disease",
+      "severity": "Moderate to high",
+      "description": "Gray leaf spot is a fungal disease with tan, rectangular spots that run between the leaf veins. It can reduce yield when it spreads before flowering.",
+      "symptoms": ["Small tan spots that become long rectangular lesions between veins", "Grey mould on the underside of the spots in humid weather", "Lower leaves affected first, then the disease moves upward"],
+      "causes": "The fungus Cercospora zeae-maydis. It survives in crop residue and spreads in warm, humid weather.",
+      "prevention": ["Rotate with a non-host crop", "Till or remove maize residue after harvest", "Grow tolerant hybrids and avoid late planting"],
+      "organic_treatment": ["Remove crop residue after harvest", "Use balanced fertilization and avoid dense planting", "Apply neem-based or biofungicide products where allowed"],
+      "chemical_treatment": ["Fungicides with active ingredients such as azoxystrobin or propiconazole may be used", "Follow the product label and local extension advice"],
+      "fertilizer": "Use a balanced fertilizer with enough potassium. Avoid excess nitrogen, which favours disease.",
+      "i18n": {
+        "hi": {
+          "crop": "मक्का",
+          "disease": "ग्रे लीफ स्पॉट (सर्कोस्पोरा पत्ती धब्बा)",
+          "description": "यह फंगल रोग पत्तियों की नसों के बीच लंबे आयताकार भूरे धब्बे बनाता है। समय पर रोक न होने पर उपज घटती है।",
+          "symptoms": ["नसों के बीच लंबे आयताकार हल्के भूरे धब्बे", "निचली पत्तियाँ पहले प्रभावित होती हैं", "धब्बों के नीचे धूसर रंग का फंगस"]
+        },
+        "mr": {
+          "crop": "मका",
+          "disease": "ग्रे लीफ स्पॉट (सर्कोस्पोरा पान ठिपके)",
+          "description": "हा बुरशीजन्य रोग पानांच्या शिरांमध्ये लांब आयताकृती तपकिरी ठिपके तयार करतो. वेळीच नियंत्रण न केल्यास उत्पादन कमी होते.",
+          "symptoms": ["शिरांमध्ये लांब आयताकृती फिकट तपकिरी ठिपके", "खालची पाने आधी प्रभावित होतात", "ठिपक्यांच्या खाली करडी बुरशी"]
+        }
+      }
+    },
+    "Corn_(maize)___Common_rust_": {
+      "crop": "Corn (maize)",
+      "disease": "Common rust",
+      "is_healthy": false,
+      "disease_type": "Fungal leaf disease",
+      "severity": "Moderate",
+      "description": "Common rust is a fungal disease with small, reddish-brown, powdery pustules on both sides of maize leaves. Cool, humid weather favours it.",
+      "symptoms": ["Small, round, reddish-brown powdery pustules on leaves", "Pustules on both upper and lower leaf surfaces", "Leaves yellow and dry in heavy infections"],
+      "causes": "The fungus Puccinia sorghi. Spores blow in from other maize fields in cool, moist weather.",
+      "prevention": ["Grow rust-tolerant hybrids", "Plant at the right time for your region", "Avoid excess nitrogen and keep the field weed-free"],
+      "organic_treatment": ["Remove heavily infected leaves in small plots", "Use biofungicide sprays where allowed", "Keep the crop healthy with balanced nutrition"],
+      "chemical_treatment": ["Fungicides with active ingredients such as azoxystrobin or propiconazole may be used if rust starts early", "Follow the product label and local extension advice"],
+      "fertilizer": "Use a balanced fertilizer based on a soil test. Avoid excess nitrogen.",
+      "i18n": {
+        "hi": {
+          "crop": "मक्का",
+          "disease": "कॉमन रस्ट (जंग रोग)",
+          "description": "यह फंगल रोग मक्का की पत्तियों पर दोनों ओर छोटे, लाल-भूरे पाउडर जैसे फफोले बनाता है। ठंडा और नम मौसम इसके लिए अनुकूल है।",
+          "symptoms": ["पत्तियों पर छोटे गोल लाल-भूरे पाउडर जैसे फफोले", "पत्ती के ऊपर और नीचे दोनों ओर फफोले"]
+        },
+        "mr": {
+          "crop": "मका",
+          "disease": "कॉमन रस्ट (तांबेरा)",
+          "description": "हा बुरशीजन्य रोग मक्याच्या पानांवर दोन्ही बाजूंनी लहान तांबूस-तपकिरी पावडरसारखे फोड तयार करतो. थंड आणि दमट हवामान यासाठी अनुकूल असते.",
+          "symptoms": ["पानांवर लहान गोल तांबूस-तपकिरी फोड", "पानाच्या वर आणि खाली दोन्ही बाजूंनी फोड"]
+        }
+      }
+    },
+    "Corn_(maize)___Northern_Leaf_Blight": {
+      "crop": "Corn (maize)",
+      "disease": "Northern leaf blight",
+      "is_healthy": false,
+      "disease_type": "Fungal leaf disease",
+      "severity": "Moderate to high",
+      "description": "Northern leaf blight is a fungal disease with long, grey-green, cigar-shaped lesions on maize leaves. Heavy infections dry the leaves before the grain fills.",
+      "symptoms": ["Long grey-green cigar-shaped lesions on leaves", "Lesions turn tan with dark edges", "Lower leaves affected first, then the disease moves up"],
+      "causes": "The fungus Exserohilum turcicum. It survives in maize residue and spreads in moderate temperatures with high humidity.",
+      "prevention": ["Rotate with a non-host crop", "Till or remove maize residue after harvest", "Grow resistant hybrids"],
+      "organic_treatment": ["Remove crop residue after harvest", "Use balanced fertilization and avoid dense planting", "Apply biofungicide sprays where allowed"],
+      "chemical_treatment": ["Fungicides with active ingredients such as azoxystrobin or propiconazole may be used", "Follow the product label and local extension advice"],
+      "fertilizer": "Use a balanced fertilizer based on a soil test with enough potassium.",
+      "i18n": {
+        "hi": {
+          "crop": "मक्का",
+          "disease": "नॉर्दर्न लीफ ब्लाइट (उत्तरी पत्ती झुलसा)",
+          "description": "यह फंगल रोग मक्का की पत्तियों पर लंबे, धूसर-हरे, सिगार जैसे धब्बे बनाता है। अधिक संक्रमण से पत्तियाँ सूख जाती हैं।",
+          "symptoms": ["पत्तियों पर लंबे धूसर-हरे सिगार जैसे धब्बे", "धब्बों का रंग हल्का भूरा और किनारे गहरे", "निचली पत्तियाँ पहले प्रभावित होती हैं"]
+        },
+        "mr": {
+          "crop": "मका",
+          "disease": "नॉर्दर्न लीफ ब्लाइट (उत्तर करपा)",
+          "description": "हा बुरशीजन्य रोग मक्याच्या पानांवर लांब, करड्या-हिरव्या, सिगारसारखे डाग तयार करतो. जास्त प्रादुर्भावात पाने सुकतात.",
+          "symptoms": ["पानांवर लांब करडे-हिरवे सिगारसारखे डाग", "डाग फिकट तपकिरी होतात आणि कडा गडद", "खालची पाने आधी प्रभावित होतात"]
+        }
+      }
+    },
+    "Corn_(maize)___healthy": {
+      "crop": "Corn (maize)",
+      "disease": "Healthy",
+      "is_healthy": true,
+      "disease_type": "Healthy",
+      "severity": "None",
+      "description": "The leaf shows no visible disease symptoms and looks like a healthy maize leaf.",
+      "symptoms": ["No visible spots, pustules or blight on the leaf", "Even green colour and intact leaf edge"],
+      "causes": "None. The plant is healthy.",
+      "prevention": ["Rotate crops and remove residue after harvest", "Use balanced fertilizer and the right plant spacing", "Check leaves regularly for early spots"],
+      "organic_treatment": ["No treatment is needed for a healthy leaf"],
+      "chemical_treatment": ["No chemical treatment is needed"],
+      "fertilizer": "Use a balanced fertilizer based on a soil test, with enough nitrogen for maize growth.",
+      "i18n": {
+        "hi": {
+          "crop": "मक्का",
+          "disease": "स्वस्थ",
+          "description": "पत्ती पर रोग के कोई दृश्य लक्षण नहीं हैं और यह स्वस्थ मक्का की पत्ती जैसी दिखती है।",
+          "symptoms": ["पत्ती पर कोई धब्बा या झुलसा नहीं", "एक समान हरा रंग"]
+        },
+        "mr": {
+          "crop": "मका",
+          "disease": "निरोगी",
+          "description": "पानावर रोगाची कोणतीही दृश्य लक्षणे नाहीत आणि ते निरोगी मक्याच्या पानासारखे दिसते.",
+          "symptoms": ["पानावर कोणतेही ठिपके किंवा करपा नाही", "एकसारखा हिरवा रंग"]
+        }
+      }
+    }
+  }
+}
