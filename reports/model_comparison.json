@@ -1,0 +1,57 @@
+{
+  "weights": {
+    "val_accuracy": 0.4,
+    "test_accuracy": 0.4,
+    "test_f1_macro": 0.2
+  },
+  "models": [
+    {
+      "architecture": "cnn",
+      "trainable_parameters": 464454,
+      "epochs_run": 5,
+      "best_val_accuracy": 0.4386,
+      "best_val_loss": 1.8634,
+      "test_accuracy": 0.4547,
+      "top3_accuracy": 0.7325,
+      "precision_macro": 0.5149,
+      "recall_macro": 0.4547,
+      "f1_macro": 0.4239,
+      "f1_weighted": 0.4239,
+      "test_samples": 684,
+      "training_seconds": 1984.7,
+      "selection_score": 0.4421
+    },
+    {
+      "architecture": "mobilenet",
+      "trainable_parameters": 1243558,
+      "epochs_run": 4,
+      "best_val_accuracy": 0.8377,
+      "best_val_loss": 0.4911,
+      "test_accuracy": 0.8406,
+      "top3_accuracy": 0.9576,
+      "precision_macro": 0.873,
+      "recall_macro": 0.8406,
+      "f1_macro": 0.8332,
+      "f1_weighted": 0.8332,
+      "test_samples": 684,
+      "training_seconds": 494.2,
+      "selection_score": 0.838
+    },
+    {
+      "architecture": "efficientnet",
+      "trainable_parameters": 1391446,
+      "epochs_run": 3,
+      "best_val_accuracy": 0.8377,
+      "best_val_loss": 0.4851,
+      "test_accuracy": 0.8538,
+      "top3_accuracy": 0.9576,
+      "precision_macro": 0.8745,
+      "recall_macro": 0.8538,
+      "f1_macro": 0.8502,
+      "f1_weighted": 0.8502,
+      "test_samples": 684,
+      "training_seconds": 499.5,
+      "selection_score": 0.8466
+    }
+  ]
+}

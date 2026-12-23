@@ -1,0 +1,4 @@
+architecture,trainable_parameters,epochs_run,best_val_accuracy,best_val_loss,test_accuracy,top3_accuracy,precision_macro,recall_macro,f1_macro,f1_weighted,test_samples,training_seconds,selection_score
+efficientnet,1391446,3,0.8377,0.4851,0.8538,0.9576,0.8745,0.8538,0.8502,0.8502,684,499.5,0.8466
+mobilenet,1243558,4,0.8377,0.4911,0.8406,0.9576,0.873,0.8406,0.8332,0.8332,684,494.2,0.838
+cnn,464454,5,0.4386,1.8634,0.4547,0.7325,0.5149,0.4547,0.4239,0.4239,684,1984.7,0.4421

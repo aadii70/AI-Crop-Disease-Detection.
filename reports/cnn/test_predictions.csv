@@ -1,0 +1,685 @@
+image,true_class,predicted_class,confidence,correct
+029424b0-0ef5-491b-9ef5-069190d24d8f___FREC_Scab 3504.JPG,Apple___Apple_scab,Apple___healthy,0.2688,False
+1f98b949-4df2-45cf-8572-3b4a753be21a___FREC_Scab 2907.JPG,Apple___Apple_scab,Tomato___Septoria_leaf_spot,0.2391,False
+2bc50b52-0d7d-41a3-be8a-8d070341d87f___FREC_Scab 3476.JPG,Apple___Apple_scab,Apple___Apple_scab,0.3759,True
+2d329823-7ad5-4189-89b7-4bdf24f9c393___FREC_Scab 3507.JPG,Apple___Apple_scab,Tomato___Leaf_Mold,0.5503,False
+33ebf0dd-f971-4f11-aa93-45df7d55a9ea___FREC_Scab 3182.JPG,Apple___Apple_scab,Apple___Apple_scab,0.357,True
+474cf33e-0289-4014-bb8a-8004b87b471b___FREC_Scab 3425.JPG,Apple___Apple_scab,Tomato___Septoria_leaf_spot,0.1265,False
+5eb564a6-cd74-4c90-95d9-611a6301369d___FREC_Scab 3099.JPG,Apple___Apple_scab,Apple___Black_rot,0.546,False
+73204011-6f70-4300-a908-adf4334104fd___FREC_Scab 3319.JPG,Apple___Apple_scab,Apple___Apple_scab,0.4365,True
+8406c2d8-abac-4992-bf23-6728a84d5437___FREC_Scab 3371.JPG,Apple___Apple_scab,"Pepper,_bell___healthy",0.1291,False
+9f815013-3c21-403b-80ca-c69cd82d6251___FREC_Scab 2963.JPG,Apple___Apple_scab,Blueberry___healthy,0.2533,False
+a93dc267-cd94-49fd-9766-8afe67ba747a___FREC_Scab 3125.JPG,Apple___Apple_scab,Apple___Apple_scab,0.2459,True
+ab7d0d06-b45c-4472-a708-c2a1d65ee748___FREC_Scab 3152.JPG,Apple___Apple_scab,Apple___Apple_scab,0.6199,True
+cbf63da6-f1a7-41e0-b581-6f5b6cff2bc2___FREC_Scab 3496.JPG,Apple___Apple_scab,Tomato___Leaf_Mold,0.5751,False
+de8933ae-509d-48ae-8cd7-9097ad1e6d2d___FREC_Scab 3307.JPG,Apple___Apple_scab,Apple___Black_rot,0.3977,False
+f50d9c8b-ffd4-47aa-aac1-46762c0b1a26___FREC_Scab 3483.JPG,Apple___Apple_scab,Apple___healthy,0.408,False
+fb911d9c-0445-4d0f-886e-50458b82d6c2___FREC_Scab 2972.JPG,Apple___Apple_scab,Strawberry___healthy,0.17,False
+fcb1ce1e-f60c-4a65-bfa4-157009760dad___FREC_Scab 3052.JPG,Apple___Apple_scab,Strawberry___healthy,0.4806,False
+fcd4d0fd-30c9-4b05-b0ea-ca74fd3cad72___FREC_Scab 3510.JPG,Apple___Apple_scab,Apple___Apple_scab,0.4964,True
+0612c9fa-e647-4083-85e7-b1638452c24b___JR_FrgE.S 8771.JPG,Apple___Black_rot,Potato___healthy,0.3385,False
+1b607e4f-ce59-4c0f-8e91-b529088926be___JR_FrgE.S 8788.JPG,Apple___Black_rot,Potato___healthy,0.3482,False
+1d59f109-9793-403b-88d7-73bc3b17d601___JR_FrgE.S 8592.JPG,Apple___Black_rot,Apple___Black_rot,0.4678,True
+2101e5e6-2932-4ac0-8879-59885fc01256___JR_FrgE.S 2769.JPG,Apple___Black_rot,Apple___Black_rot,0.8046,True
+330224ac-f2e0-4ace-ad1c-0f163894eaae___JR_FrgE.S 3083.JPG,Apple___Black_rot,Apple___Black_rot,0.5975,True
+3f7dbd31-47f7-45e4-aa23-42e23362a15d___JR_FrgE.S 2818.JPG,Apple___Black_rot,Apple___Black_rot,0.7818,True
+4db0765f-5928-4254-b935-e6fcbec9deeb___JR_FrgE.S 3062.JPG,Apple___Black_rot,Apple___Black_rot,0.617,True
+5a41cc86-178f-488e-9d96-e63291247737___JR_FrgE.S 2984.JPG,Apple___Black_rot,Apple___Black_rot,0.4996,True
+5b9c8470-c6dc-4b79-b191-9dd6c82309c8___JR_FrgE.S 8580.JPG,Apple___Black_rot,Apple___Black_rot,0.3332,True
+64b3612f-e972-44c5-8ef0-c9ac194c34a9___JR_FrgE.S 8623.JPG,Apple___Black_rot,Apple___Black_rot,0.3628,True
+719f24ab-9127-4a77-9f7e-7b47acb9f977___JR_FrgE.S 8802.JPG,Apple___Black_rot,Potato___healthy,0.5995,False
+938c07c1-f2ad-4cbe-b088-51a085442c3b___JR_FrgE.S 2846.JPG,Apple___Black_rot,Apple___Black_rot,0.6306,True
+a0d95497-da4c-40dd-bc2a-d29d1629bd4f___JR_FrgE.S 8759.JPG,Apple___Black_rot,Apple___Black_rot,0.337,True
+bc64857e-c087-44c9-83b5-514d9b8dea37___JR_FrgE.S 2912.JPG,Apple___Black_rot,Apple___Black_rot,0.7045,True
+c418f9e9-92e8-46ce-ba41-50b0f9b45d38___JR_FrgE.S 8585.JPG,Apple___Black_rot,Potato___healthy,0.269,False
+e1e8a707-d2b0-4cb6-ae56-c26a5e9ff016___JR_FrgE.S 8761.JPG,Apple___Black_rot,Potato___healthy,0.3729,False
+ee5b8f3c-3afe-45d9-b0ad-8aefc9dc914b___JR_FrgE.S 2987.JPG,Apple___Black_rot,Apple___Black_rot,0.7384,True
+f637ba06-cf3c-423f-9d1e-c239de14393c___JR_FrgE.S 8605.JPG,Apple___Black_rot,Potato___healthy,0.4353,False
+0321e067-d13b-47d0-b3a6-76ba6f357d02___FREC_C.Rust 3667.JPG,Apple___Cedar_apple_rust,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.2607,False
+42bbd61a-bfa0-4adf-a064-407165f70ecf___FREC_C.Rust 4199.JPG,Apple___Cedar_apple_rust,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),0.1568,False
+5eba8ca8-b4f7-4f49-9481-9703adc53678___FREC_C.Rust 3732.JPG,Apple___Cedar_apple_rust,Apple___Cedar_apple_rust,0.5151,True
+6fe0e179-4491-4257-a1d3-9cff9e9e2d27___FREC_C.Rust 0225.JPG,Apple___Cedar_apple_rust,Apple___Cedar_apple_rust,0.3012,True
+77f413dd-06cd-4e01-92f9-fdb8d0320b68___FREC_C.Rust 0089.JPG,Apple___Cedar_apple_rust,Tomato___Bacterial_spot,0.2991,False
+78821840-5d27-43ae-b830-c54e9f84432d___FREC_C.Rust 9891.JPG,Apple___Cedar_apple_rust,Apple___Cedar_apple_rust,0.5297,True
+7ca50f21-d7c4-4fab-90ab-daabd7dd960d___FREC_C.Rust 3913.JPG,Apple___Cedar_apple_rust,Apple___Cedar_apple_rust,0.4012,True
+85b2d11e-4682-4699-9196-fba13b6232d5___FREC_C.Rust 3718.JPG,Apple___Cedar_apple_rust,Apple___Cedar_apple_rust,0.2456,True
+85f1b51d-ad5e-4ec2-a46b-2a9dade22e2a___FREC_C.Rust 9971.JPG,Apple___Cedar_apple_rust,Apple___Cedar_apple_rust,0.4404,True
+90bff1e0-f71d-4963-93cb-8a9a16f49e74___FREC_C.Rust 9939.JPG,Apple___Cedar_apple_rust,Apple___Cedar_apple_rust,0.2178,True
+91c6f875-414d-4449-937c-488718a84921___FREC_C.Rust 3756.JPG,Apple___Cedar_apple_rust,Apple___Cedar_apple_rust,0.3447,True
+9e83b384-97cc-4b00-a283-cbed301e876a___FREC_C.Rust 4052.JPG,Apple___Cedar_apple_rust,Cherry_(including_sour)___Powdery_mildew,0.1624,False
+d3df6ac8-4b20-460a-ad91-68e50d49078c___FREC_C.Rust 3879.JPG,Apple___Cedar_apple_rust,Cherry_(including_sour)___Powdery_mildew,0.2164,False
+d4547913-b1ce-4620-b078-dbf24ea71764___FREC_C.Rust 4197.JPG,Apple___Cedar_apple_rust,Apple___Cedar_apple_rust,0.1788,True
+d46c67aa-e05c-48f7-9287-fbc727396c9e___FREC_C.Rust 4036.JPG,Apple___Cedar_apple_rust,Cherry_(including_sour)___Powdery_mildew,0.1807,False
+dee4cbf1-9bdd-451a-b1bb-21756fd981e9___FREC_C.Rust 3727.JPG,Apple___Cedar_apple_rust,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.3458,False
+e5521dec-ea35-479d-93be-38743927db53___FREC_C.Rust 4356.JPG,Apple___Cedar_apple_rust,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.4633,False
+ec8120c7-f9b9-4831-a7b3-242a9c22a17a___FREC_C.Rust 3720.JPG,Apple___Cedar_apple_rust,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.3129,False
+03d9267c-935a-487b-a27f-fa22f935b299___RS_HL 5671.JPG,Apple___healthy,Potato___healthy,0.1892,False
+17e328e5-37ef-4f34-b610-092fdfbbb314___RS_HL 5915.JPG,Apple___healthy,Apple___healthy,0.1224,True
+1a1937a5-c204-4bde-8f70-58b619125c88___RS_HL 7722.JPG,Apple___healthy,Apple___Apple_scab,0.4412,False
+34edd324-8b91-417c-bb4c-3bf0dbe348d2___RS_HL 7698.JPG,Apple___healthy,Tomato___Leaf_Mold,0.3971,False
+37715958-a2d4-41d6-9672-9cafd0f1c146___RS_HL 7502.JPG,Apple___healthy,Apple___healthy,0.5261,True
+51cafddc-e99e-43bd-866f-21564d062cb2___RS_HL 6328.JPG,Apple___healthy,Apple___healthy,0.1864,True
+525ecf21-2ca1-4939-b258-6002432703aa___RS_HL 7712.JPG,Apple___healthy,Tomato___Leaf_Mold,0.3603,False
+526782c6-8d24-4438-8255-37422811d33f___RS_HL 7601.JPG,Apple___healthy,Apple___healthy,0.6255,True
+8ae37f10-377d-44a3-ad94-f271a95673c8___RS_HL 7297.JPG,Apple___healthy,Soybean___healthy,0.3589,False
+8b96fb28-f778-4d18-93ef-cb3ef4ecd532___RS_HL 7575.JPG,Apple___healthy,Apple___healthy,0.4261,True
+8c656b1d-5f20-4904-a20b-d0f7ef64e773___RS_HL 7526.JPG,Apple___healthy,Apple___healthy,0.4575,True
+96dce078-e196-4d9b-837a-570480acdf6d___RS_HL 7890.JPG,Apple___healthy,Apple___healthy,0.5306,True
+98f456da-9871-48b8-b74a-a251dcfd1f9e___RS_HL 6123.JPG,Apple___healthy,Apple___healthy,0.2482,True
+9b0ebfaf-9d8f-4195-b2af-9505b5bc1f19___RS_HL 6212.JPG,Apple___healthy,Apple___healthy,0.4304,True
+afac9fcd-ff8d-4ab8-9be2-c5649a59d6a0___RS_HL 6324.JPG,Apple___healthy,Apple___healthy,0.2203,True
+beaa2ead-91d2-46f1-b2a0-f3a3662ee1f0___RS_HL 7676.JPG,Apple___healthy,Tomato___Leaf_Mold,0.3747,False
+d40c491e-7efa-4e8e-865a-fc2e5a240a66___RS_HL 8148.JPG,Apple___healthy,Apple___healthy,0.369,True
+fda25357-1076-4707-83e7-d409448a11a8___RS_HL 6221.JPG,Apple___healthy,Apple___healthy,0.364,True
+1028b44c-e8ab-4710-a42c-92ac9be9117d___RS_HL 2279.JPG,Blueberry___healthy,Apple___Black_rot,0.3344,False
+41dba6e2-8877-49b5-b50b-7a270586f277___RS_HL 5177.JPG,Blueberry___healthy,Strawberry___healthy,0.344,False
+50ef3c6b-64c7-4913-b6b4-e64e28f76b3c___RS_HL 5291.JPG,Blueberry___healthy,Apple___Black_rot,0.2425,False
+57ddfd04-04ec-4921-ac39-568877cec650___RS_HL 5396.JPG,Blueberry___healthy,Tomato___Septoria_leaf_spot,0.3395,False
+681bb7ce-c76c-4d6f-8175-45edecd20e3e___RS_HL 0553.JPG,Blueberry___healthy,Blueberry___healthy,0.344,True
+7753a9fc-5b60-40b1-8414-4cd43c686a8a___RS_HL 0727.JPG,Blueberry___healthy,Apple___Black_rot,0.3022,False
+77de0ada-d1ad-4883-ab1f-99e88a32f81f___RS_HL 0769.JPG,Blueberry___healthy,Apple___Black_rot,0.381,False
+7b7ada95-0a08-4b41-a028-e4ba89ca33c4___RS_HL 5097.JPG,Blueberry___healthy,Strawberry___healthy,0.5004,False
+9268602b-c3d1-4d40-8255-bdd94af48846___RS_HL 0610.JPG,Blueberry___healthy,Blueberry___healthy,0.3511,True
+a5506fba-2c74-4387-8511-f5e1ba8c5a94___RS_HL 2668.JPG,Blueberry___healthy,Tomato___Tomato_mosaic_virus,0.3593,False
+b8c8acd9-5102-479f-ba9c-e7472b204740___RS_HL 2597.JPG,Blueberry___healthy,Tomato___Tomato_mosaic_virus,0.4552,False
+bf71f73c-77ad-4795-9126-3c02b6f76752___RS_HL 2685.JPG,Blueberry___healthy,Tomato___Tomato_mosaic_virus,0.4509,False
+c3516034-3727-41db-8bca-a4481e08b131___RS_HL 2310.JPG,Blueberry___healthy,Apple___Black_rot,0.2971,False
+cda67b97-ccc9-449e-b68d-a9aa32f19b8d___RS_HL 5335.JPG,Blueberry___healthy,Blueberry___healthy,0.2542,True
+d8f932dc-db74-4026-8629-d4e70c8c14e4___RS_HL 0526.JPG,Blueberry___healthy,Blueberry___healthy,0.4314,True
+e6e91b8b-3c17-4545-bb23-97d05bb1d5b4___RS_HL 5316.JPG,Blueberry___healthy,Blueberry___healthy,0.3314,True
+e8bdcdd5-32e5-48e7-a563-08d5ad2063c3___RS_HL 0581.JPG,Blueberry___healthy,Blueberry___healthy,0.4144,True
+f3d5a32f-d06f-4b82-b99a-8f9d95e83cce___RS_HL 0626.JPG,Blueberry___healthy,Blueberry___healthy,0.3314,True
+0be76485-a2bd-4f71-9735-ccec7d440de9___FREC_Pwd.M 0295.JPG,Cherry_(including_sour)___Powdery_mildew,Apple___Cedar_apple_rust,0.5261,False
+16842219-4e88-460a-bdf0-36bea112a8b6___FREC_Pwd.M 0343.JPG,Cherry_(including_sour)___Powdery_mildew,Apple___Cedar_apple_rust,0.186,False
+1ca9be51-dea4-4075-8907-e583f85254b2___FREC_Pwd.M 4850.JPG,Cherry_(including_sour)___Powdery_mildew,Cherry_(including_sour)___Powdery_mildew,0.3215,True
+298721d3-169b-46d0-bf19-c54f7c07e0c9___FREC_Pwd.M 5148.JPG,Cherry_(including_sour)___Powdery_mildew,Tomato___Tomato_mosaic_virus,0.2578,False
+4cc877f9-6253-4b54-886c-c5cc5fd5e62c___FREC_Pwd.M 4717.JPG,Cherry_(including_sour)___Powdery_mildew,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.3532,False
+566e59d0-0ff8-4442-b08a-1b734fd44e1d___FREC_Pwd.M 0470.JPG,Cherry_(including_sour)___Powdery_mildew,Tomato___healthy,0.1743,False
+70c5c136-d253-4825-902a-ab8e4f6b8588___FREC_Pwd.M 4849.JPG,Cherry_(including_sour)___Powdery_mildew,Cherry_(including_sour)___Powdery_mildew,0.3593,True
+7fe8279e-ac07-4b37-823d-35c2d81e7d3c___FREC_Pwd.M 4478.JPG,Cherry_(including_sour)___Powdery_mildew,Potato___Late_blight,0.1091,False
+80b27199-5f5a-48e0-8dd0-f75cf23e1519___FREC_Pwd.M 4927.JPG,Cherry_(including_sour)___Powdery_mildew,Cherry_(including_sour)___Powdery_mildew,0.3704,True
+870231af-5ab9-4bb9-8892-347dabf2cb9d___FREC_Pwd.M 5044.JPG,Cherry_(including_sour)___Powdery_mildew,Cherry_(including_sour)___Powdery_mildew,0.2972,True
+8ad6e23a-7ad5-47a7-a2e3-55655ef64ccd___FREC_Pwd.M 4461.JPG,Cherry_(including_sour)___Powdery_mildew,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.1312,False
+a92ff182-8a3f-486f-81dd-8c866b28e0a6___FREC_Pwd.M 4902.JPG,Cherry_(including_sour)___Powdery_mildew,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.358,False
+b51db6d6-b492-487f-a9a0-9661a556f60f___FREC_Pwd.M 4520.JPG,Cherry_(including_sour)___Powdery_mildew,Cherry_(including_sour)___Powdery_mildew,0.4647,True
+cbdddf3a-11c7-4d26-b2f9-a4e47a509c9a___FREC_Pwd.M 4984.JPG,Cherry_(including_sour)___Powdery_mildew,Cherry_(including_sour)___Powdery_mildew,0.345,True
+d2886ddb-1696-406e-842d-04e7c5fd1c8a___FREC_Pwd.M 4900.JPG,Cherry_(including_sour)___Powdery_mildew,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.3197,False
+e69ac631-b4b7-40a0-ba3f-beba04b4de97___FREC_Pwd.M 4562.JPG,Cherry_(including_sour)___Powdery_mildew,Cherry_(including_sour)___Powdery_mildew,0.152,True
+f38f68c9-d944-4308-89f3-d77eae66da95___FREC_Pwd.M 4692.JPG,Cherry_(including_sour)___Powdery_mildew,Squash___Powdery_mildew,0.3051,False
+ffdeb404-b84d-4389-9cc9-e1d3159374fe___FREC_Pwd.M 4625.JPG,Cherry_(including_sour)___Powdery_mildew,Cherry_(including_sour)___Powdery_mildew,0.4175,True
+1c45c880-bf5d-482a-a798-fd60e004096e___JR_HL 4133.JPG,Cherry_(including_sour)___healthy,Potato___healthy,0.4723,False
+255be8f3-8c41-4b23-a4c2-138f9bf79f39___JR_HL 9706.JPG,Cherry_(including_sour)___healthy,Cherry_(including_sour)___healthy,0.4183,True
+276ae5a6-460d-4a22-af95-0a4f8182610e___JR_HL 4222.JPG,Cherry_(including_sour)___healthy,Potato___healthy,0.5086,False
+415fdea5-432a-449a-8071-06ff01742307___JR_HL 9798.JPG,Cherry_(including_sour)___healthy,Cherry_(including_sour)___healthy,0.3964,True
+71f1ee92-e98d-41e7-b129-2f9c97331f97___JR_HL 9869.JPG,Cherry_(including_sour)___healthy,Potato___healthy,0.3871,False
+7355973a-9b0b-4c5b-ab54-17fb385572f2___JR_HL 9779.JPG,Cherry_(including_sour)___healthy,Cherry_(including_sour)___healthy,0.3557,True
+7b10d01b-bc2c-41a9-8f7c-a08f07df1bb0___JR_HL 9744.JPG,Cherry_(including_sour)___healthy,Potato___healthy,0.6131,False
+90d421a0-1178-4026-9be6-e79994757e81___JR_HL 9891 copy.JPG,Cherry_(including_sour)___healthy,Raspberry___healthy,0.325,False
+aac1e835-defb-45dd-b439-986ad949f684___JR_HL 9442.JPG,Cherry_(including_sour)___healthy,Cherry_(including_sour)___healthy,0.4179,True
+b02424c2-23b8-49f2-bf9d-6ebb2589457a___JR_HL 9606.JPG,Cherry_(including_sour)___healthy,Potato___healthy,0.3053,False
+be36a613-f4c9-434c-a0da-50f6dd98984d___JR_HL 4212.JPG,Cherry_(including_sour)___healthy,Potato___healthy,0.4228,False
+c9915ae5-62e9-483c-b89c-25d339e426ca___JR_HL 9759.JPG,Cherry_(including_sour)___healthy,Potato___healthy,0.6063,False
+cf4c72b5-0d99-4bc8-a6df-ff734cf5ba02___JR_HL 9509.JPG,Cherry_(including_sour)___healthy,Grape___healthy,0.3594,False
+d29d91c5-7669-4b82-b87a-fe7dd90bfc1f___JR_HL 9568.JPG,Cherry_(including_sour)___healthy,Raspberry___healthy,0.1748,False
+d52ec829-6e6c-41d4-9cdb-a8d7ea14f530___JR_HL 4038.JPG,Cherry_(including_sour)___healthy,Potato___healthy,0.3404,False
+e8a50fe1-fe8c-41cf-976f-6c59b6413a26___JR_HL 9553.JPG,Cherry_(including_sour)___healthy,Potato___healthy,0.4507,False
+ed682229-adac-4051-87d4-2d8fa45c25c8___JR_HL 9514.JPG,Cherry_(including_sour)___healthy,Potato___healthy,0.1288,False
+eea5ee8e-b2a8-4116-94e4-63e573b1e63b___JR_HL 4264.JPG,Cherry_(including_sour)___healthy,Potato___healthy,0.7121,False
+338c8024-b930-49fa-bf1f-21d7874fb7fb___RS_GLSp 4319.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.7827,True
+44209d86-9fed-42cd-b5dc-5580166b10ab___RS_GLSp 4684.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.7385,True
+51bec38f-7a7a-43dc-9ab8-aa9dd7d9830c___RS_GLSp 4439.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.3582,True
+5f34d592-9ebd-4498-955e-bf28944ef9d0___RS_GLSp 9367.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Grape___Esca_(Black_Measles),0.4246,False
+6254c5e3-95a7-41b4-a126-83c92d1c5f37___RS_GLSp 7327.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Grape___Esca_(Black_Measles),0.4412,False
+6feb357f-c0ff-484f-8c7b-5f4ec92f56cd___RS_GLSp 4338.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.8115,True
+922d9b80-97b2-4251-a073-0d41bddb0654___RS_GLSp 9359.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.5467,True
+93b53cb0-57cd-480f-9314-8cc0ed579782___RS_GLSp 4427.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.5772,True
+9c78e47a-8ed7-4b8f-8230-499e2d135a0a___RS_GLSp 4335.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.8717,True
+a89fef58-2ae1-4fcc-ac6e-c9191a3ac3a5___RS_GLSp 9311 copy.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Grape___Esca_(Black_Measles),0.5694,False
+acd57276-c222-4f47-b9df-c0728aad7183___RS_GLSp 9281.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),0.2813,False
+b17b326d-8bb8-4cc7-bff3-183d2cc9a624___RS_GLSp 7280.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Grape___Black_rot,0.1837,False
+bbde9366-ec3c-4354-815b-5b95b6cdb676___RS_GLSp 4481.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.7689,True
+cb647989-23e4-4d54-ba50-7685b19e780d___RS_GLSp 9280.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),0.5417,False
+d07122b2-20b4-4f1b-9071-bd90d77cc478___RS_GLSp 9310.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.5107,True
+d5c6e7d2-c531-4ef2-adb5-987d705923bb___RS_GLSp 4657 copy.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.8761,True
+dc6a4225-a2a5-4eb8-bd41-852c00def800___RS_GLSp 4388.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.7495,True
+f60dfedb-02f5-4c39-b66e-9c29a58d0ae4___RS_GLSp 4417 copy.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.8643,True
+RS_Rust 1650.JPG,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.9654,True
+RS_Rust 1701.JPG,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.9111,True
+RS_Rust 1717.JPG,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.9554,True
+RS_Rust 1819.JPG,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.8288,True
+RS_Rust 1840.JPG,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.645,True
+RS_Rust 1909.JPG,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.9299,True
+RS_Rust 1941.JPG,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.7586,True
+RS_Rust 2133.JPG,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.7793,True
+RS_Rust 2215.JPG,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.9125,True
+RS_Rust 2252.JPG,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.8088,True
+RS_Rust 2316.JPG,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.8405,True
+RS_Rust 2337.JPG,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.7745,True
+RS_Rust 2458.JPG,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.9775,True
+RS_Rust 2471.JPG,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.7596,True
+RS_Rust 2540.JPG,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.9933,True
+RS_Rust 2696.JPG,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.9339,True
+RS_Rust 2712.JPG,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.9651,True
+RS_Rust 2753.JPG,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.8999,True
+011b766d-7744-420d-a1a1-57bdff9b4ddd___RS_NLB 4128.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Northern_Leaf_Blight,0.3126,True
+0e4a16ba-4a67-4d0d-8c54-79108e3ddae2___RS_NLB 4165.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.6609,False
+45b08cd4-63ef-428d-b220-3b8bb147291b___RS_NLB 3679.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.8067,False
+4d669c56-5dff-4b5b-9395-85fd4ec204fc___RS_NLB 4266.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.1533,False
+4ef8e489-cafb-4d59-9fc9-00f8087f0cac___RS_NLB 4172.JPG,Corn_(maize)___Northern_Leaf_Blight,Potato___Early_blight,0.2308,False
+59b2c9f9-6a26-4870-aaf9-a613d960efe8___RS_NLB 3875.JPG,Corn_(maize)___Northern_Leaf_Blight,Tomato___Target_Spot,0.1486,False
+5c203214-e08c-4af1-9b9a-0d947c6f4741___RS_NLB 4155.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.6899,False
+6e9d79b9-3d43-4e52-86b9-e131d62407ec___RS_NLB 3743.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.5846,False
+72b09e95-0595-408e-8167-d765d21c6766___RS_NLB 3585.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.7725,False
+839ba99e-e297-43b4-9067-69b74ab61ab7___RS_NLB 4063.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.3995,False
+ad75b9e5-d8c8-4719-8bfa-61bad83ff706___RS_NLB 3565.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.7966,False
+add115ab-8070-4694-9aa7-6113253da96e___RS_NLB 3706.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.8727,False
+c3c358d5-4ca3-4dcb-9725-4d6f022c41e1___RS_NLB 3522.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___healthy,0.3016,False
+c8065a64-9129-4730-aada-3e531e1a8b25___RS_NLB 4190.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.6863,False
+cc76de91-e4bf-4d71-a74f-0f2a28ce7f9b___RS_NLB 4013.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.4693,False
+d334d37f-a75c-47d9-ad48-3d37c32ea3c9___RS_NLB 3582.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.5882,False
+de023021-3b7a-4b88-bb83-7bcb09f80b6a___RS_NLB 4666 copy.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.665,False
+fdca88b7-bd2e-472a-b48f-7a5347d72f04___RS_NLB 3511.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___healthy,0.2223,False
+0dbd11d8-bf4d-48e1-a154-bf99de9caf64___R.S_HL 8227 copy.jpg,Corn_(maize)___healthy,Corn_(maize)___healthy,0.9808,True
+106155b4-c159-401a-9ca2-ef3e2f4c2baf___R.S_HL 7983 copy.jpg,Corn_(maize)___healthy,Corn_(maize)___healthy,0.977,True
+2bcf6ae6-5dcd-4330-9338-e38e54d90f32___R.S_HL 7964 copy 2.jpg,Corn_(maize)___healthy,"Pepper,_bell___healthy",0.2539,False
+67580ca9-48d4-485a-8f99-bd68c56e89c2___R.S_HL 8340 copy 2.jpg,Corn_(maize)___healthy,Corn_(maize)___healthy,0.9122,True
+68a2cb35-42af-4760-ab0d-0abf06e2429a___R.S_HL 8270 copy 2.jpg,Corn_(maize)___healthy,Corn_(maize)___healthy,0.8668,True
+71288499-1409-445f-b3af-40310f50471c___R.S_HL 7904 copy 2.jpg,Corn_(maize)___healthy,Corn_(maize)___healthy,0.8559,True
+7e705f3a-846b-4815-bb4a-99c7024030ab___R.S_HL 7989 copy.jpg,Corn_(maize)___healthy,Corn_(maize)___healthy,0.976,True
+867d1311-1976-4387-8fb0-28c9ce135f0b___R.S_HL 0595 copy.jpg,Corn_(maize)___healthy,Raspberry___healthy,0.5079,False
+937045bf-b8e0-4bc1-b630-34b683a23cda___R.S_HL 5554 copy.jpg,Corn_(maize)___healthy,Corn_(maize)___healthy,0.9683,True
+adde8d22-15d9-42a5-a75d-6befa661ff4d___R.S_HL 8012 copy.jpg,Corn_(maize)___healthy,Corn_(maize)___healthy,0.9796,True
+af6b3f3d-7d7d-4120-8c37-bb196cc3aed3___R.S_HL 8070 copy.jpg,Corn_(maize)___healthy,Corn_(maize)___healthy,0.9717,True
+b5069c6e-a377-46a8-a53c-1275896c3036___R.S_HL 8235 copy 2.jpg,Corn_(maize)___healthy,Corn_(maize)___healthy,0.952,True
+c68a8c80-fe05-4fd5-a9dc-d9e746f86519___R.S_HL 7966 copy.jpg,Corn_(maize)___healthy,Corn_(maize)___healthy,0.9953,True
+c9df4a59-99bf-479e-a3dd-7aef4c6706a5___R.S_HL 8211 copy 2.jpg,Corn_(maize)___healthy,Corn_(maize)___healthy,0.9124,True
+cf700a80-b413-4b95-ad88-d916bc9ffc93___R.S_HL 7946 copy.jpg,Corn_(maize)___healthy,Corn_(maize)___healthy,0.9631,True
+dea7aabe-2263-41ea-8c14-4edb19ada67e___R.S_HL 5516 copy.jpg,Corn_(maize)___healthy,Corn_(maize)___healthy,0.5632,True
+e2819ae6-5e1f-4b49-96dd-5f130d73983c___R.S_HL 8282 copy 2.jpg,Corn_(maize)___healthy,Soybean___healthy,0.6944,False
+fdf1ccaa-1464-4159-bb51-5cf5dfb4b3c9___R.S_HL 7902 copy 2.jpg,Corn_(maize)___healthy,Corn_(maize)___healthy,0.9484,True
+1a6aabd0-7ca8-4074-a457-5a8f3662a7d7___FAM_B.Rot 3539.JPG,Grape___Black_rot,Strawberry___healthy,0.2504,False
+4231101f-c683-4711-9949-b99e5ff30e64___FAM_B.Rot 3396.JPG,Grape___Black_rot,Raspberry___healthy,0.3224,False
+554d21fb-757a-47b5-97af-22511dc8dff3___FAM_B.Rot 0647.JPG,Grape___Black_rot,Grape___Esca_(Black_Measles),0.38,False
+5fd7b9f6-6399-4d69-9fed-d9f380f1ac04___FAM_B.Rot 3077.JPG,Grape___Black_rot,Orange___Haunglongbing_(Citrus_greening),0.8267,False
+615114a7-bd90-46f4-a2fe-fb4021bbf4d1___FAM_B.Rot 3227.JPG,Grape___Black_rot,Grape___Esca_(Black_Measles),0.6161,False
+69471ae8-e051-4b67-9d66-2ce2cdc8256c___FAM_B.Rot 0453.JPG,Grape___Black_rot,Soybean___healthy,0.1942,False
+6b67fbeb-d3c7-4a48-a558-c2bd239690eb___FAM_B.Rot 3463.JPG,Grape___Black_rot,Raspberry___healthy,0.2268,False
+6c723861-1c47-4e0a-a8af-addec5f2e2ab___FAM_B.Rot 3309.JPG,Grape___Black_rot,Grape___Esca_(Black_Measles),0.8249,False
+81703349-d241-4763-9789-9b5a12786e65___FAM_B.Rot 3377.JPG,Grape___Black_rot,Grape___Esca_(Black_Measles),0.4484,False
+83b866ce-0785-4312-8e43-1ae8aa59d3bd___FAM_B.Rot 3518.JPG,Grape___Black_rot,Apple___healthy,0.2558,False
+89a2ecc2-8ecd-405e-ab7d-7ab6fc20c99d___FAM_B.Rot 3201.JPG,Grape___Black_rot,Grape___Esca_(Black_Measles),0.4403,False
+8a14060f-b831-48a4-aa6c-6c1d74c3a6c5___FAM_B.Rot 3527.JPG,Grape___Black_rot,Grape___Esca_(Black_Measles),0.6719,False
+909f6356-9913-4d2f-bf8e-8dd29499ac82___FAM_B.Rot 0576.JPG,Grape___Black_rot,Raspberry___healthy,0.2528,False
+aede1b98-1f1a-484c-b14e-e4309f11d991___FAM_B.Rot 3039.JPG,Grape___Black_rot,Peach___healthy,0.1378,False
+baa8b8e1-c4fc-4eb0-9375-98774afaf7f7___FAM_B.Rot 3304.JPG,Grape___Black_rot,Grape___Esca_(Black_Measles),0.4541,False
+c98f3c66-a408-4db6-a7bb-83be981ff1cc___FAM_B.Rot 3168.JPG,Grape___Black_rot,Grape___Black_rot,0.1341,True
+ddb68cbe-d031-4adc-b7d3-04cc6fcbd042___FAM_B.Rot 5076.JPG,Grape___Black_rot,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),0.2164,False
+fec549a8-893a-4561-8b83-0966cd018fee___FAM_B.Rot 5054.JPG,Grape___Black_rot,Grape___Esca_(Black_Measles),0.4543,False
+12ee472b-9386-4d02-80d5-9d947f82a819___FAM_B.Msls 1340.JPG,Grape___Esca_(Black_Measles),Grape___Esca_(Black_Measles),0.6961,True
+1f826aa9-11b8-40c5-9206-f70c7138c673___FAM_B.Msls 1737.JPG,Grape___Esca_(Black_Measles),Grape___Esca_(Black_Measles),0.1269,True
+2058103c-82a0-49ef-9b88-68ff282de479___FAM_B.Msls 3909.JPG,Grape___Esca_(Black_Measles),Tomato___Target_Spot,0.2463,False
+21800966-33fe-49a2-9756-28aa00aec362___FAM_B.Msls 1838.JPG,Grape___Esca_(Black_Measles),Grape___Esca_(Black_Measles),0.7849,True
+3d48745c-6fd1-49d9-877d-a18d84a20faa___FAM_B.Msls 3994.JPG,Grape___Esca_(Black_Measles),Grape___Esca_(Black_Measles),0.4529,True
+409ffedd-153c-4504-8023-cf39b0ba253e___FAM_B.Msls 1756.JPG,Grape___Esca_(Black_Measles),Grape___Esca_(Black_Measles),0.7076,True
+46572386-7c18-4dcf-891a-04317add7685___FAM_B.Msls 1752.JPG,Grape___Esca_(Black_Measles),Grape___Esca_(Black_Measles),0.8021,True
+669dbad1-8739-4271-b53e-ab1453ed763f___FAM_B.Msls 4487.JPG,Grape___Esca_(Black_Measles),Grape___Esca_(Black_Measles),0.4254,True
+70fed7a8-65fc-475a-9459-752e8f98556e___FAM_B.Msls 1177.JPG,Grape___Esca_(Black_Measles),Grape___Esca_(Black_Measles),0.9434,True
+745199f2-8c97-4889-b8c7-48fc4959546d___FAM_B.Msls 0984.JPG,Grape___Esca_(Black_Measles),Potato___healthy,0.2695,False
+820d1902-2893-4c08-b810-467daf17209f___FAM_B.Msls 4014.JPG,Grape___Esca_(Black_Measles),Grape___Esca_(Black_Measles),0.9315,True
+87e0af25-97f8-4065-9f31-661f57b894ce___FAM_B.Msls 4092.JPG,Grape___Esca_(Black_Measles),Grape___Esca_(Black_Measles),0.6545,True
+93060d98-f098-4120-8406-873f2b21709c___FAM_B.Msls 1327.JPG,Grape___Esca_(Black_Measles),Grape___Esca_(Black_Measles),0.8339,True
+ad3b45fa-50b9-4abb-9e24-bcbbcb0f33d3___FAM_B.Msls 4419.JPG,Grape___Esca_(Black_Measles),Grape___Esca_(Black_Measles),0.8025,True
+e4852b88-474d-45a0-af73-54443db119f3___FAM_B.Msls 3883.JPG,Grape___Esca_(Black_Measles),Tomato___Target_Spot,0.3443,False
+e64ca544-8db7-4441-bba8-f150992370a8___FAM_B.Msls 0850.JPG,Grape___Esca_(Black_Measles),Grape___Esca_(Black_Measles),0.733,True
+eb6f0cb7-781d-4b62-865f-ed7251ccbdf7___FAM_B.Msls 4009.JPG,Grape___Esca_(Black_Measles),Grape___Esca_(Black_Measles),0.7269,True
+f5af65e7-d2ad-4e62-899c-bbec7a6b5a79___FAM_B.Msls 1146.JPG,Grape___Esca_(Black_Measles),Grape___Esca_(Black_Measles),0.9164,True
+002e4d32-15cf-4350-bfba-dde7c8992392___FAM_L.Blight 4740.JPG,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Grape___Leaf_blight_(Isariopsis_Leaf_Spot),0.3664,True
+1a1a0f9a-6f5b-4821-8d4b-36aced0d988d___FAM_L.Blight 4982.JPG,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),"Pepper,_bell___Bacterial_spot",0.284,False
+26d3fccb-95ee-460d-9e6c-35d316fb93fb___FAM_L.Blight 4512.JPG,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Potato___Early_blight,0.6857,False
+2901e786-96db-42f1-a47d-b020a3cbebfc___FAM_L.Blight 1463.JPG,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Grape___Esca_(Black_Measles),0.4624,False
+3b8d48cf-bc06-4fd5-a35f-712519b8f7bc___FAM_L.Blight 3648.JPG,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Potato___Early_blight,0.2834,False
+4aaa189f-d5bc-408a-9c36-13aaed174f16___FAM_L.Blight 3686.JPG,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Potato___Early_blight,0.4386,False
+621d61f2-b19b-4c91-bba1-6ef4cad269e6___FAM_L.Blight 1676.JPG,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Potato___Early_blight,0.6962,False
+695de180-6556-46d3-a77a-1b77fcd8887b___FAM_L.Blight 3768.JPG,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Potato___Early_blight,0.4018,False
+6ed197b9-7600-47a1-b885-cc77b7b82862___FAM_L.Blight 3681.JPG,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Potato___Early_blight,0.3804,False
+856c9ef8-00e3-4bd7-b4b0-5e96c7786b9e___FAM_L.Blight 3755.JPG,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Grape___Esca_(Black_Measles),0.3927,False
+8c555cf5-c6c8-400c-a764-a1b2ed7e66cd___FAM_L.Blight 1576.JPG,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),"Pepper,_bell___Bacterial_spot",0.4787,False
+92c366a7-958d-49ea-b5b7-b18373d4ea49___FAM_L.Blight 3649.JPG,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Potato___Early_blight,0.2979,False
+98fa29b1-a7bb-44fc-a6eb-1079eb62a4c9___FAM_L.Blight 5001.JPG,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),"Pepper,_bell___Bacterial_spot",0.35,False
+a0842718-9e1b-442d-a158-a2f62423aa8d___FAM_L.Blight 1682.JPG,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Grape___Leaf_blight_(Isariopsis_Leaf_Spot),0.5069,True
+b15a8a8a-fedf-4bf6-92db-5f98f65e831b___FAM_L.Blight 4909.JPG,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Potato___Early_blight,0.2507,False
+be82ae53-7239-4e65-b704-284ccc524a0d___FAM_L.Blight 1391.JPG,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Grape___Leaf_blight_(Isariopsis_Leaf_Spot),0.397,True
+e184669d-b068-434e-95ef-a7d59a9c47a2___FAM_L.Blight 1715.JPG,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Grape___Leaf_blight_(Isariopsis_Leaf_Spot),0.4413,True
+e9f3a45e-b9ba-4b5c-9c24-d8fa0385a393___FAM_L.Blight 4976.JPG,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Grape___Leaf_blight_(Isariopsis_Leaf_Spot),0.4971,True
+2ba70e62-f225-475a-9449-a7fe5f11a59c___Mt.N.V_HL 6074.JPG,Grape___healthy,"Pepper,_bell___healthy",0.1636,False
+2d73d890-3628-41e7-aaa7-210781fa637c___Mt.N.V_HL 6043.JPG,Grape___healthy,Grape___healthy,0.3618,True
+3442eaa8-390e-43c1-8dca-ac98e552ce75___Mt.N.V_HL 6045.JPG,Grape___healthy,"Pepper,_bell___healthy",0.1477,False
+345f02f4-0d5d-44cf-ab60-24dbd9243e2c___Mt.N.V_HL 6071.JPG,Grape___healthy,"Pepper,_bell___healthy",0.1919,False
+6dc550f9-1939-4184-8efd-4afd6508ae3c___Mt.N.V_HL 9026.JPG,Grape___healthy,Grape___healthy,0.2152,True
+75f1babe-5d93-4a37-9878-8d3846054ed7___Mt.N.V_HL 9030.JPG,Grape___healthy,"Pepper,_bell___healthy",0.2119,False
+765ec43d-a790-4470-afc9-ff1ba4eb7214___Mt.N.V_HL 9112.JPG,Grape___healthy,Potato___healthy,0.2183,False
+8a26b175-a0e1-4d0a-8645-0563bd053a32___Mt.N.V_HL 6211.JPG,Grape___healthy,Raspberry___healthy,0.4025,False
+8b8654fb-cbc0-4761-9d86-1982c9fe1609___Mt.N.V_HL 8962.JPG,Grape___healthy,Strawberry___healthy,0.6229,False
+8f838b46-d591-4247-bf64-982e45e1a699___Mt.N.V_HL 8952.JPG,Grape___healthy,Strawberry___healthy,0.3948,False
+954cafbf-1b60-4806-bb67-b51799ed369e___Mt.N.V_HL 6090.JPG,Grape___healthy,Raspberry___healthy,0.355,False
+9b7e7b6c-30c1-418b-84f8-710420c2c296___Mt.N.V_HL 8934.JPG,Grape___healthy,"Pepper,_bell___healthy",0.2624,False
+9d298426-9f1f-4d43-a568-f38790eaff75___Mt.N.V_HL 9025.JPG,Grape___healthy,Grape___healthy,0.3528,True
+adb53928-3906-45ec-a017-025fba3c775b___Mt.N.V_HL 6184.JPG,Grape___healthy,Raspberry___healthy,0.5267,False
+aee361f6-d591-4c9f-9c66-a16c22523f8a___Mt.N.V_HL 9107.JPG,Grape___healthy,Raspberry___healthy,0.2766,False
+b556f11d-115a-4bac-8120-05195ac42e1d___Mt.N.V_HL 9123.JPG,Grape___healthy,Potato___healthy,0.3409,False
+f8d88a5d-df3b-46b0-ad41-547660c582ad___Mt.N.V_HL 6101.JPG,Grape___healthy,Raspberry___healthy,0.273,False
+fefb8922-dcb4-4dbf-8777-237ad9a99c40___Mt.N.V_HL 6085.JPG,Grape___healthy,Grape___healthy,0.2857,True
+1696a2cd-67a5-4da9-b3b7-348350cde616___UF.Citrus_HLB_Lab 9733.JPG,Orange___Haunglongbing_(Citrus_greening),Orange___Haunglongbing_(Citrus_greening),0.6961,True
+1cf59383-6834-454c-b6e5-25523f3c4213___UF.Citrus_HLB_Lab 0482.JPG,Orange___Haunglongbing_(Citrus_greening),Orange___Haunglongbing_(Citrus_greening),0.8994,True
+26454175-626b-436b-b59c-396872381437___UF.Citrus_HLB_Lab 0691.JPG,Orange___Haunglongbing_(Citrus_greening),Orange___Haunglongbing_(Citrus_greening),0.7819,True
+33065f70-e5ed-434b-a731-ba4b85c68eea___CREC_HLB 7719.JPG,Orange___Haunglongbing_(Citrus_greening),Orange___Haunglongbing_(Citrus_greening),0.9041,True
+40224333-d06c-449c-9b01-cff2bed7f728___CREC_HLB 4657.JPG,Orange___Haunglongbing_(Citrus_greening),Orange___Haunglongbing_(Citrus_greening),0.2137,True
+4ef3dd97-1a7a-47d8-aec0-18d8b6d238f8___CREC_HLB 4011.JPG,Orange___Haunglongbing_(Citrus_greening),Orange___Haunglongbing_(Citrus_greening),0.3444,True
+4fd2b622-36f6-454c-ba76-d5e89a2280d1___CREC_HLB 4277.JPG,Orange___Haunglongbing_(Citrus_greening),Tomato___Bacterial_spot,0.1376,False
+5bc61f9a-047b-4bc6-85f6-a91c3f751aa8___UF.Citrus_HLB_Lab 0514.JPG,Orange___Haunglongbing_(Citrus_greening),Orange___Haunglongbing_(Citrus_greening),0.5012,True
+700009a6-e81c-4a57-aea6-dbf3e8fee7a1___CREC_HLB 5334.JPG,Orange___Haunglongbing_(Citrus_greening),Orange___Haunglongbing_(Citrus_greening),0.8868,True
+75df907a-04f5-4149-868c-3f357a322cb0___CREC_HLB 6839.JPG,Orange___Haunglongbing_(Citrus_greening),Grape___Leaf_blight_(Isariopsis_Leaf_Spot),0.3049,False
+94749cfb-6139-4eee-92f4-b63037a9b84b___CREC_HLB 7458.JPG,Orange___Haunglongbing_(Citrus_greening),Orange___Haunglongbing_(Citrus_greening),0.9516,True
+a7727ae2-8824-4a4f-a77c-b39c1464d791___UF.Citrus_HLB_Lab 0947.JPG,Orange___Haunglongbing_(Citrus_greening),Orange___Haunglongbing_(Citrus_greening),0.5028,True
+aa9fa307-b3eb-4b5c-b0f6-cc4d88c7e50c___CREC_HLB 7264.JPG,Orange___Haunglongbing_(Citrus_greening),Cherry_(including_sour)___healthy,0.1933,False
+ab8d6c34-4be1-4553-964b-2559e4d31a87___CREC_HLB 4653.JPG,Orange___Haunglongbing_(Citrus_greening),Orange___Haunglongbing_(Citrus_greening),0.4735,True
+bea56fd1-bdad-4b02-b62e-91060c7e746f___CREC_HLB 6434.JPG,Orange___Haunglongbing_(Citrus_greening),Cherry_(including_sour)___Powdery_mildew,0.1406,False
+ce8c5755-a399-450e-a5b8-99ede29418cc___UF.Citrus_HLB_Lab 1548.JPG,Orange___Haunglongbing_(Citrus_greening),Orange___Haunglongbing_(Citrus_greening),0.8547,True
+d2b6f32d-7e47-41a1-8f56-0aa72bec0db6___CREC_HLB 5666.JPG,Orange___Haunglongbing_(Citrus_greening),Orange___Haunglongbing_(Citrus_greening),0.6692,True
+da5fe033-8f21-4588-a000-88ba6a654d53___CREC_HLB 6935.JPG,Orange___Haunglongbing_(Citrus_greening),Orange___Haunglongbing_(Citrus_greening),0.3023,True
+00e6ad4a-5a62-48d7-ac68-9c0b8ec87f5f___Rut._Bact.S 1472.JPG,Peach___Bacterial_spot,Tomato___Spider_mites Two-spotted_spider_mite,0.1993,False
+08b465e3-387a-4720-a040-3f962913f035___Rut._Bact.S 1111.JPG,Peach___Bacterial_spot,Apple___Black_rot,0.1411,False
+0f23a9de-10fb-4d68-8601-021632911267___Rut._Bact.S 0743.JPG,Peach___Bacterial_spot,Apple___Apple_scab,0.4603,False
+16dafd55-385c-414e-8e54-d7424b8e508f___Rutg._Bact.S 1835.JPG,Peach___Bacterial_spot,Peach___Bacterial_spot,0.6049,True
+1a2cbfac-55f7-4eb6-9dad-e25b3fdc0035___Rutg._Bact.S 1806.JPG,Peach___Bacterial_spot,Peach___Bacterial_spot,0.2074,True
+2a777a6d-e79f-4f4c-a643-5065ef1da22d___Rut._Bact.S 1367.JPG,Peach___Bacterial_spot,Tomato___Tomato_mosaic_virus,0.2975,False
+2ea1f3b9-94e3-418e-87bf-979b8491be60___Rutg._Bact.S 2193.JPG,Peach___Bacterial_spot,Peach___Bacterial_spot,0.3426,True
+449f1d7d-cbb2-4c01-83b7-ab6613c4a496___Rut._Bact.S 0844.JPG,Peach___Bacterial_spot,Tomato___Leaf_Mold,0.5442,False
+4e02bd0b-d6c5-4177-a274-eb3ffa5f30ab___Rutg._Bact.S 1891.JPG,Peach___Bacterial_spot,Peach___Bacterial_spot,0.5903,True
+523f4904-d38a-494f-9315-74124918e72f___Rutg._Bact.S 1927.JPG,Peach___Bacterial_spot,Peach___Bacterial_spot,0.3324,True
+531d160a-4416-4269-8adc-7ba6ac79f4c9___Rut._Bact.S 3360.JPG,Peach___Bacterial_spot,Apple___Black_rot,0.4564,False
+5f7db07d-199e-40bc-979c-759c5f227996___Rut._Bact.S 1105.JPG,Peach___Bacterial_spot,Raspberry___healthy,0.1995,False
+905bb9bb-2e9a-4b7d-baeb-3c4ffbd1f591___Rutg._Bact.S 2276.JPG,Peach___Bacterial_spot,Peach___Bacterial_spot,0.291,True
+ad53eaea-36be-4e9d-8d64-0e5b62f08d0b___Rutg._Bact.S 2086.JPG,Peach___Bacterial_spot,Peach___Bacterial_spot,0.6707,True
+c66a36d1-ae86-4b9c-a84d-6e0ad09bfd05___Rut._Bact.S 1311.JPG,Peach___Bacterial_spot,Tomato___Septoria_leaf_spot,0.1532,False
+d9dee6f5-b13d-4458-8d97-ca104d40ab79___Rutg._Bact.S 1493.JPG,Peach___Bacterial_spot,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),0.3022,False
+df118178-ccea-4e2d-a6c7-a18e40dc5ab8___Rutg._Bact.S 2238.JPG,Peach___Bacterial_spot,Peach___Bacterial_spot,0.1985,True
+f986bb36-ca95-4f74-9584-8e1d2e1f32b1___Rut._Bact.S 1009.JPG,Peach___Bacterial_spot,Tomato___Tomato_mosaic_virus,0.5206,False
+06432e54-2ada-44c5-a720-656b254f8ddd___Rutg._HL 2410.JPG,Peach___healthy,Tomato___Tomato_mosaic_virus,0.5186,False
+0f9f9b7d-8396-4c62-8700-5008ca0b9db4___Rutg._HL 3613.JPG,Peach___healthy,Tomato___Target_Spot,0.6004,False
+29b8ad30-af3d-4cdb-80ff-31298fe98c11___Rutg._HL 2468.JPG,Peach___healthy,Apple___healthy,0.197,False
+2e9b1f70-53cb-452a-84ff-dada75773e2e___Rutg._HL 2442.JPG,Peach___healthy,Tomato___Tomato_mosaic_virus,0.2873,False
+3989295f-5b92-43e7-b48b-dcfe90f01566___Rutg._HL 3677.JPG,Peach___healthy,Tomato___Tomato_mosaic_virus,0.4636,False
+40ce83b6-18b2-4f97-9f01-f151e5bef4dc___Rutg._HL 3555.JPG,Peach___healthy,Peach___healthy,0.2778,True
+5abd9d91-43c1-4a97-be7e-883bb74df34b___Rutg._HL 2395.JPG,Peach___healthy,Tomato___Tomato_mosaic_virus,0.4214,False
+60883c05-253b-45b4-991b-92709dbd2c81___Rutg._HL 3747.JPG,Peach___healthy,Peach___healthy,0.5042,True
+74fb7a01-8e8d-4b5e-99a0-22b9a2bdf837___Rutg._HL 3591.JPG,Peach___healthy,Tomato___Target_Spot,0.3658,False
+7c443efd-1807-46fc-9b6b-53d8b9793838___Rutg._HL 2417.JPG,Peach___healthy,Tomato___Target_Spot,0.37,False
+814d98ab-0c6e-493b-ad41-c7e108ddc851___Rutg._HL 2481.JPG,Peach___healthy,Tomato___Tomato_mosaic_virus,0.3371,False
+8ff4c576-976d-4488-83a5-cc5a694028f5___Rutg._HL 3566.JPG,Peach___healthy,Peach___healthy,0.2348,True
+94024b2d-547e-43b3-8a2a-762a1febc9da___Rutg._HL 3609.JPG,Peach___healthy,Tomato___Target_Spot,0.461,False
+97052680-ea06-4e00-866a-7ceda1ed1118___Rutg._HL 3656.JPG,Peach___healthy,Tomato___Tomato_mosaic_virus,0.3021,False
+b6b70c6d-6b81-4608-a62f-f32f6b370360___Rutg._HL 2428.JPG,Peach___healthy,Tomato___Tomato_mosaic_virus,0.3069,False
+c800df52-fa12-4662-9f93-c3bb476cf867___Rutg._HL 3658.JPG,Peach___healthy,Tomato___Tomato_mosaic_virus,0.4106,False
+d9822f7b-564d-4d8a-8aa5-e8b30eb4884b___Rutg._HL 3681.JPG,Peach___healthy,Peach___healthy,0.3166,True
+e2ca5fdf-a547-43d8-a854-4ccdd884c207___Rutg._HL 3618.JPG,Peach___healthy,Tomato___Target_Spot,0.2477,False
+0fcbdf76-fcc4-4271-986a-9466a784d404___JR_B.Spot 3374.JPG,"Pepper,_bell___Bacterial_spot",Apple___Black_rot,0.6306,False
+260e0075-466d-4aa2-8ad6-825cce898cdb___JR_B.Spot 9065.JPG,"Pepper,_bell___Bacterial_spot","Pepper,_bell___Bacterial_spot",0.3345,True
+2c4a898a-9812-423b-bd8a-419a09699270___JR_B.Spot 8853.JPG,"Pepper,_bell___Bacterial_spot",Apple___Black_rot,0.361,False
+31add1a3-eab6-4c9c-946f-d85d89297a0e___NREC_B.Spot 1842.JPG,"Pepper,_bell___Bacterial_spot",Grape___Esca_(Black_Measles),0.2415,False
+4b70a1bf-7bee-41d1-b4ff-415307d6d1ca___NREC_B.Spot 1808.JPG,"Pepper,_bell___Bacterial_spot",Grape___Esca_(Black_Measles),0.6648,False
+4bad40b0-af40-4deb-820c-edbcbb9ea372___NREC_B.Spot 1843.JPG,"Pepper,_bell___Bacterial_spot",Grape___Esca_(Black_Measles),0.3563,False
+51227dc9-baed-4d63-92ec-70f3361b480b___NREC_B.Spot 9161.JPG,"Pepper,_bell___Bacterial_spot",Grape___Esca_(Black_Measles),0.3395,False
+536247a1-295f-455f-ab45-0798d5efa080___JR_B.Spot 8887.JPG,"Pepper,_bell___Bacterial_spot",Grape___Esca_(Black_Measles),0.2858,False
+69e109a9-8cfb-427e-8e3c-f327edb59164___JR_B.Spot 9081.JPG,"Pepper,_bell___Bacterial_spot",Potato___healthy,0.183,False
+731d3112-8dfa-4ce0-b27e-6a0cdb661a6d___NREC_B.Spot 9232.JPG,"Pepper,_bell___Bacterial_spot",Grape___Esca_(Black_Measles),0.2541,False
+795a0fc6-b2cc-41b8-b42b-88ce395b4186___NREC_B.Spot 1937.JPG,"Pepper,_bell___Bacterial_spot",Grape___Esca_(Black_Measles),0.6477,False
+7f07dc8d-dc42-4b4a-89a8-f2d2e10bdba7___NREC_B.Spot 9167.JPG,"Pepper,_bell___Bacterial_spot",Tomato___Target_Spot,0.2037,False
+7fb4d5d5-e4c8-42d1-b1a0-c2ee6abda2d3___NREC_B.Spot 1787.JPG,"Pepper,_bell___Bacterial_spot",Grape___Esca_(Black_Measles),0.5713,False
+994dd8b0-a87e-485a-be38-cb01b8843e44___JR_B.Spot 8857.JPG,"Pepper,_bell___Bacterial_spot",Apple___Black_rot,0.3676,False
+b98b517c-c70a-4299-ba3d-857cd61ec4bf___JR_B.Spot 9047.JPG,"Pepper,_bell___Bacterial_spot",Potato___healthy,0.3412,False
+c868e0ed-12df-48d5-9ad8-e924a0c7ccbf___NREC_B.Spot 1986.JPG,"Pepper,_bell___Bacterial_spot",Grape___Esca_(Black_Measles),0.6831,False
+cafa778c-9b8b-45e7-8ffe-bc6fb3eec439___NREC_B.Spot 1923.JPG,"Pepper,_bell___Bacterial_spot",Grape___Esca_(Black_Measles),0.6058,False
+e6a69573-7581-4904-91f1-461aa3ad8038___JR_B.Spot 3349.JPG,"Pepper,_bell___Bacterial_spot",Apple___Black_rot,0.4086,False
+03396fd1-be05-40a7-81b2-67000e77d479___JR_HL 8721.JPG,"Pepper,_bell___healthy",Strawberry___healthy,0.3533,False
+0379e766-3bb9-4d00-8600-7d818a4b2ebf___JR_HL 7769.JPG,"Pepper,_bell___healthy","Pepper,_bell___healthy",0.2305,True
+1179e122-90ec-4849-aa86-3b8610bf7961___JR_HL 8581.JPG,"Pepper,_bell___healthy",Raspberry___healthy,0.2971,False
+1ce80571-2358-4616-b04a-14bbdfd2af6b___JR_HL 8340.JPG,"Pepper,_bell___healthy",Apple___Black_rot,0.5706,False
+222ebf99-5fb4-4393-bd5c-03a05f7fb7a5___JR_HL 8441.JPG,"Pepper,_bell___healthy",Strawberry___healthy,0.289,False
+6363ccfb-72d7-4b33-8188-f58cb15cf6cc___JR_HL 7890.JPG,"Pepper,_bell___healthy",Apple___Black_rot,0.5045,False
+83825263-0e8f-4e27-a6e2-b432323efe49___JR_HL 7593.JPG,"Pepper,_bell___healthy",Apple___Black_rot,0.201,False
+843ef0a7-5eed-45b5-98b4-4c2fc94084cf___JR_HL 7922.JPG,"Pepper,_bell___healthy",Grape___Esca_(Black_Measles),0.3416,False
+96e5d365-09d4-4968-8cf1-45be478eb180___JR_HL 6003.JPG,"Pepper,_bell___healthy",Grape___Esca_(Black_Measles),0.6582,False
+9e17a7df-6284-467f-b223-33b0d06d0a81___JR_HL 5973.JPG,"Pepper,_bell___healthy",Grape___Esca_(Black_Measles),0.6474,False
+9f2bc299-6d58-4350-9893-e944206e7aab___JR_HL 8329.JPG,"Pepper,_bell___healthy",Apple___Black_rot,0.4694,False
+ac373890-5535-4a5f-98c4-cb96962e3717___JR_HL 8398.JPG,"Pepper,_bell___healthy",Raspberry___healthy,0.4108,False
+acd50866-d2cf-4a7c-990c-2fd1f49e9cae___JR_HL 7953.JPG,"Pepper,_bell___healthy",Apple___Black_rot,0.3973,False
+af1d3ef3-5ef6-4d74-8042-b126880c1781___JR_HL 5986.JPG,"Pepper,_bell___healthy",Raspberry___healthy,0.5375,False
+b1558f48-ed17-4d42-ac7c-ae1a5964ca5f___JR_HL 8676.JPG,"Pepper,_bell___healthy","Pepper,_bell___healthy",0.2044,True
+d270bd0e-c248-4bbd-8aa8-fd4a13351772___JR_HL 8346.JPG,"Pepper,_bell___healthy",Potato___healthy,0.3396,False
+e218ac01-833d-42c9-b0d5-8e2719d8308b___JR_HL 8560.JPG,"Pepper,_bell___healthy",Apple___Black_rot,0.3221,False
+ea5402e9-f5e9-450c-bef6-f9d0bb544e68___JR_HL 5873.JPG,"Pepper,_bell___healthy",Raspberry___healthy,0.2573,False
+1d466431-007d-4b3b-bd45-b09f1a6f7bad___RS_Early.B 8932.JPG,Potato___Early_blight,Potato___Early_blight,0.9516,True
+3d3c01e1-8cde-4c0f-9468-67dd287a2dc0___RS_Early.B 7761.JPG,Potato___Early_blight,Tomato___Target_Spot,0.2753,False
+3db185d7-7c05-42f9-b508-7a3883e50660___RS_Early.B 7011.JPG,Potato___Early_blight,Tomato___healthy,0.3893,False
+41e155c4-eccf-4166-83cb-f110b2312c48___RS_Early.B 6985.JPG,Potato___Early_blight,Potato___Early_blight,0.7043,True
+450b4a32-39ae-4daa-aeb6-87559afb0b42___RS_Early.B 9202.JPG,Potato___Early_blight,Potato___Early_blight,0.7646,True
+6173dbe2-1379-4241-a43e-7cbad448b6cc___RS_Early.B 6993.JPG,Potato___Early_blight,Potato___Early_blight,0.8857,True
+887347a3-ee1c-4141-a423-ffe050dd246e___RS_Early.B 7851.JPG,Potato___Early_blight,Potato___Early_blight,0.6283,True
+98d40b59-5c50-45b6-9b8b-268c40547334___RS_Early.B 8031.JPG,Potato___Early_blight,Potato___Early_blight,0.7652,True
+b512ab1a-0ea5-47d6-b998-7c9f32ed3329___RS_Early.B 7250.JPG,Potato___Early_blight,Potato___Early_blight,0.7332,True
+b8e08567-5193-41a4-b637-140b503830d9___RS_Early.B 9133.JPG,Potato___Early_blight,Potato___Early_blight,0.9137,True
+bac19c19-ab8b-466a-a317-56c1f35fb082___RS_Early.B 7141.JPG,Potato___Early_blight,Potato___Early_blight,0.6984,True
+bf972aad-9f3f-40c8-9fc7-fdcf57a94c6f___RS_Early.B 7151.JPG,Potato___Early_blight,Potato___Early_blight,0.6012,True
+c5dc57d8-9a0d-4046-9eb4-b9db2f720a47___RS_Early.B 7047.JPG,Potato___Early_blight,Potato___Early_blight,0.6208,True
+ca2c9c12-f2ba-4864-806c-b85f4fb36f92___RS_Early.B 7640.JPG,Potato___Early_blight,Potato___Early_blight,0.1543,True
+d036af36-99a4-4b25-aa40-2477883e73cf___RS_Early.B 8269.JPG,Potato___Early_blight,Potato___Early_blight,0.7336,True
+d0719ccc-a4c3-406e-bf73-94115fefde12___RS_Early.B 8569.JPG,Potato___Early_blight,Potato___Early_blight,0.6755,True
+d5673be4-4d62-4287-b9a4-3653b88d1604___RS_Early.B 8304.JPG,Potato___Early_blight,Potato___Early_blight,0.7903,True
+e09c5edb-1e38-44bb-bb55-260fa32d6a58___RS_Early.B 7340.JPG,Potato___Early_blight,Potato___Early_blight,0.4394,True
+04b964fd-7033-4cdf-88ef-b1acbcd8183a___RS_LB 2783.JPG,Potato___Late_blight,Tomato___Septoria_leaf_spot,0.2895,False
+17f8da33-18e6-454b-b9dc-a34c8dd52591___RS_LB 2945.JPG,Potato___Late_blight,Tomato___Target_Spot,0.2118,False
+259a9b63-d100-43bd-b611-1c707b9e8842___RS_LB 4562.JPG,Potato___Late_blight,Tomato___Spider_mites Two-spotted_spider_mite,0.2344,False
+296e6201-4b46-4449-9edb-c7659d36cf92___RS_LB 4052.JPG,Potato___Late_blight,Apple___Black_rot,0.2539,False
+2c33381e-78d8-47fc-8cea-1459164f46d6___RS_LB 4115.JPG,Potato___Late_blight,Tomato___Tomato_mosaic_virus,0.3217,False
+30920583-57a6-4cc2-81d6-84879ec3af46___RS_LB 4930.JPG,Potato___Late_blight,Tomato___healthy,0.2594,False
+37c47f95-2216-4f78-87a1-504b198a4f4c___RS_LB 4327.JPG,Potato___Late_blight,Tomato___Spider_mites Two-spotted_spider_mite,0.5258,False
+40285dce-33de-4a59-82f4-2eb1d6d38469___RS_LB 4929.JPG,Potato___Late_blight,Tomato___Target_Spot,0.2883,False
+60463ced-752c-4af3-9082-1de380c572e4___RS_LB 2580.JPG,Potato___Late_blight,Tomato___Spider_mites Two-spotted_spider_mite,0.2262,False
+716325d9-fca6-46b4-8f5a-f6729c211200___RS_LB 3958.JPG,Potato___Late_blight,Tomato___Target_Spot,0.2222,False
+764311f2-6fd3-424d-aabc-9ad013a41997___RS_LB 3136.JPG,Potato___Late_blight,Tomato___Target_Spot,0.3145,False
+8aab9abd-f5e3-4653-80d9-317bef625ae2___RS_LB 5221.JPG,Potato___Late_blight,Strawberry___healthy,0.0976,False
+9a726ce3-7b21-48de-b522-25d19f3c10e3___RS_LB 4765.JPG,Potato___Late_blight,Tomato___healthy,0.2667,False
+9c6155e6-eb4b-4ef9-bcd5-812803cb16d9___RS_LB 3268.JPG,Potato___Late_blight,Tomato___Spider_mites Two-spotted_spider_mite,0.1911,False
+a440233c-0ef8-408f-8ebb-1c12e8bc4464___RS_LB 4768.JPG,Potato___Late_blight,Tomato___healthy,0.3355,False
+a8db407c-12cb-460c-991a-8f60d20c06bc___RS_LB 5117.JPG,Potato___Late_blight,Tomato___Target_Spot,0.4955,False
+c073bdde-9753-4035-8758-31fdc7cae993___RS_LB 2916.JPG,Potato___Late_blight,Tomato___Target_Spot,0.3861,False
+d42061d8-9da0-4190-8dd0-d3629f0cfa53___RS_LB 3954.JPG,Potato___Late_blight,Potato___healthy,0.3076,False
+111cd9d8-4d27-4225-be9e-d29b21cf56b9___RS_HL 5419.JPG,Potato___healthy,Potato___healthy,0.3812,True
+22322780-95b4-4b45-b626-26b22965d55e___RS_HL 1880.JPG,Potato___healthy,Potato___healthy,0.8028,True
+30126310-39de-4c02-b10a-23409417a4f6___RS_HL 1826.JPG,Potato___healthy,Potato___healthy,0.8106,True
+4bbccfb6-5720-4c80-9b37-0c3ed8999c9f___RS_HL 1791.JPG,Potato___healthy,Potato___healthy,0.3231,True
+52dd2fdd-6966-450c-a42b-ee14428d4271___RS_HL 1955.JPG,Potato___healthy,Potato___healthy,0.7722,True
+54f86311-9d76-421b-b401-0b02f6e738a5___RS_HL 4172.JPG,Potato___healthy,Potato___healthy,0.8567,True
+57e262fc-e0ba-44db-a967-5ba6f1826e49___RS_HL 1897.JPG,Potato___healthy,Potato___healthy,0.7416,True
+774875d3-438a-4305-afe2-7d59e2925dc4___RS_HL 1759.JPG,Potato___healthy,Potato___healthy,0.6483,True
+80bb8697-bfab-449b-b870-e1ed2089df58___RS_HL 1827.JPG,Potato___healthy,Apple___Black_rot,0.276,False
+9a6eb7c4-6b43-477a-89e0-69f62ef67991___RS_HL 1846.JPG,Potato___healthy,Potato___healthy,0.6207,True
+a02b6205-b40a-4178-8b34-3494f84b9d1f___RS_HL 1958.JPG,Potato___healthy,Potato___healthy,0.6984,True
+a5050bde-febc-4931-b31d-45c9652df318___RS_HL 5373.JPG,Potato___healthy,Grape___Esca_(Black_Measles),0.25,False
+a8d687be-3777-403f-bae7-5c8c19340b3f___RS_HL 1738.JPG,Potato___healthy,Potato___healthy,0.7953,True
+b4031970-60ea-4739-9fed-6c81be1bad1c___RS_HL 1752.JPG,Potato___healthy,Potato___healthy,0.6053,True
+b8b7b98a-eb1a-4213-9b0b-aeef4df427e8___RS_HL 1858.JPG,Potato___healthy,Potato___healthy,0.8565,True
+e1b49d1b-165b-4f4e-8a30-735e62bc39c5___RS_HL 1839.JPG,Potato___healthy,Potato___healthy,0.4584,True
+f4b5ec24-d318-4309-8294-9126450d5d7f___RS_HL 1824.JPG,Potato___healthy,Potato___healthy,0.7746,True
+f5bd2732-197b-4d8e-bb50-a4966dc416f5___RS_HL 1840.JPG,Potato___healthy,Potato___healthy,0.9409,True
+12e3e5f1-f619-4cdc-889a-dde4b086acab___Mary_HL 9254.JPG,Raspberry___healthy,Raspberry___healthy,0.308,True
+2eee8fcd-9f57-4cf3-aedd-f037cba03a3a___Mary_HL 9256.JPG,Raspberry___healthy,Raspberry___healthy,0.629,True
+3607deb0-405e-4829-b03a-8db6c8b69702___Mary_HL 6354.JPG,Raspberry___healthy,Grape___Esca_(Black_Measles),0.4328,False
+366e35f2-7492-49bc-a85c-b8da33fabfa0___Mary_HL 9349.JPG,Raspberry___healthy,Raspberry___healthy,0.47,True
+3706171c-e0c1-45c8-8930-34b094f996cd___Mary_HL 9136.JPG,Raspberry___healthy,Potato___healthy,0.348,False
+4333640a-cdfb-4280-a11b-b5a436eece9c___Mary_HL 6405.JPG,Raspberry___healthy,Raspberry___healthy,0.7545,True
+4cc1078f-0752-4e3c-bfa0-ed787c1631a4___Mary_HL 6351.JPG,Raspberry___healthy,Grape___Esca_(Black_Measles),0.4899,False
+50afaeb0-372d-4b4f-a0e7-3a792bfdf2d8___Mary_HL 9203.JPG,Raspberry___healthy,Potato___healthy,0.5394,False
+5cb1014e-dd7c-4d7b-8e8f-23326179dc23___Mary_HL 6383.JPG,Raspberry___healthy,Raspberry___healthy,0.8199,True
+63423c9f-f5c7-4d38-be89-391cbc9ecab9___Mary_HL 6231.JPG,Raspberry___healthy,Raspberry___healthy,0.4948,True
+67c481c3-711a-41d5-b818-73aab9280294___Mary_HL 9228.JPG,Raspberry___healthy,Potato___healthy,0.2286,False
+824685c5-3416-4870-ba42-cc49e719c3b2___Mary_HL 9151.JPG,Raspberry___healthy,Raspberry___healthy,0.2221,True
+895bd284-30aa-4d2b-a5a8-1a021fd4e96f___Mary_HL 6328.JPG,Raspberry___healthy,Raspberry___healthy,0.6246,True
+9b4b800b-ad23-435b-843e-035226811248___Mary_HL 6243.JPG,Raspberry___healthy,Raspberry___healthy,0.8652,True
+9f68ec7a-d884-49ec-a712-b9e884659be1___Mary_HL 9208.JPG,Raspberry___healthy,Apple___Black_rot,0.2104,False
+ba2f9f86-c854-42d0-bc56-0992eaa2799a___Mary_HL 6302.JPG,Raspberry___healthy,Raspberry___healthy,0.7516,True
+cfa94853-c6b9-4f40-a8ae-9120269066c4___Mary_HL 9182.JPG,Raspberry___healthy,Raspberry___healthy,0.2382,True
+d0c5488c-4e1b-4fa3-9bb3-8cec6a772436___Mary_HL 9219.JPG,Raspberry___healthy,Raspberry___healthy,0.3902,True
+34dd4335-18a9-4e37-b5b1-8555d733a904___RS_HL 6781.JPG,Soybean___healthy,Soybean___healthy,0.4137,True
+5ef306df-0c35-444a-a940-7f52b993ede1___RS_HL 6175.JPG,Soybean___healthy,Soybean___healthy,0.8799,True
+6954e4a3-e83f-4dc1-b3ee-3b04412abbae___RS_HL 4677.JPG,Soybean___healthy,Soybean___healthy,0.6694,True
+78742856-a34f-4279-ba6f-aab9f395a73f___RS_HL 5671 1.JPG,Soybean___healthy,Soybean___healthy,0.655,True
+819cf6ff-32a9-4eb1-99ef-20e3da4384d7___RS_HL 5113.JPG,Soybean___healthy,Grape___Esca_(Black_Measles),0.2631,False
+871f2538-827d-4868-ae8c-990d4bf3af80___RS_HL 4378.JPG,Soybean___healthy,Soybean___healthy,0.176,True
+90c417d5-6d8b-45c8-b145-d3973ff396fe___RS_HL 5920.JPG,Soybean___healthy,Potato___healthy,0.2907,False
+935369be-b082-4836-ba97-81f5f8e274b9___RS_HL 4247.JPG,Soybean___healthy,Raspberry___healthy,0.3484,False
+94461b46-b0ff-4054-97ba-810e15f34584___RS_HL 2763.JPG,Soybean___healthy,Grape___Esca_(Black_Measles),0.4011,False
+96cecd42-32b0-496e-9da0-1616e92df9a3___RS_HL 2869.JPG,Soybean___healthy,Grape___Esca_(Black_Measles),0.3285,False
+a4376d1d-be62-4755-b35b-229883e31e2f___RS_HL 3153.JPG,Soybean___healthy,Soybean___healthy,0.6705,True
+a4b1a517-cdaf-44b6-91e9-1691ad31c6e5___RS_HL 2718.JPG,Soybean___healthy,Soybean___healthy,0.3637,True
+ac383602-48aa-40c3-976f-15d2b14ff84e___RS_HL 6594.JPG,Soybean___healthy,Apple___Black_rot,0.2995,False
+af232747-0273-47d6-a9cb-b87bb287db7e___RS_HL 3526.JPG,Soybean___healthy,Soybean___healthy,0.6961,True
+cf12c31b-2c24-47d3-b04a-1ec52334eed8___RS_HL 6101.JPG,Soybean___healthy,Soybean___healthy,0.4958,True
+e7d662fb-6d32-46b9-be14-33a9ff0a6b90___RS_HL 4380.JPG,Soybean___healthy,Soybean___healthy,0.6438,True
+ee52825c-0119-46ce-9cc4-c7ddbbec5a58___RS_HL 2991.JPG,Soybean___healthy,Potato___healthy,0.5805,False
+ee8c1201-9b0b-4fd7-8ad1-6bfcdbfb109d___RS_HL 5615 1.JPG,Soybean___healthy,Soybean___healthy,0.4553,True
+144365ec-101e-4edc-b1de-dc3366e1b4ee___MD_Powd.M 9921.JPG,Squash___Powdery_mildew,Squash___Powdery_mildew,0.6918,True
+2f92419b-cc24-40af-b293-891494250573___UMD_Powd.M 0642.JPG,Squash___Powdery_mildew,Strawberry___healthy,0.269,False
+3162db9e-8b36-4685-85d2-ec6672398b54___UMD_Powd.M 0208.JPG,Squash___Powdery_mildew,Tomato___healthy,0.5518,False
+342b6bff-f2ab-46a0-8c5d-4f51b37aa4e7___UMD_Powd.M 0192.JPG,Squash___Powdery_mildew,Potato___healthy,0.3333,False
+4a7a34e4-2cd3-421b-adfc-8a94f701ba8d___UMD_Powd.M 9728.JPG,Squash___Powdery_mildew,Strawberry___healthy,0.2443,False
+56307288-28da-4bb0-9ace-575f84935bcb___UMD_Powd.M 9703.JPG,Squash___Powdery_mildew,Squash___Powdery_mildew,0.2545,True
+5dbb9bb7-29da-4681-a3b4-48b8cf0a8669___MD_Powd.M 1053.JPG,Squash___Powdery_mildew,Tomato___healthy,0.6133,False
+81bda923-247b-412c-a7c3-dc6199c48ea2___UMD_Powd.M 9983.JPG,Squash___Powdery_mildew,Raspberry___healthy,0.4846,False
+895b50cc-cc26-4cca-b17d-9ad66b8140fc___UMD_Powd.M 9788.JPG,Squash___Powdery_mildew,"Pepper,_bell___healthy",0.237,False
+91b54451-c1b4-43fe-a975-c3e23ba6ffde___MD_Powd.M 0179.JPG,Squash___Powdery_mildew,Squash___Powdery_mildew,0.6532,True
+95c78510-0d25-44fe-802c-73c78e3bb47c___MD_Powd.M 0314.JPG,Squash___Powdery_mildew,Squash___Powdery_mildew,0.3034,True
+9b07e453-0d1f-41ea-b939-4194c6cb886b___UMD_Powd.M 0381.JPG,Squash___Powdery_mildew,Tomato___healthy,0.6392,False
+9f12f916-f7a2-4eca-b207-469b56585426___MD_Powd.M 0431.JPG,Squash___Powdery_mildew,Potato___Early_blight,0.6671,False
+a4f00c48-38ba-458d-b980-7c33252680f4___MD_Powd.M 0309.JPG,Squash___Powdery_mildew,Tomato___Leaf_Mold,0.3135,False
+c87e410a-6556-4028-bbbb-21dbb36d853d___MD_Powd.M 0087.JPG,Squash___Powdery_mildew,Squash___Powdery_mildew,0.6172,True
+cc19d0d2-ab27-4be5-b8f9-78089ae0fec9___UMD_Powd.M 0104.JPG,Squash___Powdery_mildew,Squash___Powdery_mildew,0.1872,True
+de0b80ad-9b1b-478b-8f4f-90e79615b21b___MD_Powd.M 0962.JPG,Squash___Powdery_mildew,Potato___Early_blight,0.5461,False
+ffe85c90-abcb-49c4-b9a8-afab52a16b1e___MD_Powd.M 0925.JPG,Squash___Powdery_mildew,Tomato___healthy,0.4041,False
+0f21dbaf-70ab-4446-8898-fb81fa26092c___RS_L.Scorch 1111.JPG,Strawberry___Leaf_scorch,Potato___Early_blight,0.3761,False
+5d1b08e5-92d8-4d4d-9a1b-ba8b92fc1d9a___RS_L.Scorch 0826.JPG,Strawberry___Leaf_scorch,Strawberry___Leaf_scorch,0.9557,True
+6f67cdb9-ea4c-4607-91dd-97763d14b2e2___RS_L.Scorch 1026.JPG,Strawberry___Leaf_scorch,Strawberry___Leaf_scorch,0.7741,True
+70d2220e-f8b2-444f-8c75-12e49979d4c7___RS_L.Scorch 9980.JPG,Strawberry___Leaf_scorch,Grape___Esca_(Black_Measles),0.3754,False
+9000b097-ea05-452f-bbbd-b8a156c9a779___RS_L.Scorch 0041.JPG,Strawberry___Leaf_scorch,Strawberry___Leaf_scorch,0.6,True
+91795b04-c65c-4a0e-99d0-793b797ed3c4___RS_L.Scorch 9971.JPG,Strawberry___Leaf_scorch,Grape___Esca_(Black_Measles),0.6532,False
+97bcae7e-cee8-4537-aad3-2732e6f1ad88___RS_L.Scorch 1302.JPG,Strawberry___Leaf_scorch,Potato___Early_blight,0.5257,False
+9f35fd5d-5cdf-4d9e-ae7a-53d8481875de___RS_L.Scorch 1592.JPG,Strawberry___Leaf_scorch,Strawberry___Leaf_scorch,0.7856,True
+a25d9ccb-71d5-4f1c-8a96-ad17bc20940e___RS_L.Scorch 1306.JPG,Strawberry___Leaf_scorch,Potato___Early_blight,0.4207,False
+a53532c6-6a71-48db-a78c-5bec7223fb20___RS_L.Scorch 1199.JPG,Strawberry___Leaf_scorch,Strawberry___healthy,0.426,False
+b19a0f33-3e7d-4347-a1fc-2467ce6bb8ae___RS_L.Scorch 1280.JPG,Strawberry___Leaf_scorch,Potato___Early_blight,0.4658,False
+b99a6855-5c31-4733-8411-1001690423af___RS_L.Scorch 1099.JPG,Strawberry___Leaf_scorch,Strawberry___Leaf_scorch,0.4235,True
+bfbc366b-d28e-48d6-9f82-d57535e17889___RS_L.Scorch 9993.JPG,Strawberry___Leaf_scorch,Grape___Esca_(Black_Measles),0.5471,False
+c187ece6-ba56-44f8-b5a2-fb10929c68f5___RS_L.Scorch 1170.JPG,Strawberry___Leaf_scorch,Potato___Early_blight,0.5736,False
+c1b9718b-6326-4e72-91fd-1e53ce6095bd___RS_L.Scorch 1136.JPG,Strawberry___Leaf_scorch,Strawberry___Leaf_scorch,0.6042,True
+c883953a-0380-4952-8eb4-35579bcff94b___RS_L.Scorch 0925.JPG,Strawberry___Leaf_scorch,Potato___Early_blight,0.3847,False
+cc73f050-1676-4844-8fee-8ec57219b3c5___RS_L.Scorch 1216.JPG,Strawberry___Leaf_scorch,Potato___Early_blight,0.462,False
+e05db42d-f8bc-4696-877f-a5c533e95cab___RS_L.Scorch 0136.JPG,Strawberry___Leaf_scorch,Strawberry___Leaf_scorch,0.2836,True
+09b43094-79ca-4404-aafc-4c93eac76e06___RS_HL 4347.JPG,Strawberry___healthy,Strawberry___healthy,0.5108,True
+1788478b-7aac-4ec3-b249-e1d145a39980___RS_HL 2172.JPG,Strawberry___healthy,Strawberry___healthy,0.2488,True
+2dd9d66d-56e4-4c31-a782-502526621455___RS_HL 2010.JPG,Strawberry___healthy,Strawberry___healthy,0.2871,True
+4670637d-5678-48d5-9347-079e65734650___RS_HL 4750.JPG,Strawberry___healthy,Strawberry___healthy,0.4463,True
+640bb1de-c435-49a6-9784-30c1e0770a26___RS_HL 1685.JPG,Strawberry___healthy,Strawberry___healthy,0.3817,True
+6c96f05e-d43d-4715-b634-df8dbc32c6d7___RS_HL 2125.JPG,Strawberry___healthy,Tomato___Septoria_leaf_spot,0.2776,False
+77b3d4a4-0712-4e25-bc50-57c12961f7d2___RS_HL 4519.JPG,Strawberry___healthy,Strawberry___healthy,0.6958,True
+8c7b0f08-a935-47d6-8060-c4223c7c1be1___RS_HL 4801.JPG,Strawberry___healthy,Strawberry___healthy,0.271,True
+963dd16b-956b-44c4-b2e8-bfdd1beed6a9___RS_HL 4371.JPG,Strawberry___healthy,Strawberry___healthy,0.5643,True
+9e5aab8b-acca-4647-9dba-e4c8c7f13ad7___RS_HL 4682.JPG,Strawberry___healthy,Strawberry___healthy,0.8699,True
+9f807512-4c4c-46f9-a9d1-66f398f29bfb___RS_HL 1873.JPG,Strawberry___healthy,Strawberry___healthy,0.3142,True
+a2a51632-4ca8-4579-8a75-f2b4188e1f59___RS_HL 2181.JPG,Strawberry___healthy,Strawberry___healthy,0.2432,True
+b549b207-9f09-46cb-a2f6-bc4ffca961bf___RS_HL 1831.JPG,Strawberry___healthy,Strawberry___healthy,0.5664,True
+bc26adda-8cdb-43cc-8485-4b2088e233ea___RS_HL 4866.JPG,Strawberry___healthy,Strawberry___healthy,0.7107,True
+cc31bcec-0229-4fe2-9a1f-7dbb10d70a1d___RS_HL 1620.JPG,Strawberry___healthy,Strawberry___healthy,0.4297,True
+d491c6dc-d208-4199-a764-a98d72a85e5c___RS_HL 1674.JPG,Strawberry___healthy,Apple___Black_rot,0.3459,False
+f799141e-8ab5-4924-b54a-2b374d22798a___RS_HL 4604.JPG,Strawberry___healthy,Strawberry___healthy,0.8485,True
+fd603558-801c-43bc-94c7-07bcd78814a5___RS_HL 4485.JPG,Strawberry___healthy,Strawberry___healthy,0.566,True
+09ebe433-a21f-4ffe-9954-e3ce4347143f___UF.GRC_BS_Lab Leaf 1084.JPG,Tomato___Bacterial_spot,Cherry_(including_sour)___Powdery_mildew,0.2553,False
+12f5fc61-6113-4baa-b1d4-c619bc895323___GCREC_Bact.Sp 3262.JPG,Tomato___Bacterial_spot,Potato___Late_blight,0.0813,False
+3dea7f7c-4bdc-4be6-8643-008b4d37ffc8___GCREC_Bact.Sp 3530.JPG,Tomato___Bacterial_spot,Potato___Late_blight,0.1074,False
+441dec39-f5c8-4885-b133-1db20ff1fd3b___GCREC_Bact.Sp 3487.JPG,Tomato___Bacterial_spot,Tomato___Bacterial_spot,0.2328,True
+4d0a8955-1ad3-4181-9d08-4bedf2cdc4b6___GCREC_Bact.Sp 3657.JPG,Tomato___Bacterial_spot,Apple___Apple_scab,0.2408,False
+55339b80-574d-4379-bc85-35558fcc0bea___UF.GRC_BS_Lab Leaf 0554.JPG,Tomato___Bacterial_spot,Peach___Bacterial_spot,0.535,False
+5b2bff7b-208c-4ec6-adfd-b60b081916c1___GCREC_Bact.Sp 5955.JPG,Tomato___Bacterial_spot,Tomato___Bacterial_spot,0.1952,True
+5bba3a68-37a6-4378-b3d6-e10cb9ede01e___GCREC_Bact.Sp 6226.JPG,Tomato___Bacterial_spot,Grape___Esca_(Black_Measles),0.3422,False
+68b70241-b295-4f1b-b28b-b15cc3e997d3___UF.GRC_BS_Lab Leaf 8601.JPG,Tomato___Bacterial_spot,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.5444,False
+6cace5f6-3589-4fb9-bb64-bee6872b8467___UF.GRC_BS_Lab Leaf 0299.JPG,Tomato___Bacterial_spot,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.1615,False
+7ee48c64-f951-4234-b514-380673bd7648___GCREC_Bact.Sp 6023.JPG,Tomato___Bacterial_spot,Tomato___Bacterial_spot,0.1505,True
+8eea255c-3cb6-49bf-938c-da2b85dfe40a___UF.GRC_BS_Lab Leaf 0294.JPG,Tomato___Bacterial_spot,Tomato___Early_blight,0.1272,False
+b0a3026d-9c2e-4615-9e1a-0f14c27632bb___GCREC_Bact.Sp 5902.JPG,Tomato___Bacterial_spot,Grape___Black_rot,0.0768,False
+c790128f-5406-4ffa-a545-80e818e1ceaf___GCREC_Bact.Sp 3648.JPG,Tomato___Bacterial_spot,Soybean___healthy,0.2334,False
+d070f6af-fdda-4995-a4d4-8e994faa7c03___GCREC_Bact.Sp 6012.JPG,Tomato___Bacterial_spot,Grape___Black_rot,0.0957,False
+e873f5c0-d887-496d-b037-6549e4c52d3a___UF.GRC_BS_Lab Leaf 9271.JPG,Tomato___Bacterial_spot,Cherry_(including_sour)___Powdery_mildew,0.2327,False
+eaea12c1-998c-4853-ba5e-95c8cb08c4b9___GCREC_Bact.Sp 3324.JPG,Tomato___Bacterial_spot,Tomato___Target_Spot,0.1227,False
+f073c2a6-ac26-49d4-a76d-049abbdb2cfa___GCREC_Bact.Sp 3067.JPG,Tomato___Bacterial_spot,Tomato___Early_blight,0.0892,False
+1bb0101c-d0a4-41a5-85b9-6e8634d01a36___RS_Erly.B 9585.JPG,Tomato___Early_blight,Apple___healthy,0.347,False
+21ad39db-c205-4220-a7e6-566042e70007___RS_Erly.B 7633.JPG,Tomato___Early_blight,Tomato___healthy,0.1014,False
+22247648-1650-43d5-8a9b-e03f63cf2f1c___RS_Erly.B 7535.JPG,Tomato___Early_blight,Apple___healthy,0.4178,False
+3889a459-3e30-4345-83e1-57c68b32af30___RS_Erly.B 7638.JPG,Tomato___Early_blight,Apple___healthy,0.417,False
+5a05e4e9-74d1-40a8-aca2-dc3500ef5fbc___RS_Erly.B 9489.JPG,Tomato___Early_blight,Grape___Esca_(Black_Measles),0.3109,False
+6021f415-8463-41eb-ad4c-4033f7d16798___RS_Erly.B 7710.JPG,Tomato___Early_blight,Tomato___Target_Spot,0.5036,False
+72c6a88e-87d8-45cb-8001-3dd67f90d46c___RS_Erly.B 8245.JPG,Tomato___Early_blight,Grape___Esca_(Black_Measles),0.7264,False
+75128610-8633-4000-8f74-17b6cff222d7___RS_Erly.B 6341.JPG,Tomato___Early_blight,Tomato___Early_blight,0.1297,True
+79c34498-d83f-4afd-a339-074b4dbb20bd___RS_Erly.B 8450.JPG,Tomato___Early_blight,"Pepper,_bell___Bacterial_spot",0.3908,False
+99ea67c9-4c24-40b3-8a62-88233a53dc4a___RS_Erly.B 7522.JPG,Tomato___Early_blight,Tomato___healthy,0.3285,False
+a7782a03-c8c5-459a-af4c-fbca70cea302___RS_Erly.B 8303.JPG,Tomato___Early_blight,Grape___Esca_(Black_Measles),0.6532,False
+ba19f779-d0cf-4bc7-88df-96e6080fdc96___RS_Erly.B 7599.JPG,Tomato___Early_blight,Tomato___healthy,0.2737,False
+cf2919ca-2b62-4f23-8a55-5dfa953db83c___RS_Erly.B 7352.JPG,Tomato___Early_blight,Tomato___Target_Spot,0.268,False
+d529889a-662a-4321-9bd8-888244d50af8___RS_Erly.B 8381.JPG,Tomato___Early_blight,"Pepper,_bell___Bacterial_spot",0.2889,False
+d5bddab9-06bd-488f-a844-97bd75c6b061___RS_Erly.B 6662.JPG,Tomato___Early_blight,Tomato___Target_Spot,0.251,False
+deed458f-ec5b-46c7-9658-c005cf90fc11___RS_Erly.B 7480.JPG,Tomato___Early_blight,Soybean___healthy,0.1473,False
+eb94014e-83b7-46a4-9b1a-7cae23876302___RS_Erly.B 7471.JPG,Tomato___Early_blight,Tomato___healthy,0.1321,False
+fee744d4-d0e5-439d-8b7b-04f8394251e8___RS_Erly.B 7396.JPG,Tomato___Early_blight,Soybean___healthy,0.3265,False
+01425d17-4c97-46e3-b395-c1453b78ab78___GHLB2 Leaf 9100.JPG,Tomato___Late_blight,Potato___Late_blight,0.1487,False
+0566e4e3-675b-4289-9e36-ad199448975b___GHLB2 Leaf 161.2.JPG,Tomato___Late_blight,Cherry_(including_sour)___Powdery_mildew,0.2984,False
+0879b927-2226-455f-9eac-10f5e1f36fdd___RS_Late.B 5331.JPG,Tomato___Late_blight,Tomato___Spider_mites Two-spotted_spider_mite,0.3274,False
+31f64c4e-cb26-44a6-a208-5a88d7d486e8___GHLB2 Leaf 8889.JPG,Tomato___Late_blight,Tomato___healthy,0.3734,False
+4710d5cd-08f7-44ae-91c1-99204f1c135b___RS_Late.B 6132.JPG,Tomato___Late_blight,Tomato___Target_Spot,0.277,False
+532b2c20-d17b-4b3e-a69e-54a6e5343014___GHLB2 Leaf 9004.JPG,Tomato___Late_blight,Tomato___Tomato_mosaic_virus,0.7795,False
+6c9c73fa-5c8d-40ce-9221-a600908bff33___RS_Late.B 4893.JPG,Tomato___Late_blight,Grape___Esca_(Black_Measles),0.2039,False
+79bc9614-3dc9-49df-b4dd-8fc9a269a7c5___RS_Late.B 5314.JPG,Tomato___Late_blight,Tomato___Spider_mites Two-spotted_spider_mite,0.313,False
+7e5386fc-de1d-4507-acb6-e0d0da3a35da___RS_Late.B 4900.JPG,Tomato___Late_blight,Potato___healthy,0.4339,False
+804a100c-1ef1-4178-9c2f-7468bcb484f3___GHLB2 Leaf 88.JPG,Tomato___Late_blight,Squash___Powdery_mildew,0.3951,False
+898fbe14-3442-44ae-9638-471ce8efcc2f___GHLB2 Leaf 117.1.JPG,Tomato___Late_blight,Peach___Bacterial_spot,0.2062,False
+8b58a065-ad58-4f19-b621-5e6eb2d77993___RS_Late.B 7131.JPG,Tomato___Late_blight,Grape___Esca_(Black_Measles),0.2885,False
+98f98ff0-04fc-4c8d-ae01-baf0e9a25572___GHLB Leaf 8.1 Day 6.JPG,Tomato___Late_blight,Grape___Black_rot,0.2415,False
+ad81f722-e61f-49a8-aa2d-d3e95fff0aea___GHLB2 Leaf 8717.JPG,Tomato___Late_blight,Tomato___Leaf_Mold,0.1293,False
+bceafbf0-d268-4ab1-b505-5a45c2fd0239___RS_Late.B 4953.JPG,Tomato___Late_blight,Potato___healthy,0.213,False
+d1f8e85b-aa57-460d-8ea2-90ceb345478c___GHLB Leaf 2.7 Day 12.JPG,Tomato___Late_blight,Tomato___Bacterial_spot,0.174,False
+d3cc7383-40d6-490c-9cd7-a089f462ff54___RS_Late.B 5208.JPG,Tomato___Late_blight,Tomato___Target_Spot,0.1978,False
+d648ce42-6742-44b2-95b9-a01b24e3054a___RS_Late.B 6116.JPG,Tomato___Late_blight,Tomato___healthy,0.4051,False
+220cb426-88be-48c1-bcbf-a776e5659930___Crnl_L.Mold 8714.JPG,Tomato___Leaf_Mold,Tomato___healthy,0.5265,False
+269f3e0a-4d4f-4598-b19d-9f5428342464___Crnl_L.Mold 8745.JPG,Tomato___Leaf_Mold,Tomato___Leaf_Mold,0.3432,True
+2d6f98ac-7545-4ea6-97f7-51374d16adc2___Crnl_L.Mold 7005.JPG,Tomato___Leaf_Mold,Tomato___Leaf_Mold,0.3034,True
+2ecf7371-b3e3-4206-be7c-5a8f3656be8a___Crnl_L.Mold 8921.JPG,Tomato___Leaf_Mold,Tomato___healthy,0.659,False
+3ceb9ab8-dc0e-4f17-a6fb-224b0b8b2e4f___Crnl_L.Mold 8839.JPG,Tomato___Leaf_Mold,Tomato___healthy,0.2393,False
+447ca40f-8640-43d7-b7af-3372e8afbfba___Crnl_L.Mold 8870.JPG,Tomato___Leaf_Mold,Tomato___Septoria_leaf_spot,0.2443,False
+460faa12-8c7a-458b-a6a1-90c71cc73fad___Crnl_L.Mold 9102.JPG,Tomato___Leaf_Mold,Tomato___Leaf_Mold,0.5259,True
+51cb012e-4646-447c-b63f-9084a370b781___Crnl_L.Mold 6916.JPG,Tomato___Leaf_Mold,Tomato___Leaf_Mold,0.2923,True
+6e2b61bf-f35d-4e8a-a64c-c3cfed5db42e___Crnl_L.Mold 9008.JPG,Tomato___Leaf_Mold,Tomato___Leaf_Mold,0.4818,True
+7c8dcf96-0825-49a2-8309-bb02524c64da___Crnl_L.Mold 8775.JPG,Tomato___Leaf_Mold,Tomato___Septoria_leaf_spot,0.2255,False
+7c9ac47e-ec96-457c-96d7-8aefdace978f___Crnl_L.Mold 6850.JPG,Tomato___Leaf_Mold,Tomato___Tomato_mosaic_virus,0.4695,False
+9dc10e0a-36ee-4882-84c4-f7c7668550bd___Crnl_L.Mold 7177.JPG,Tomato___Leaf_Mold,Tomato___Leaf_Mold,0.6812,True
+9ff8576d-7732-46ea-b517-532fff520c92___Crnl_L.Mold 6759.JPG,Tomato___Leaf_Mold,Apple___Black_rot,0.2689,False
+a6308326-2fcb-4690-aec2-2e0b4f21efd6___Crnl_L.Mold 8817.JPG,Tomato___Leaf_Mold,Tomato___Septoria_leaf_spot,0.2343,False
+c6445d58-718f-40cd-a2b6-19e832214bf9___Crnl_L.Mold 9072.JPG,Tomato___Leaf_Mold,Tomato___Leaf_Mold,0.5766,True
+cd0904a9-a70f-487c-bcc3-18b26a574837___Crnl_L.Mold 8803.JPG,Tomato___Leaf_Mold,Tomato___Septoria_leaf_spot,0.182,False
+d61a37fd-71d1-4b5f-a533-74e1bdab3bb8___Crnl_L.Mold 8975.JPG,Tomato___Leaf_Mold,Tomato___Leaf_Mold,0.5968,True
+da83c654-4106-45be-b410-28ae89d93e22___Crnl_L.Mold 7054.JPG,Tomato___Leaf_Mold,Tomato___Tomato_mosaic_virus,0.3312,False
+15c00319-bd7f-45ef-9142-9295a62d701b___Matt.S_CG 0769.JPG,Tomato___Septoria_leaf_spot,Raspberry___healthy,0.1842,False
+289314a0-89cc-423e-8aad-18fb13b57059___JR_Sept.L.S 8409.JPG,Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,0.2091,True
+32f83811-fa53-479e-86de-057cd79d7eba___Matt.S_CG 2758.JPG,Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,0.6016,True
+351f1c94-36f5-44a6-9cc2-0766e8db5cfd___Matt.S_CG 1465.JPG,Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,0.3469,True
+36dd8cd2-dd26-40a2-b25c-f4ce6d94f6be___Keller.St_CG 1845.JPG,Tomato___Septoria_leaf_spot,Tomato___Leaf_Mold,0.3672,False
+3a89c017-4b4b-4f64-a018-05c98a2fa611___Matt.S_CG 1219.JPG,Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,0.2316,True
+3af1fd7b-aca5-405e-b4ab-3615eaa6c0df___Matt.S_CG 6915.JPG,Tomato___Septoria_leaf_spot,Apple___Black_rot,0.7301,False
+4ca205ed-57b5-4d2a-ba00-a706e9b9ffed___Keller.St_CG 1966.JPG,Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,0.7058,True
+5b1c13ef-e560-4479-869c-8d52ac4cf559___JR_Sept.L.S 2517.JPG,Tomato___Septoria_leaf_spot,Apple___Black_rot,0.547,False
+952f14ea-6697-4361-897f-a3123c69b7e4___Matt.S_CG 2790.JPG,Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,0.31,True
+a6838e7b-b9f5-4d7e-ad16-63b27baa0ca2___JR_Sept.L.S 2477.JPG,Tomato___Septoria_leaf_spot,Apple___Black_rot,0.2496,False
+b17ef6a5-face-416c-82e7-2cce4b30eea2___Matt.S_CG 6242.JPG,Tomato___Septoria_leaf_spot,Cherry_(including_sour)___healthy,0.2119,False
+beb68b2e-8410-4421-ac36-2ee33bf6e69a___Matt.S_CG 0871.JPG,Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,0.2785,True
+c35001a9-bfcc-4233-95e5-b83d086e0435___Matt.S_CG 6740.JPG,Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,0.4401,True
+c3ea49c4-d133-49cd-82df-e347d7bb0c24___Matt.S_CG 1141.JPG,Tomato___Septoria_leaf_spot,Orange___Haunglongbing_(Citrus_greening),0.3709,False
+d4293713-6637-424f-96ef-c73c483751c7___Matt.S_CG 0723.JPG,Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,0.2051,True
+e4f68173-6553-492a-a810-77e2081c314e___JR_Sept.L.S 2658.JPG,Tomato___Septoria_leaf_spot,Apple___Black_rot,0.4093,False
+f908f130-1a88-49da-9f6a-0cb7312da739___JR_Sept.L.S 2460.JPG,Tomato___Septoria_leaf_spot,Apple___Black_rot,0.2337,False
+0247236f-c1ae-4b3f-92b3-9077fe5cb3c3___Com.G_SpM_FL 8505.JPG,Tomato___Spider_mites Two-spotted_spider_mite,Tomato___Target_Spot,0.2279,False
+1d34e045-0cee-4bea-bd14-3a60de7c255e___Com.G_SpM_FL 1312.JPG,Tomato___Spider_mites Two-spotted_spider_mite,Tomato___Target_Spot,0.29,False
+2db25538-8655-4530-95e8-025d428e158c___Com.G_SpM_FL 9522.JPG,Tomato___Spider_mites Two-spotted_spider_mite,Tomato___Tomato_mosaic_virus,0.2334,False
+476ed525-ff16-4980-88e0-eb39f0fd4670___Com.G_SpM_FL 9593.JPG,Tomato___Spider_mites Two-spotted_spider_mite,Tomato___Tomato_mosaic_virus,0.8077,False
+51e4eabc-fe2b-44cc-88c8-bc95dafb5a57___Com.G_SpM_FL 8528.JPG,Tomato___Spider_mites Two-spotted_spider_mite,Tomato___Spider_mites Two-spotted_spider_mite,0.4282,True
+5547afdb-5262-4215-b90c-82ff865aabb6___Com.G_SpM_FL 1195.JPG,Tomato___Spider_mites Two-spotted_spider_mite,Tomato___Tomato_mosaic_virus,0.3093,False
+5b4623f4-cf1e-4135-9fee-d9c6a1120ae8___Com.G_SpM_FL 8639.JPG,Tomato___Spider_mites Two-spotted_spider_mite,Tomato___Target_Spot,0.6011,False
+5d765559-4d4d-4afd-8b17-73abc109cb13___Com.G_SpM_FL 8800.JPG,Tomato___Spider_mites Two-spotted_spider_mite,Tomato___Spider_mites Two-spotted_spider_mite,0.4683,True
+92e113f7-cb96-47b7-a9a9-e03c29d0662c___Com.G_SpM_FL 1757.JPG,Tomato___Spider_mites Two-spotted_spider_mite,Tomato___Target_Spot,0.483,False
+9c7f0991-5ce9-4460-b75c-5f203f7e62bb___Com.G_SpM_FL 9511.JPG,Tomato___Spider_mites Two-spotted_spider_mite,Tomato___Tomato_mosaic_virus,0.7372,False
+b84d096b-8a89-4a6f-a76a-bead3e4abbef___Com.G_SpM_FL 9333.JPG,Tomato___Spider_mites Two-spotted_spider_mite,Tomato___Tomato_mosaic_virus,0.5748,False
+ba369b28-d6f8-4c1f-a177-ff05ca0f9ac1___Com.G_SpM_FL 1704.JPG,Tomato___Spider_mites Two-spotted_spider_mite,Tomato___Target_Spot,0.4887,False
+ba6d3f0a-490b-46fd-87e0-bcb1e3b033dd___Com.G_SpM_FL 1655.JPG,Tomato___Spider_mites Two-spotted_spider_mite,Tomato___Target_Spot,0.6588,False
+d90a9ec7-89f8-4c31-855e-368a5b66be3d___Com.G_SpM_FL 1626.JPG,Tomato___Spider_mites Two-spotted_spider_mite,Tomato___Target_Spot,0.5245,False
+dbdc03e7-aed5-415b-9b93-2e47ef27f1c3___Com.G_SpM_FL 8498.JPG,Tomato___Spider_mites Two-spotted_spider_mite,Tomato___Target_Spot,0.3884,False
+e533effc-696a-45d4-b05e-43b83ae4e821___Com.G_SpM_FL 8754.JPG,Tomato___Spider_mites Two-spotted_spider_mite,Tomato___Target_Spot,0.5031,False
+e9ebac68-514a-4322-b886-1fea2e69c56e___Com.G_SpM_FL 8999.JPG,Tomato___Spider_mites Two-spotted_spider_mite,Tomato___Spider_mites Two-spotted_spider_mite,0.2849,True
+f1588800-6f56-478b-8930-8d55cb309b24___Com.G_SpM_FL 9274.JPG,Tomato___Spider_mites Two-spotted_spider_mite,Tomato___Tomato_mosaic_virus,0.7921,False
+1fb2795b-4c60-405e-873b-e3dd3fe6563e___Com.G_TgS_FL 0043.JPG,Tomato___Target_Spot,Tomato___Tomato_mosaic_virus,0.2905,False
+26b14c4b-b293-41bb-aabb-4a36346f5e8c___Com.G_TgS_FL 1101.JPG,Tomato___Target_Spot,Tomato___Target_Spot,0.7302,True
+36c496c8-403b-4f76-abea-0834dcda8d0c___Com.G_TgS_FL 8222.JPG,Tomato___Target_Spot,Tomato___Target_Spot,0.7806,True
+4986da32-0e00-4837-966a-0c4e0643ef16___Com.G_TgS_FL 9995.JPG,Tomato___Target_Spot,Tomato___Tomato_mosaic_virus,0.3109,False
+5299ecc5-d10f-4d27-a4ef-2f418d9e23dc___Com.G_TgS_FL 9973.JPG,Tomato___Target_Spot,Potato___healthy,0.334,False
+8baa930d-dd7a-4ac0-a917-91a6c996dcb5___Com.G_TgS_FL 0720.JPG,Tomato___Target_Spot,Tomato___Target_Spot,0.3938,True
+8d694e08-2754-418c-8986-e0e554053e99___Com.G_TgS_FL 8235.JPG,Tomato___Target_Spot,Tomato___Target_Spot,0.6355,True
+915d8bb1-5ea3-4f00-abdc-dda166e93d3d___Com.G_TgS_FL 8037.JPG,Tomato___Target_Spot,Tomato___Target_Spot,0.515,True
+92ce5ad2-619c-48bd-9668-61c02a68fee4___Com.G_TgS_FL 8129.JPG,Tomato___Target_Spot,Tomato___Target_Spot,0.5941,True
+970f236d-e002-4393-b65d-f763feba78e2___Com.G_TgS_FL 9698.JPG,Tomato___Target_Spot,Tomato___Tomato_mosaic_virus,0.4003,False
+ae76de40-45a1-4bb2-b3cf-dc1ac5c3ef8c___Com.G_TgS_FL 8319.JPG,Tomato___Target_Spot,Tomato___Target_Spot,0.6442,True
+bb4a96a1-3f00-4c1c-aa56-c88620a64aa4___Com.G_TgS_FL 7938.JPG,Tomato___Target_Spot,Apple___Black_rot,0.5262,False
+c848bd9d-1639-4ca5-ac87-8d2342138764___Com.G_TgS_FL 8380.JPG,Tomato___Target_Spot,Tomato___Target_Spot,0.7341,True
+ce262a9d-d75d-4438-afec-52fc07944ddb___Com.G_TgS_FL 1047.JPG,Tomato___Target_Spot,Tomato___Target_Spot,0.4644,True
+d36367e0-e34d-4d67-804d-c5d466a5eb9c___Com.G_TgS_FL 0896.JPG,Tomato___Target_Spot,Tomato___Tomato_mosaic_virus,0.4195,False
+df938a0c-2264-42ed-9f35-41ae0dd86659___Com.G_TgS_FL 9918.JPG,Tomato___Target_Spot,Tomato___Tomato_mosaic_virus,0.4573,False
+f5cd5835-88bb-40e0-bfc5-920ba1f65674___Com.G_TgS_FL 8350.JPG,Tomato___Target_Spot,Tomato___Target_Spot,0.4917,True
+fa98bbb6-2231-4489-ab05-1eeb55bae882___Com.G_TgS_FL 8105.JPG,Tomato___Target_Spot,Tomato___Target_Spot,0.3936,True
+018c6768-6da7-4aa8-8285-52290d8bffab___UF.GRC_YLCV_Lab 02344.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.4952,True
+0b1dcb63-9519-4b34-af8f-cd2292c86df5___YLCV_GCREC 5294.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Spider_mites Two-spotted_spider_mite,0.2429,False
+242e3ea8-6971-4e0f-9083-145c60083a32___YLCV_GCREC 2312.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_mosaic_virus,0.2904,False
+325f1fec-c7f3-4319-aff8-cce24628ad01___YLCV_NREC 2093.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Peach___healthy,0.1851,False
+3364ca52-294e-4756-92bc-96fe74136c6e___YLCV_GCREC 2417.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Strawberry___healthy,0.4913,False
+464ddbcd-0c75-421d-835c-035359e464cc___UF.GRC_YLCV_Lab 02342.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.541,True
+46d211a7-0e77-4b80-8291-14e2bc0e1657___YLCV_GCREC 1904.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,"Pepper,_bell___Bacterial_spot",0.3097,False
+4ceb29aa-f18e-4ce2-8994-31c21e237bd1___UF.GRC_YLCV_Lab 01605.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.5472,True
+60834ba9-1f68-480f-95ae-5cc104065948___UF.GRC_YLCV_Lab 08568.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.526,True
+6159812d-5f51-4c3e-b3b6-cddf626893a3___UF.GRC_YLCV_Lab 02640.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.4939,True
+6518141d-67a2-4c39-bdeb-cd7121bdb9e0___YLCV_GCREC 2891.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Cherry_(including_sour)___Powdery_mildew,0.0798,False
+7fe579f7-f356-41b7-97d0-bbc341eaae66___UF.GRC_YLCV_Lab 02808.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.6987,True
+884c75d8-4cb8-40d3-9730-8ece772595a0___UF.GRC_YLCV_Lab 09537.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.5575,True
+97ca797d-63b5-4372-8525-8873a7b92f2e___UF.GRC_YLCV_Lab 03020.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Orange___Haunglongbing_(Citrus_greening),0.5158,False
+9aa335d3-ab63-4784-9fc3-21b2b6e6178b___YLCV_NREC 0059.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Target_Spot,0.4692,False
+a3b8ae42-a74c-4ca8-aa6c-7161e6060a4e___YLCV_GCREC 5509.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Raspberry___healthy,0.1957,False
+af03a2ca-fcd7-460c-a21b-8e1464a5d1bd___YLCV_GCREC 2182.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Apple___Black_rot,0.1702,False
+fdc7082c-3132-409b-8b70-f10b478b3c75___UF.GRC_YLCV_Lab 02164.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.7446,True
+169a7634-85a7-4096-85a3-4e75de98defe___PSU_CG 2226.JPG,Tomato___Tomato_mosaic_virus,Tomato___Tomato_mosaic_virus,0.8181,True
+1d89d788-438c-4cee-9403-6fd8ac9863de___PSU_CG 2254.JPG,Tomato___Tomato_mosaic_virus,Tomato___Tomato_mosaic_virus,0.9334,True
+2474f9d1-c3b6-4ec6-bb65-b5d1dd7021dc___PSU_CG 2201.JPG,Tomato___Tomato_mosaic_virus,Tomato___Tomato_mosaic_virus,0.7337,True
+2f240e5e-cbb9-406a-98aa-12028411429c___PSU_CG 2123.JPG,Tomato___Tomato_mosaic_virus,Tomato___Tomato_mosaic_virus,0.6046,True
+49a98ba1-a1b1-4d4b-85af-29aa6648fc64___PSU_CG 2292.JPG,Tomato___Tomato_mosaic_virus,Tomato___Tomato_mosaic_virus,0.6612,True
+6804695f-56f8-4ff9-90f8-69ee95097463___PSU_CG 2067.JPG,Tomato___Tomato_mosaic_virus,Tomato___Tomato_mosaic_virus,0.8473,True
+8af472ce-108f-4478-807f-cdf8f4cbdceb___PSU_CG 2218.JPG,Tomato___Tomato_mosaic_virus,Tomato___Tomato_mosaic_virus,0.809,True
+8d37ec47-c16b-4d56-a19e-0cf49690a30a___PSU_CG 2197.JPG,Tomato___Tomato_mosaic_virus,Tomato___Tomato_mosaic_virus,0.5674,True
+91247151-4bae-4d55-a35c-edb9318bdb09___PSU_CG 2139.JPG,Tomato___Tomato_mosaic_virus,Tomato___Tomato_mosaic_virus,0.8477,True
+9a3a36e0-b0eb-4844-84f5-db08e2d9adef___PSU_CG 2300.JPG,Tomato___Tomato_mosaic_virus,Tomato___Tomato_mosaic_virus,0.8202,True
+9ec78399-de3a-4431-a5fc-e100406c5642___PSU_CG 2275.JPG,Tomato___Tomato_mosaic_virus,Tomato___Tomato_mosaic_virus,0.8121,True
+b71a5d29-e7db-4be7-b919-e41a035c3928___PSU_CG 2212.JPG,Tomato___Tomato_mosaic_virus,Tomato___Tomato_mosaic_virus,0.3503,True
+c44f307f-dd40-495d-abfa-e2f68dc31ff6___PSU_CG 2312.JPG,Tomato___Tomato_mosaic_virus,Tomato___Tomato_mosaic_virus,0.8278,True
+ca62b320-b16a-4c41-aae6-0b9492c499f6___PSU_CG 2165.JPG,Tomato___Tomato_mosaic_virus,Tomato___Tomato_mosaic_virus,0.9299,True
+d987e4ec-b96a-411e-b132-daf7d8e8707d___PSU_CG 2114.JPG,Tomato___Tomato_mosaic_virus,Tomato___Tomato_mosaic_virus,0.573,True
+efc00b83-9c44-48f5-b6ff-3acc4f5b0875___PSU_CG 2345.JPG,Tomato___Tomato_mosaic_virus,Tomato___Tomato_mosaic_virus,0.2329,True
+f7066d3e-694d-44a0-a42a-a8fb1eb52ff7___PSU_CG 2190.JPG,Tomato___Tomato_mosaic_virus,Tomato___Tomato_mosaic_virus,0.9033,True
+f81551fc-f506-4217-8e73-0e81501ffa36___PSU_CG 2389.JPG,Tomato___Tomato_mosaic_virus,Tomato___Tomato_mosaic_virus,0.8828,True
+0d2bcda8-8dae-408e-8919-21dfa6cc9eea___RS_HL 0335.JPG,Tomato___healthy,Tomato___Target_Spot,0.5831,False
+1ae5cf7c-f03a-4591-93e9-61d9784763e0___RS_HL 0043.JPG,Tomato___healthy,Tomato___healthy,0.7299,True
+2da51b05-179d-4072-9ac9-f6985c7a494c___RS_HL 0444.JPG,Tomato___healthy,Tomato___Target_Spot,0.7011,False
+381203e7-7030-4782-9e47-24d50969931a___RS_HL 9759.JPG,Tomato___healthy,Tomato___Target_Spot,0.39,False
+4b8df56a-6124-4e5c-a1b7-8e771a472813___RS_HL 0520.JPG,Tomato___healthy,Tomato___Target_Spot,0.6921,False
+502bbd0a-8c84-4723-8e16-446655d5563d___RS_HL 0423.JPG,Tomato___healthy,Tomato___Target_Spot,0.5372,False
+5dbc2db5-5bb2-4a3c-9a90-d2228c1462f8___RS_HL 9770.JPG,Tomato___healthy,Tomato___healthy,0.8595,True
+6d6f479a-d165-46b3-95d8-43c4778c23f9___GH_HL Leaf 205.1.JPG,Tomato___healthy,Tomato___healthy,0.5073,True
+84b9dbb3-98bb-48b0-893f-74627840a2b9___GH_HL Leaf 225.JPG,Tomato___healthy,Tomato___healthy,0.1834,True
+acdbf632-8d26-472d-874f-6d7df5cd0432___RS_HL 9897.JPG,Tomato___healthy,Tomato___healthy,0.5603,True
+bc0e8e3d-0cd4-4650-ac73-c099a0b75d4e___GH_HL Leaf 426.1.JPG,Tomato___healthy,Apple___Apple_scab,0.1962,False
+bc339a85-6c4e-428a-a18e-9174acdcab1e___RS_HL 0513.JPG,Tomato___healthy,Tomato___Target_Spot,0.7681,False
+bcf2a4c7-5e73-4443-b39c-74fd6895afb5___GH_HL Leaf 248.1.JPG,Tomato___healthy,Tomato___healthy,0.2959,True
+c8ecc9a2-c12b-4350-8b3f-451c85d8e08b___RS_HL 0400.JPG,Tomato___healthy,Tomato___Target_Spot,0.7272,False
+c9f92d4b-9d9c-4932-ba1b-bc290987c154___RS_HL 0350.JPG,Tomato___healthy,Tomato___Target_Spot,0.6351,False
+ce303601-b655-483c-9778-3cbd317606be___RS_HL 0163.JPG,Tomato___healthy,Tomato___Target_Spot,0.6774,False
+e7ca6603-d0c1-4bad-bc53-a45cfebb156f___GH_HL Leaf 355.1.JPG,Tomato___healthy,Tomato___healthy,0.5117,True
+edd71d50-a50f-4f36-af69-6c9df7c040af___GH_HL Leaf 484.1.JPG,Tomato___healthy,Tomato___healthy,0.1998,True

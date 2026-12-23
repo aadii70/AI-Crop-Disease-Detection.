@@ -69,6 +69,7 @@ dataset/manifests/
 # Training artifacts
 # ---------------------------------------------------------------------------
 *.weights.h5
+models/*/training_log_*.csv
 checkpoints/
 logs/
 runs/
