@@ -104,7 +104,7 @@ export default function Performance({ t }) {
                 ? Math.round((training.timings_seconds.head_training_seconds || 0) + (training.timings_seconds.fine_tune_seconds || 0))
                 : '—'}
               {' · '}{t('params')}: {training.trainable_parameters != null ? Number(training.trainable_parameters).toLocaleString() : '—'}
-              {' · '}{t('best_val_accuracy') || 'Best validation accuracy'}: {pct(training.best_val_accuracy)}
+              {' · '}{t('valAccuracy')}: {pct(training.best_val_accuracy)}
             </p>
           </div>
 
@@ -165,9 +165,9 @@ export default function Performance({ t }) {
                   <thead>
                     <tr>
                       <th>{t('classCol')}</th>
-                      <th>{t('precision')}</th>
-                      <th>{t('recall')}</th>
-                      <th>{t('f1')}</th>
+                      <th>{t('precisionCol')}</th>
+                      <th>{t('recallCol')}</th>
+                      <th>{t('f1Col')}</th>
                       <th>{t('samples')}</th>
                     </tr>
                   </thead>
