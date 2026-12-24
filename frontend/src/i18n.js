@@ -41,6 +41,8 @@ const en = {
   warningNoModel: 'The backend has no trained model yet. Train a model first.',
   healthyLabel: 'Healthy leaf',
   disclaimer: 'This tool gives decision support only. Confirm the diagnosis with a local agricultural expert before using any pesticide.',
+  cropHint: 'Optional. Pick the crop to limit the result to that crop. Leave "All crops" to let the model choose.',
+  severity: 'Severity',
 };
 
 const hi = {
@@ -84,6 +86,8 @@ const hi = {
   signedInAs: 'साइन इन:', authNotConfigured: 'लॉगिन बंद है। ऐप लोकल मोड में चल रहा है।',
   warningNoModel: 'बैकएंड में अभी कोई प्रशिक्षित मॉडल नहीं है। पहले मॉडल प्रशिक्षित करें।',
   disclaimer: 'यह टूल केवल सलाह देता है। कोई भी कीटनाशक उपयोग करने से पहले स्थानीय कृषि विशेषज्ञ से पुष्टि करें।',
+  cropHint: 'वैकल्पिक। परिणाम उसी फसल तक सीमित करने के लिए फसल चुनें। मॉडल को चुनने देने के लिए "सभी फसलें" रखें।',
+  severity: 'गंभीरता',
 };
 
 const mr = {
@@ -127,6 +131,8 @@ const mr = {
   signedInAs: 'साइन इन:', authNotConfigured: 'लॉगिन बंद आहे. अॅप लोकल मोडमध्ये चालू आहे.',
   warningNoModel: 'बॅकएंडमध्ये अजून प्रशिक्षित मॉडेल नाही. आधी मॉडेल प्रशिक्षित करा.',
   disclaimer: 'हे साधन फक्त सल्ला देते. कोणतेही कीटकनाशक वापरण्यापूर्वी स्थानिक कृषी तज्ज्ञांकडून खात्री करा.',
+  cropHint: 'ऐच्छिक. निकाल त्या पिकापुरता मर्यादित करण्यासाठी पीक निवडा. मॉडेलला निवडू देण्यासाठी "सर्व पिके" ठेवा.',
+  severity: 'तीव्रता',
 };
 
 export const LANGUAGES = [

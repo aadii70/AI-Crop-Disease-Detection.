@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { predict } from '../api.js';
+import { getCrops, predict } from '../api.js';
 import ResultCard from '../components/ResultCard.jsx';
 
 const ACCEPT = '.jpg,.jpeg,.png,.webp,.bmp,image/jpeg,image/png,image/webp,image/bmp';
@@ -10,8 +10,22 @@ export default function Detect({ lang, t }) {
   const [busy, setBusy] = useState(false);
   const [result, setResult] = useState(null);
   const [error, setError] = useState('');
+  const [crop, setCrop] = useState('');
+  const [crops, setCrops] = useState([]);
   const fileInput = useRef(null);
   const cameraInput = useRef(null);
+
+  useEffect(() => {
+    let active = true;
+    getCrops(lang)
+      .then((list) => {
+        if (active && Array.isArray(list)) setCrops(list);
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, [lang]);
 
   useEffect(() => {
     if (!file) {
@@ -38,7 +52,7 @@ export default function Detect({ lang, t }) {
     setBusy(true);
     setError('');
     try {
-      const data = await predict(file, lang);
+      const data = await predict(file, lang, crop || undefined);
       setResult(data);
     } catch (err) {
       setResult(null);
@@ -79,6 +93,24 @@ export default function Detect({ lang, t }) {
             )}
           </div>
           {file && <p className="muted small" style={{ marginBottom: 0 }}>{t('selected')}: {file.name}</p>}
+        </div>
+
+        <div style={{ marginTop: 12 }}>
+          <label htmlFor="crop-select" style={{ display: 'block', fontWeight: 600, marginBottom: 4 }}>
+            {t('crop')}
+          </label>
+          <select
+            id="crop-select"
+            value={crop}
+            onChange={(e) => setCrop(e.target.value)}
+            style={{ maxWidth: 320, width: '100%', marginBottom: 4 }}
+          >
+            <option value="">{t('allCrops')}</option>
+            {crops.map((c) => (
+              <option key={c.crop} value={c.crop}>{c.name} ({c.crop})</option>
+            ))}
+          </select>
+          <p className="muted small" style={{ marginTop: 0 }}>{t('cropHint')}</p>
         </div>
 
         <div style={{ marginTop: 12 }}>

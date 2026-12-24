@@ -138,13 +138,41 @@ class PredictionService:
     # ------------------------------------------------------------------
     # Prediction
     # ------------------------------------------------------------------
-    def predict(self, image, lang: str = "en", top_k: int = 3, quality: dict | None = None) -> dict:
+    def predict(
+        self,
+        image,
+        lang: str = "en",
+        top_k: int = 3,
+        quality: dict | None = None,
+        crop: str | None = None,
+    ) -> dict:
         lang = normalize_language(lang)
         started = time.perf_counter()
         model, architecture, class_names = self.load()
 
         batch = preprocess_image(image, target_size=MODEL_INPUT_SIZE)
         probabilities = np.asarray(model(batch, training=False))[0]
+
+        # Optional crop filter: rank only the classes of the selected crop and
+        # renormalize their probabilities so confidence is within that crop.
+        crop_filter = None
+        if crop:
+            wanted = crop.strip().lower()
+            mask = np.array(
+                [
+                    1.0
+                    if (self.kb.classes.get(name, {}).get("crop", "").lower() == wanted)
+                    else 0.0
+                    for name in class_names
+                ],
+                dtype=np.float64,
+            )
+            if mask.sum() > 0:
+                crop_filter = crop.strip()
+                probabilities = probabilities * mask
+                total = float(probabilities.sum())
+                if total > 0:
+                    probabilities = probabilities / total
         top_k = max(1, min(int(top_k), len(class_names)))
         order = np.argsort(probabilities)[::-1][:top_k]
 
@@ -211,11 +239,14 @@ class PredictionService:
 
         result = {
             "status": status,  # healthy | diseased | uncertain
-            "crop": top1["crop"] if status != "uncertain" else None,
-            "disease": top1["disease"] if status != "uncertain" else None,
-            "class_name": top1["class_name"] if status != "uncertain" else None,
+            # The top prediction is always returned so the UI can show its full
+            # details; the warning above says when the result is uncertain.
+            "crop": top1["crop"],
+            "disease": top1["disease"],
+            "class_name": top1["class_name"],
+            "crop_filter": crop_filter,
             "confidence": round(top1_conf, 4),
-            "is_healthy": bool(top1["is_healthy"]) if status != "uncertain" else False,
+            "is_healthy": bool(top1["is_healthy"]),
             "healthy": status == "healthy",
             "margin": round(margin, 4),
             "warning": warning,
@@ -249,8 +280,9 @@ class PredictionService:
         result_a = self.predict(image_a, lang=lang, quality=quality_a)
         result_b = self.predict(image_b, lang=lang, quality=quality_b)
         a, b = result_a, result_b
-        same_class = a["class_name"] is not None and a["class_name"] == b["class_name"]
-        same_crop = a["crop"] is not None and a["crop"] == b["crop"]
+        both_certain = a["status"] != "uncertain" and b["status"] != "uncertain"
+        same_class = both_certain and a["class_name"] == b["class_name"]
+        same_crop = both_certain and a["crop"] == b["crop"]
         confidence_diff = round(abs(a["confidence"] - b["confidence"]), 4)
         notes = []
         if a["status"] == "uncertain" or b["status"] == "uncertain":

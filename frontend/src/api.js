@@ -67,11 +67,12 @@ export async function getDisease(classNames, lang) {
   return handle(await fetch(`${API_BASE}/diseases/${encodeURIComponent(classNames)}?lang=${lang}`));
 }
 
-export async function predict(file, lang) {
+export async function predict(file, lang, crop) {
   const form = new FormData();
   form.append('file', file);
   form.append('lang', lang);
   form.append('top_k', '3');
+  if (crop) form.append('crop', crop);
   return handle(await fetch(`${API_BASE}/predict`, { method: 'POST', headers: headers(), body: form }));
 }
 

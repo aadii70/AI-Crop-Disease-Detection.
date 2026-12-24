@@ -29,7 +29,7 @@ export default function ResultCard({ result, t, lang, compact = false }) {
   if (!result) return null;
   const status = result.status;
   const info = result.predictions && result.predictions[0] ? result.predictions[0].info : null;
-  const isUncertain = status === 'uncertain';
+  const top = result.predictions && result.predictions[0] ? result.predictions[0] : null;
 
   return (
     <div className="card">
@@ -57,8 +57,13 @@ export default function ResultCard({ result, t, lang, compact = false }) {
         </div>
         <div>
           <p style={{ marginTop: 0 }}>
-            <strong>{t('crop')}:</strong> {result.crop || '—'}<br />
-            <strong>{t('disease')}:</strong> {isUncertain ? '—' : result.disease || '—'}<br />
+            <strong>{t('crop')}:</strong> {result.crop || (top && top.crop) || '—'}<br />
+            <strong>{t('disease')}:</strong> {result.disease || (top && top.disease) || '—'}<br />
+            {info && info.severity && (
+              <>
+                <strong>{t('severity')}:</strong> {info.severity}<br />
+              </>
+            )}
             <strong>{t('confidence')}:</strong> {(result.confidence * 100).toFixed(1)}%<br />
             <strong>{t('model')}:</strong> {result.model && result.model.name}
           </p>
@@ -76,7 +81,7 @@ export default function ResultCard({ result, t, lang, compact = false }) {
         </div>
       </div>
 
-      {info && !compact && !isUncertain && (
+      {info && !compact && (
         <>
           <h3>{t('description')}</h3>
           <p style={{ marginTop: 0 }}>{info.description}</p>

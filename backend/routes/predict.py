@@ -26,6 +26,7 @@ def predict(
     file: UploadFile = File(..., description="Leaf image (JPG, PNG, WEBP or BMP)"),
     lang: str = Form("en", description="Report language: en, hi or mr"),
     top_k: int = Form(3, ge=1, le=5, description="How many top predictions to return"),
+    crop: str | None = Form(None, description="Optional crop name to limit the prediction to that crop"),
     user: dict = Depends(get_current_user),
 ):
     settings = get_settings()
@@ -37,7 +38,14 @@ def predict(
     except ImageValidationError as exc:
         raise HTTPException(status_code=exc.status_code, detail={"code": exc.code, "message": exc.message})
 
-    result = service.predict(image, lang=lang, top_k=top_k, quality=quality)
+    if crop:
+        known_crops = {c["crop"].lower() for c in service.kb.list_crops()}
+        if crop.strip().lower() not in known_crops:
+            raise HTTPException(
+                status_code=400,
+                detail={"code": "UNKNOWN_CROP", "message": f"Unknown crop '{crop}'. Use one of the supported crops."},
+            )
+    result = service.predict(image, lang=lang, top_k=top_k, quality=quality, crop=crop)
 
     stored_name, _ = save_upload_image(content, file.filename or "leaf.jpg", settings.uploads_dir)
     created_at = datetime.now(timezone.utc).isoformat()
